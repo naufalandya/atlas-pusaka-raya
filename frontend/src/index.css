@@ -1,0 +1,647 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   KATALOG INDUK — token warna dari pewarna alam batik.
+   mori   = kain katun belum diwarnai (ground)
+   nila   = indigo (aksen utama)
+   soga   = cokelat kulit kayu (aksen sekunder, dipakai hemat)
+   tinta  = warna teks
+   garis  = garis rambut pemisah, pengganti kartu bergaris
+   ========================================================================== */
+:root {
+  /* Ground hangat; kartu putih bersih supaya foto jadi sumber warna utama. */
+  --mori: #F0ECE3;
+  --kertas: #FFFFFF;
+  --kertas-2: #F6F2E9;
+  --tinta: #14131A;
+  --tinta-2: #3E3C47;
+  --abu: #6A6775;
+  --garis: #E3DDD0;
+  --garis-2: #C4BCA8;
+
+  /* Lima pewarna batik, versi jenuh. Dipakai sebagai kode kategori supaya
+     warna membawa arti, bukan sekadar meriah. */
+  --nila: #16357D;
+  --nila-2: #24499E;
+  --nila-soft: #DEE4F5;
+
+  --soga: #A8471B;
+  --soga-2: #C25A26;
+  --soga-soft: #FAE6D8;
+
+  --emas: #B8810F;
+  --emas-2: #D99A2B;
+  --emas-soft: #FBEFD2;
+
+  --merah: #A81F2B;
+  --merah-2: #C62B38;
+  --merah-soft: #FADEE0;
+
+  --hijau: #166B4C;
+  --hijau-2: #1F8A62;
+  --hijau-soft: #D7EFE4;
+
+  --bayang-sm: 0 1px 2px rgba(20, 19, 26, .06), 0 1px 3px rgba(20, 19, 26, .05);
+  --bayang-md: 0 2px 4px rgba(20, 19, 26, .05), 0 12px 28px -12px rgba(20, 19, 26, .22);
+  --bayang-lg: 0 4px 10px rgba(20, 19, 26, .08), 0 24px 48px -20px rgba(20, 19, 26, .32);
+  --bayang-bar: 0 1px 0 rgba(20, 19, 26, .07), 0 8px 20px -14px rgba(20, 19, 26, .4);
+}
+
+.dark {
+  --mori: #0D0F15;
+  --kertas: #161922;
+  --kertas-2: #1E222C;
+  --tinta: #EFEDE7;
+  --tinta-2: #BFBCB4;
+  --abu: #8C8996;
+  --garis: #272B35;
+  --garis-2: #3B404E;
+
+  --nila: #8AA8E8;
+  --nila-2: #ADC3F2;
+  --nila-soft: #18223E;
+
+  --soga: #E0875A;
+  --soga-2: #EC9C72;
+  --soga-soft: #2C1B12;
+
+  --emas: #E0B452;
+  --emas-2: #EDC774;
+  --emas-soft: #2B2211;
+
+  --merah: #E8737E;
+  --merah-2: #F19099;
+  --merah-soft: #2E1418;
+
+  --hijau: #5BC79B;
+  --hijau-2: #7FD7B3;
+  --hijau-soft: #10271E;
+
+  --bayang-sm: 0 1px 2px rgba(0, 0, 0, .55);
+  --bayang-md: 0 2px 6px rgba(0, 0, 0, .5), 0 14px 30px -14px rgba(0, 0, 0, .85);
+  --bayang-lg: 0 6px 14px rgba(0, 0, 0, .55), 0 28px 56px -22px rgba(0, 0, 0, .9);
+  --bayang-bar: 0 1px 0 rgba(255, 255, 255, .06), 0 10px 24px -16px rgba(0, 0, 0, .95);
+}
+/* ==========================================================================
+   Utility token ditulis eksplisit di sini, bukan hanya di tailwind.config.js.
+   Alasannya praktis: perubahan tailwind.config.js tidak selalu dibaca ulang
+   oleh dev server yang sedang berjalan, sehingga kelas seperti `bg-kertas`
+   bisa gagal terbentuk dan bilah sticky jadi tembus pandang. Didefinisikan
+   di stylesheet, kelas ini selalu ada begitu file ini dimuat.
+   ========================================================================== */
+@layer utilities {
+  .bg-mori      { background-color: var(--mori); }
+  .bg-kertas    { background-color: var(--kertas); }
+  .bg-kertas-2  { background-color: var(--kertas-2); }
+  .bg-nila      { background-color: var(--nila); }
+  .bg-nila-soft { background-color: var(--nila-soft); }
+  .bg-soga-soft { background-color: var(--soga-soft); }
+
+  .text-tinta   { color: var(--tinta); }
+  .text-tinta-2 { color: var(--tinta-2); }
+  .text-abu     { color: var(--abu); }
+  .text-nila    { color: var(--nila); }
+  .text-nila-2  { color: var(--nila-2); }
+  .text-soga    { color: var(--soga); }
+  .text-mori    { color: var(--mori); }
+  .text-garis-2 { color: var(--garis-2); }
+
+  .border-garis   { border-color: var(--garis); }
+  .border-garis-2 { border-color: var(--garis-2); }
+  .border-nila    { border-color: var(--nila); }
+  .border-soga    { border-color: var(--soga); }
+
+  .decoration-garis-2 { text-decoration-color: var(--garis-2); }
+  .decoration-nila    { text-decoration-color: var(--nila); }
+
+  .hover\:bg-nila-2:hover        { background-color: var(--nila-2); }
+  .hover\:bg-mori:hover          { background-color: var(--mori); }
+  .hover\:text-nila:hover        { color: var(--nila); }
+  .hover\:text-nila-2:hover      { color: var(--nila-2); }
+  .hover\:text-tinta:hover       { color: var(--tinta); }
+  .hover\:border-nila:hover      { border-color: var(--nila); }
+  .hover\:border-garis-2:hover   { border-color: var(--garis-2); }
+  .hover\:decoration-nila:hover  { text-decoration-color: var(--nila); }
+
+  /* Lima pewarna batik sebagai kode kategori. */
+  .bg-soga   { background-color: var(--soga); }
+  .bg-emas   { background-color: var(--emas); }
+  .bg-merah  { background-color: var(--merah); }
+  .bg-hijau  { background-color: var(--hijau); }
+  .bg-emas-soft  { background-color: var(--emas-soft); }
+  .bg-merah-soft { background-color: var(--merah-soft); }
+  .bg-hijau-soft { background-color: var(--hijau-soft); }
+
+  .text-emas  { color: var(--emas); }
+  .text-merah { color: var(--merah); }
+  .text-hijau { color: var(--hijau); }
+  /* Varian terang: dipakai untuk teks di atas foto gelap. */
+  .text-emas-2  { color: var(--emas-2); }
+  .text-soga-2  { color: var(--soga-2); }
+  .text-merah-2 { color: var(--merah-2); }
+  .text-hijau-2 { color: var(--hijau-2); }
+
+  .border-emas  { border-color: var(--emas); }
+  .border-merah { border-color: var(--merah); }
+  .border-hijau { border-color: var(--hijau); }
+
+  /* Catatan: varian hover untuk soga/emas/merah/hijau TIDAK boleh tinggal di
+     dalam @layer utilities. Tailwind tidak bisa mencocokkan kandidat bervarian
+     (`hover:bg-soga-2`) dengan kelas tulisan tangan di dalam layer, sehingga
+     keempat aturan itu selalu ikut terbuang saat purge dan tombol kategori
+     soga/emas/merah/hijau kehilangan keadaan hover-nya. Aturannya kini ditulis
+     sebagai CSS biasa di bagian bawah berkas ini. */
+
+  /* Elevasi sebagai utility bernama, supaya dipakai konsisten. */
+  .elevasi-kartu  { box-shadow: var(--bayang-sm); }
+  .elevasi-angkat { box-shadow: var(--bayang-md); }
+  .elevasi-tinggi { box-shadow: var(--bayang-lg); }
+  .elevasi-bilah  { box-shadow: var(--bayang-bar); }
+}
+
+/* Lapisan motif batik di atas foto hero. Putih tipis dengan blend overlay,
+   jadi motif mengikuti terang-gelap foto, bukan menempel seperti stiker. */
+.selaput-batik {
+  background-image:
+    radial-gradient(circle at 0 0, transparent 13px, rgba(255,255,255,.55) 13px, rgba(255,255,255,.55) 14.4px, transparent 14.4px),
+    radial-gradient(circle at 100% 0, transparent 13px, rgba(255,255,255,.55) 13px, rgba(255,255,255,.55) 14.4px, transparent 14.4px),
+    radial-gradient(circle at 0 100%, transparent 13px, rgba(255,255,255,.55) 13px, rgba(255,255,255,.55) 14.4px, transparent 14.4px),
+    radial-gradient(circle at 100% 100%, transparent 13px, rgba(255,255,255,.55) 13px, rgba(255,255,255,.55) 14.4px, transparent 14.4px);
+  background-size: 52px 52px;
+  mix-blend-mode: overlay;
+  opacity: 0.22;
+}
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #FAF8F5;
+    color: #1C1917;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Newsreader', 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Tekstur kertas — bintik halus feTurbulence sebagai data-URI.
+   Memberi "serat" pada bidang kosong supaya tidak terbaca sebagai plastik
+   datar. Sangat samar; tugasnya menahan cahaya, bukan terlihat. */
+.tekstur-kertas::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.5;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23n)' opacity='0.038'/></svg>");
+  background-size: 180px 180px;
+}
+
+.dark .tekstur-kertas::before {
+  opacity: 0.85;
+}
+
+/* Kawung — motif batik Jawa kuno (empat lingkaran saling kunci).
+   Dipakai sebagai bidang latar yang sangat samar di area pelat katalog,
+   menggantikan pola titik generik. */
+.bidang-kawung {
+  background-image:
+    radial-gradient(circle at 0 0, transparent 7px, var(--garis) 7px, var(--garis) 7.6px, transparent 7.6px),
+    radial-gradient(circle at 100% 0, transparent 7px, var(--garis) 7px, var(--garis) 7.6px, transparent 7.6px),
+    radial-gradient(circle at 0 100%, transparent 7px, var(--garis) 7px, var(--garis) 7.6px, transparent 7.6px),
+    radial-gradient(circle at 100% 100%, transparent 7px, var(--garis) 7px, var(--garis) 7.6px, transparent 7.6px);
+  background-size: 28px 28px;
+  opacity: 0.5;
+}
+
+/* Nomor registrasi vertikal — label punggung kotak arsip. */
+.nomor-punggung {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  letter-spacing: 0.3em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Deep Royal Navy Ocean Ala One Piece & Film Jumbo */
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  background: radial-gradient(circle at 50% 45%, #0F2D54 0%, #0A1E38 50%, #05101E 100%) !important;
+}
+
+/* Pure GPU Pan-Zoom Province Path Hover Glow */
+.province-path-hover {
+  transition: stroke 0.15s ease, filter 0.15s ease, fill-opacity 0.15s ease;
+  cursor: pointer;
+}
+
+.province-path-hover:hover {
+  stroke: #FFFFFF !important;
+  stroke-width: 3.5px !important;
+  filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.85)) !important;
+  fill-opacity: 1.0 !important;
+}
+
+/* Custom Leaflet Tooltips & Water/Region/Neighbor Labels without white box artifact */
+.custom-neighbor-tooltip.leaflet-tooltip {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+.custom-neighbor-tooltip.leaflet-tooltip::before {
+  display: none !important;
+}
+
+.custom-neighbor-label,
+.custom-region-label,
+.custom-water-label,
+.custom-ship-vignette {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Nautical Chart Labels */
+.nautical-water-label {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  letter-spacing: 0.30em;
+  pointer-events: none;
+  user-select: none;
+  text-transform: uppercase;
+}
+
+.dark .nautical-water-label {
+  color: rgba(186, 230, 253, 0.80) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9) !important;
+}
+
+:root:not(.dark) .nautical-water-label,
+html:not(.dark) .nautical-water-label {
+  color: #173b64 !important;
+  font-weight: 700 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75) !important;
+}
+
+.nautical-strait-label {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  letter-spacing: 0.16em;
+  pointer-events: none;
+  user-select: none;
+}
+
+.dark .nautical-strait-label {
+  color: rgba(186, 230, 253, 0.70) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8) !important;
+}
+
+:root:not(.dark) .nautical-strait-label,
+html:not(.dark) .nautical-strait-label {
+  color: #1b4b7c !important;
+  font-weight: 600 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6) !important;
+}
+
+.province-callout-tooltip.leaflet-tooltip {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  color: inherit !important;
+  overflow: visible !important;
+}
+
+.province-callout-tooltip.leaflet-tooltip::before {
+  display: none !important;
+}
+
+.custom-province-label,
+.custom-island-label {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Dynamic Redundancy Eliminator:
+   - At zoomout (zoom < 6): Only 1 mascot per province, so province suffix is shown ("Angklung • Jawa Barat").
+   - At zoomin (zoom >= 6): Multiple mascots unfold and province names are visible on map, so province suffix is 100% HIDDEN ("Angklung", "Kujang", "Batik"). */
+.map-zoomed-in .cultural-pill-prov {
+  display: none !important;
+}
+
+.map-zoomed-out .cultural-pill-prov {
+  display: inline !important;
+}
+
+/* Custom 2.5D Rumah Adat Markers */
+.custom-house-divicon {
+  background: transparent !important;
+  border: none !important;
+  pointer-events: auto !important;
+  overflow: visible !important;
+}
+
+.house-badge-marker {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+  cursor: pointer !important;
+}
+
+.house-badge-marker:hover {
+  transform: translateY(-6px) scale(1.12) !important;
+  z-index: 9999 !important;
+}
+
+/* Custom Cultural Representation Markers */
+.custom-cultural-rep-divicon {
+  background: transparent !important;
+  border: none !important;
+  pointer-events: auto !important;
+  overflow: visible !important;
+}
+
+.cultural-rep-marker {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+  cursor: pointer !important;
+}
+
+.cultural-rep-marker:hover {
+  transform: translateY(-8px) scale(1.15) !important;
+  z-index: 9999 !important;
+}
+
+.cultural-icon-pin {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+  cursor: pointer !important;
+}
+
+.cultural-icon-pin:hover {
+  transform: translateY(-8px) scale(1.25) !important;
+  z-index: 9999 !important;
+}
+
+/* ==========================================================================
+   SCROLLBAR
+   Warnanya mengikuti token (dulu amber sisa tema emas, bentrok dengan nila).
+   Lebar dipertahankan tipis; tombol panah dimatikan supaya tidak muncul
+   scrollbar gaya lama di Windows.
+   ========================================================================== */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--garis-2);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--abu);
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--garis-2) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--garis-2);
+  border-radius: 9999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--abu);
+}
+
+/* --------------------------------------------------------------------------
+   .scrollbar-none — dipakai di 7 komponen (bilah kategori, tab dossier,
+   deret kendali header) tapi tidak pernah didefinisikan: bukan kelas bawaan
+   Tailwind, dan plugin tailwind-scrollbar tidak terpasang. Akibatnya setiap
+   deret yang menggulir mendatar memunculkan scrollbar. Didefinisikan di sini
+   supaya kelas yang sudah terlanjur dipakai itu benar-benar bekerja.
+   -------------------------------------------------------------------------- */
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+/* Luxury Editorial Card in Light Mode */
+.card-light {
+  background: #FFFFFF;
+  border: 1px solid #EAE5DC;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
+}
+
+.card-light-hover {
+  transition: all 0.25s ease-in-out;
+}
+.card-light-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(28, 25, 23, 0.08), 0 8px 10px -6px rgba(28, 25, 23, 0.04);
+  border-color: #D6CEBF;
+}
+
+/* Subtle Parchment Texture */
+.bg-parchment {
+  background-color: #FAF8F5;
+  background-image: radial-gradient(#E8E3D9 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+}
+
+/* ==========================================================================
+   LEMBAR PUSAKA — primitif bersama untuk setiap lembar/popup, termasuk yang
+   muncul di dalam dunia 3D. Satu-satunya sumber gaya, supaya popup di peta
+   GTA dan lembar detail di luar peta memakai bahasa visual yang sama.
+
+   Catatan: plugin `tailwindcss-animate` tidak terpasang di proyek ini,
+   sehingga kelas `animate-in fade-in` yang dipakai di versi sebelumnya tidak
+   pernah menghasilkan apa pun. Animasi di bawah menggantikannya dengan
+   keyframe nyata; aturan prefers-reduced-motion di atas tetap mematikannya.
+   ========================================================================== */
+:root {
+  /* Selubung (scrim) selalu gelap di kedua tema: lembar kertas harus terbaca
+     sebagai label museum yang menyala di atas dunia 3D. */
+  --selubung: rgba(20, 19, 26, .72);
+  /* Varian tipis: dipakai lembar yang harus tetap memperlihatkan dunia 3D di
+     belakangnya (mis. teropong dek observasi). */
+  --selubung-tipis: rgba(20, 19, 26, .38);
+}
+
+.dark {
+  --selubung: rgba(4, 5, 8, .84);
+  --selubung-tipis: rgba(4, 5, 8, .42);
+}
+
+@layer utilities {
+  .bg-selubung       { background-color: var(--selubung); }
+  .bg-selubung-tipis { background-color: var(--selubung-tipis); }
+}
+
+@keyframes selubung-masuk {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes lembar-masuk {
+  from { opacity: 0; transform: translateY(12px) scale(.985); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes bilah-masuk {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes kaki-masuk {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* Varian untuk elemen yang dipusatkan dengan `left-1/2 -translate-x-1/2`:
+   animasi yang menulis `transform` akan menimpa kelas translate Tailwind dan
+   membuat elemen melenceng ke kanan, jadi pergeseran -50% ikut ditulis di
+   dalam keyframe-nya. */
+@keyframes bilah-masuk-tengah {
+  from { opacity: 0; transform: translate(-50%, -10px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@keyframes kaki-masuk-tengah {
+  from { opacity: 0; transform: translate(-50%, 12px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
+}
+
+.anim-bilah-tengah { animation: bilah-masuk-tengah .26s cubic-bezier(.22, 1, .36, 1) both; }
+.anim-kaki-tengah  { animation: kaki-masuk-tengah .3s cubic-bezier(.22, 1, .36, 1) both; }
+
+.anim-selubung { animation: selubung-masuk .18s ease-out both; }
+.anim-lembar   { animation: lembar-masuk .3s cubic-bezier(.22, 1, .36, 1) both; }
+.anim-bilah    { animation: bilah-masuk .26s cubic-bezier(.22, 1, .36, 1) both; }
+.anim-kaki     { animation: kaki-masuk .3s cubic-bezier(.22, 1, .36, 1) .04s both; }
+
+/* Tuts papan ketik — penanda tombol fisik ([E], [Esc], [W]).
+   Memakai kosakata yang sudah ada (font-mono + garis), bukan kbd bergaya
+   neon amber seperti sebelumnya. */
+.tuts {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.55em;
+  padding: 1px 5px;
+  border: 1px solid var(--garis-2);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background-color: var(--kertas-2);
+  color: var(--tinta-2);
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+
+/* Cincin fokus tunggal untuk semua kendali di dalam lembar. Ditulis sebagai
+   outline, bukan ring Tailwind, supaya tidak bergantung pada pembacaan ulang
+   tailwind.config.js oleh dev server yang sedang jalan. */
+.cincin-fokus:focus-visible {
+  outline: 2px solid var(--nila);
+  outline-offset: 2px;
+}
+
+/* Bidang pelat di dalam lembar 3D: kertas hangat dengan serat halus. */
+.pelat-mori {
+  background-color: var(--mori);
+}
+
+
+/* ==========================================================================
+   Aturan di bawah ini sengaja berada DI LUAR @layer utilities supaya tidak
+   pernah ikut terbuang oleh purge Tailwind.
+   ========================================================================== */
+
+/* 1. Hover lima pewarna. Hanya `nila` yang terdaftar di tailwind.config.js,
+      sehingga empat sisanya harus ditulis sendiri di sini. */
+.hover\:bg-soga-2:hover  { background-color: var(--soga-2); }
+.hover\:bg-emas-2:hover  { background-color: var(--emas-2); }
+.hover\:bg-merah-2:hover { background-color: var(--merah-2); }
+.hover\:bg-hijau-2:hover { background-color: var(--hijau-2); }
+
+/* 2. Warna teks DI ATAS bidang pewarna penuh (cap kategori, tombol utama).
+      `text-white` tidak bisa dipakai seragam: di tema terang putih hanya
+      mencapai 3,4:1 di atas emas, dan di tema gelap kelima pewarna menjadi
+      pastel terang sehingga putih turun ke 1,9-2,9:1. Token ini membalik
+      bersama tema dan menjaga semuanya di atas 4,5:1. */
+:root {
+  --atas-nila:  #FFFFFF;  /* 11,4:1 */
+  --atas-soga:  #FFFFFF;  /*  5,9:1 */
+  --atas-merah: #FFFFFF;  /*  7,3:1 */
+  --atas-hijau: #FFFFFF;  /*  6,5:1 */
+  --atas-emas:  #14131A;  /*  5,4:1 — putih gagal di atas emas */
+
+  /* Emas sebagai WARNA TEKS di atas kertas butuh versi lebih gelap:
+     #B8810F hanya 3,4:1 di atas putih. */
+  --emas-teks: #8A6008;   /*  5,6:1 */
+}
+
+.dark {
+  /* Di tema gelap kelima pewarna menjadi terang, jadi teks di atasnya gelap. */
+  --atas-nila:  #0D0F15;  /*  8,1:1 */
+  --atas-soga:  #0D0F15;  /*  7,1:1 */
+  --atas-merah: #0D0F15;  /*  6,6:1 */
+  --atas-hijau: #0D0F15;  /*  9,2:1 */
+  --atas-emas:  #0D0F15;  /*  9,9:1 */
+
+  --emas-teks: var(--emas); /* 9,0:1 di atas kertas gelap */
+}
+
+.teks-atas-nila  { color: var(--atas-nila); }
+.teks-atas-soga  { color: var(--atas-soga); }
+.teks-atas-merah { color: var(--atas-merah); }
+.teks-atas-hijau { color: var(--atas-hijau); }
+.teks-atas-emas  { color: var(--atas-emas); }
+
+.text-emas-teks  { color: var(--emas-teks); }
+
+/* 3. Warna kendali bawaan peramban (penggeser rekaman suara). */
+.accent-nila  { accent-color: var(--nila); }
+.accent-soga  { accent-color: var(--soga); }
+.accent-emas  { accent-color: var(--emas); }
+.accent-merah { accent-color: var(--merah); }
+.accent-hijau { accent-color: var(--hijau); }

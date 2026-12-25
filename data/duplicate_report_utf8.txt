@@ -1,0 +1,298 @@
+Total representations: 431
+Total duplicate URLs: 72
+
+[3x] https://upload.wikimedia.org/wikipedia/commons/c/cc/Batik_Besurek_Bengkulu.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-BKL-BAJU | Kain Besurek Kaligrafi | cat: baju
+   - REP_BENGKULU_02 | Kain Wastra Besurek Kaligrafi | cat: wastra
+   - REP_BKL_03 | Batik Besurek Kaligrafi Arab | cat: baju
+
+[3x] https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sulaman_Karawo.jpg/1280px-Sulaman_Karawo.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-GORONTALO-BAJU | Sulam Karawo Gorontalo | cat: baju
+   - REP_GORONTALO_01 | Kain Sulam Tangan Karawo | cat: wastra
+   - REP_GTO_01 | Sulaman Kerawang Karawo Gorontalo | cat: baju
+
+[3x] https://upload.wikimedia.org/wikipedia/commons/8/8f/Kujang_%288688254683%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-JABAR-SENJATA | Kujang Pajajaran | cat: senjata
+   - REP_JABAR_03 | Kujang Pusaka Pajajaran | cat: senjata
+   - REP_JBR_02 | Kujang Pusaka Ciung Wanara Pajajaran | cat: senjata
+
+[3x] https://upload.wikimedia.org/wikipedia/commons/8/8c/Borobudur-Nothwest-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-JATENG-TEMPAT | Candi Agung Borobudur | cat: tempat
+   - REP_JATENG_01 | Candi Borobudur Mahakarya Dunia | cat: arsitektur
+   - REP_JTG_01 | Mahakarya Candi Borobudur | cat: tempat
+
+[3x] https://upload.wikimedia.org/wikipedia/commons/6/69/Barongan_Reog_Ponorogo_Dadak_Merak_-_Boreg_Gresik.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-JATIM-TEMPAT | Topeng Reog Ponorogo | cat: tempat
+   - REP_JATIM_01 | Reog Ponorogo Singo Barong | cat: seni_pertunjukan
+   - REP_JTM_01 | Reog Ponorogo Singo Barong | cat: seni_pertunjukan
+
+[3x] https://upload.wikimedia.org/wikipedia/commons/5/5c/Sape_front_side_back.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP_KALBAR_04 | Sape Dayak Petik Kayu Adau | cat: alat_musik
+   - REP-KALTIM-MUSIK | Kecapi Sampe Dayak | cat: alat_musik
+   - REP_KALTIM_05 | Sape Dayak Kenyah Mahakam | cat: alat_musik
+
+[3x] https://upload.wikimedia.org/wikipedia/commons/5/5c/Aesan_Gede_Songket_Palembang.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-SUMSEL-BAJU | Songket Lepus Emas | cat: baju
+   - REP_SUMSEL_02 | Songket Lepus Emas Palembang | cat: wastra
+   - REP_SUMSEL_05 | Busana Pengantin Aesan Gede | cat: baju
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/3/3f/COLLECTIE_TROPENMUSEUM_Dolk_met_rechthoekig_gebogen_hoornen_greep_en_houten_schede_TMnr_151-19.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-ACH-SENJATA | Rencong Meucugek | cat: senjata
+   - REP_ACEH_01 | Rencong Meucugek | cat: senjata
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/8/81/Balinese_bride_praying.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-BALI-BAJU | Busana Adat Payas Agung | cat: baju
+   - REP_BALI_05 | Busana Adat Payas Agung | cat: baju
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/7/7b/Deder_Keris_Bali_di_Sonobudoyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-BALI-SENJATA | Keris Tayuhan Bali | cat: senjata
+   - REP_BALI_06 | Keris Bali Berhulu Batara Bayu | cat: senjata
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Raiyani_Muharramah-Pakaian_badui_luar_DSCF2964.jpg/1280px-Raiyani_Muharramah-Pakaian_badui_luar_DSCF2964.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-BANTEN-BAJU | Busana Adat Baduy Dalam | cat: baju
+   - REP_BTN_01 | Kearifan Pikukuh Adat Baduy Kanekes | cat: gaya_hidup
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/3/31/Sate_Bandeng_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP_BANTEN_01 | Sate Bandeng Tanpa Duri | cat: kuliner
+   - REP_BTN_03 | Sate Bandeng Tanpa Duri Serang | cat: kuliner
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/3/3c/Debus_Banten_performance_at_Tourisme_Banten_Week%2C_Bali.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP_BANTEN_02 | Debus & Rampak Bedug Banten | cat: seni_pertunjukan
+   - REP_BTN_02 | Golok Ciomas & Debus Banten | cat: senjata
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Rafflesia_arnoldii%2C_Sumatra.jpg/1280px-Rafflesia_arnoldii%2C_Sumatra.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-BKL-HEWAN | Bunga Rafflesia Arnoldii | cat: hewan
+   - REP_BKL_01 | Bunga Raksasa Rafflesia arnoldii | cat: hewan
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/8/82/089_Mokko-Mokko.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-BKL-SENJATA | Keris Rambai Ayam | cat: senjata
+   - REP_BENGKULU_06 | Keris Bengkulu Luk Tiga | cat: senjata
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/0/04/Collectie_NMvWereldculturen%2C_RV-847-77%2C_Batikpatroon%2C_%27Parang_rusak_barong%27%2C_voor_1891.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-DIY-BAJU | Batik Parang Barong | cat: baju
+   - REP_DIY_06 | Batik Motif Parang Rusak Barong | cat: wastra
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/4/4a/Golok_Gablogan_20240622_120815.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-DKI-SENJATA | Golok Betawi Ujung Turun | cat: senjata
+   - REP_JKT_04 | Golok Gobang & Baju Sadariah | cat: senjata
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Alat_Musik_Polopalo.jpg/1280px-Alat_Musik_Polopalo.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-GORONTALO-MUSIK | Polopalo Bambu Ketuk | cat: alat_musik
+   - REP_GORONTALO_05 | Alat Musik Bambu Polopalo | cat: alat_musik
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Binte_Biluhuta.jpg/1280px-Binte_Biluhuta.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP_GORONTALO_02 | Binte Biluhuta Jagung Manis | cat: kuliner
+   - REP_GTO_02 | Binte Biluhuta (Milu Siram Jagung) | cat: kuliner
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/6/61/Stamp_of_Indonesia_-_2012_-_Colnect_668254_-_Batik_Jambi.jpeg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-JAMBI-BAJU | Batik Jambi Kapal Sanggat | cat: baju
+   - REP_JAMBI_05 | Batik Jambi Motif Angso Duo | cat: wastra
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tugu_Keris_Siginjai.jpg/1280px-Tugu_Keris_Siginjai.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-JAMBI-SENJATA | Keris Siginjai Jambi | cat: senjata
+   - REP_JAMBI_03 | Keris Siginjai Pusaka Kerajaan | cat: senjata
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/5/52/Tari_Sekapur_Sirih_di_perpisahan_SDN_009_Mekar_Jaya%2C_Natuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP_JAMBI_02 | Tari Sekapur Sirih | cat: seni_pertunjukan
+   - REP_JAMBI_06 | Tari Selampit Delapan Perkawinan | cat: upacara_adat
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Batik_Mega_Mendung.jpg/1280px-Batik_Mega_Mendung.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-JABAR-BAJU | Batik Mega Mendung Cirebon | cat: baju
+   - REP_JABAR_04 | Batik Mega Mendung Cirebon | cat: wastra
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Saung_Angklung_Udjo.JPG/1280px-Saung_Angklung_Udjo.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP_JABAR_01 | Angklung Bambu Udjo | cat: alat_musik
+   - REP_JBR_01 | Angklung Bambu Saung Udjo | cat: alat_musik
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Traditional_indonesian_instruments02.jpg/1280px-Traditional_indonesian_instruments02.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-JATENG-MUSIK | Gamelan Jawa Pelog Slendro | cat: alat_musik
+   - REP_JATENG_02 | Gamelan Jawa Laras Pelog Slendro | cat: alat_musik
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/7/76/Detail_Keris_Brojol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-JATENG-SENJATA | Keris Luk 7 Empu Keraton | cat: senjata
+   - REP_JATENG_05 | Keris Jawa Luk Sembilan Pamor Meteorit | cat: senjata
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Eksotika_Penari_Gandrung_Banyuwangi.jpg/1280px-Eksotika_Penari_Gandrung_Banyuwangi.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-JATIM-BAJU | Busana Gandrung & Pesa\ | cat: baju
+   - REP_JATIM_03 | Tari Gandrung Banyuwangi | cat: seni_pertunjukan
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/3/3f/Celurit_madura_Jenis_Bulu_Ayam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-JATIM-SENJATA | Celurit Sakera Madura | cat: senjata
+   - REP_JATIM_04 | Celurit Sakral Madura | cat: senjata
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rawon_Setan.jpg/1280px-Rawon_Setan.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP_JATIM_02 | Rawon Daging Sapi Kluwek | cat: kuliner
+   - REP_JTM_02 | Rawon Daging Hitam Keluak Jawa Timur | cat: kuliner
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Rumah_Radakng_di_Pontianak_%282026%29_01.jpg/1280px-Rumah_Radakng_di_Pontianak_%282026%29_01.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-KALBAR-TEMPAT | Rumah Radakng Panggung | cat: tempat
+   - REP_KALBAR_02 | Rumah Radakng Betang Panjang | cat: arsitektur
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/9/93/COLLECTIE_TROPENMUSEUM_Zwaard_met_gevest_van_been_schede_en_mesje_TMnr_391-122.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP_KALBAR_01 | Mandau Pusaka Dayak Kalimantan | cat: senjata
+   - REP_KALTARA_06 | Mandau Pusaka Dayak Tahol | cat: senjata
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/a/a7/Kain_Sasirangan.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-KALSEL-BAJU | Kain Sasirangan Jelujur | cat: baju
+   - REP_KALSEL_02 | Kain Wastra Sasirangan | cat: wastra
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Grup_Musik_Panting.jpg/1280px-Grup_Musik_Panting.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-KALSEL-MUSIK | Musik Panting Banjar | cat: alat_musik
+   - REP_KALSEL_04 | Musik Panting Akustik Banjar | cat: alat_musik
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Floating_Market_Lok_Baintan%2C_Lok_Baintan_Port.JPG/1280px-Floating_Market_Lok_Baintan%2C_Lok_Baintan_Port.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-KALSEL-TEMPAT | Pasar Terapung Lok Baintan | cat: tempat
+   - REP_KALSEL_06 | Pasar Terapung Lok Baintan | cat: upacara_adat
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rumah_Betang_Sei_Pasah_180505002.JPG/1280px-Rumah_Betang_Sei_Pasah_180505002.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-KALTENG-TEMPAT | Rumah Betang Kahayan | cat: tempat
+   - REP_KALTENG_03 | Rumah Betang Tumbang Malahoi | cat: arsitektur
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Penenun_Ulap_Doyo.jpg/1280px-Penenun_Ulap_Doyo.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-KALTIM-BAJU | Tenun Ulap Doyo Benuaq | cat: baju
+   - REP_KALTIM_02 | Tenun Serat Daun Ulap Doyo | cat: wastra
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kain_limar_%28shoulder_cloth%29_from_Sumatra%2C_Bangka_Island%2C_late_19th_century%2C_HAA.JPG/1280px-Kain_limar_%28shoulder_cloth%29_from_Sumatra%2C_Bangka_Island%2C_late_19th_century%2C_HAA.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-BABEL-BAJU | Kain Cual Sutra Bangka | cat: baju
+   - REP_BABEL_02 | Kain Tenun Cual Bangka | cat: wastra
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/d/d2/Stamp_of_Indonesia_-_2015_-_Colnect_667023_-_Dambus_Kepulauan_Bangka_Belitung.jpeg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-BABEL-MUSIK | Dambus Melayu Kepala Rusa | cat: alat_musik
+   - REP_BABEL_03 | Musik Dambus Kepala Kijang | cat: alat_musik
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/7/71/BADIK_PEJUANG_SELIKUKH_LIMA.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-LPG-SENJATA | Badik Terapang Pusaka | cat: senjata
+   - REP_LAMPUNG_03 | Seruit Sambal Tempoyak Kweni | cat: kuliner
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kain_tapis.JPG/1280px-Kain_tapis.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP_LAMPUNG_01 | Kain Tapis Sulam Benang Emas | cat: baju
+   - REP_LPG_01 | Kain Tapis Inuh Bersulam Benang Emas | cat: baju
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sambal_seruit_dan_ikan_bakar.jpg/1280px-Sambal_seruit_dan_ikan_bakar.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP_LAMPUNG_06 | Rumah Nuwo Sesat Lamban | cat: arsitektur
+   - REP_LPG_03 | Seruit Ikan Baung Tempoyak | cat: kuliner
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Merdeka_Square_Monas_02.jpg/1000px-Merdeka_Square_Monas_02.jpg
+   - REP_LPG_02 | Mahkota Siger Emas Saibatin & Pepadun | cat: baju
+   - REP-MALUT-BAJU | Baju Manteren Lamo Sultan | cat: baju
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/3/35/COLLECTIE_TROPENMUSEUM_Enkelvellige_bekervormige_trom_TMnr_18-18.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP-MALUKU-MUSIK | Tifa Totobuang Siwalima | cat: alat_musik
+   - REP_MALUKU_05 | Tenun Ikat Pusaka Tanimbar | cat: wastra
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Papeda%2C_Kuah_Kuning%2C_Ikan_Tude_Bakar_2.jpg/1280px-Papeda%2C_Kuah_Kuning%2C_Ikan_Tude_Bakar_2.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP_MALUKU_02 | Papeda Kuah Kuning Pala Banda | cat: kuliner
+   - REP_PAPUA_04 | Rumah Adat Kariwari Sentani | cat: arsitektur
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/e/ed/Cakalele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-MALUT-SENJATA | Parang Kalawai Morotai | cat: senjata
+   - REP_MALUT_01 | Tari Perang Heroik Soya-Soya | cat: seni_pertunjukan
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/3/3c/Tenun_Ikat_Lombok.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-NTB-BAJU | Tenun Songket Sukarara | cat: baju
+   - REP_NTB_04 | Tenun Songket Sukarara Subahnale | cat: wastra
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Raiyani_Muharramah_Gendang_beleq_DSCF8502a.jpg/1280px-Raiyani_Muharramah_Gendang_beleq_DSCF8502a.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-NTB-MUSIK | Gendang Beleq Sasak | cat: alat_musik
+   - REP_NTB_05 | Rumah Bale Tani Desa Sade | cat: arsitektur
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Basel_Museum_der_Kulturen_Sasando_West_Timor_25102013.jpg/1280px-Basel_Museum_der_Kulturen_Sasando_West_Timor_25102013.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-NTT-MUSIK | Alat Musik Sasando | cat: alat_musik
+   - REP_NTT_01 | Sasando Daun Lontar Rote | cat: alat_musik
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/d/d4/Penari_tifa_papua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-PAPUA-MUSIK | Tifa Sakral Asmat | cat: alat_musik
+   - REP-PAPBAR-MUSIK | Krombi Bambu Dawai Tehit | cat: alat_musik
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Noken.jpg/1280px-Noken.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP_PAPUA_01 | Alat Musik Tifa Kulit Biawak | cat: alat_musik
+   - REP_PALPEG_05 | Noken Serat Kayu Lembah Baliem | cat: wastra
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/a/a1/Raja_Ampat_Islands_-_journal.pbio.1001457.g001.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP_PABADA_01 | Gugusan Karang Geopark Global Raja Ampat | cat: tempat
+   - REP_PABARDA_01 | Orkes Musik Tari Suling Tambur | cat: seni_pertunjukan
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/6/64/ConradKain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP_PABADA_03 | Kain Tenun Timur Kain Timor Maybrat | cat: baju
+   - REP_PABARDA_03 | Kain Timur Pusaka Maybrat | cat: wastra
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dani_people_traditional_house_near_Wamena%2C_Papua%2C_Indonesia_04.jpg/1280px-Dani_people_traditional_house_near_Wamena%2C_Papua%2C_Indonesia_04.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP_PALPEG_01 | Rumah Adat Honai Lembah Baliem | cat: arsitektur
+   - REP_PAPEG_01 | Rumah Honai Bundar Beratap Jerami | cat: arsitektur
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/7/73/Barapen_Ceremony_Baliem_Valley.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP_PALPEG_04 | Ubi Hipere Bakar Batu Barapen | cat: kuliner
+   - REP_PATENG_01 | Pesta Tradisi Bakar Batu (Barapen) | cat: gaya_hidup
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/f/f1/Collectie_Wereldmuseum%2C_RV-2468-37%2C_Voorouderbeeld%2C_%27Voorouderbeeld%27%2C_vroeg_20e_eeuw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP_PALSEL_01 | Seni Ukir Pahat Kayu Asmat UNESCO | cat: seni_pertunjukan
+   - REP_PASEL_01 | Seni Ukir Kayu Tiang Mbis Suku Asmat | cat: seni_pertunjukan
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/0/01/Papeda%2C_Kuah_Kuning%2C_Ikan_Tude_Bakar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP_PALSEL_03 | Sagu Sep Panggang Daging Rusa | cat: kuliner
+   - REP_PASEL_03 | Sagu Sep Bakar Daging Rusa Merauke | cat: kuliner
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/1/13/Syuru_Ceremonial_House_%2848276841927%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled
+   - REP_PALSEL_06 | Rumah Bujang Adat Jew Asmat | cat: arsitektur
+   - REP_PASEL_02 | Rumah Bujang Adat Jew Asmat | cat: arsitektur
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/7/73/Membuat_noken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP_PALTENG_02 | Noken Rajut Serat Anggrek Emas | cat: wastra
+   - REP_PATENG_02 | Noken Serat Anggrek Emas Nabire | cat: baju
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/8/8f/COLLECTIE_TROPENMUSEUM_Zwaard_en_een_schede_-_pedang_djenawi_RV-761-154.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-RIAU-SENJATA | Pedang Jenawi Melayu | cat: senjata
+   - REP_RIAU_05 | Pedang Jenawi Panglima Melayu | cat: senjata
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/4/46/Badik_Makassar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-SULBAR-SENJATA | Badik Gayatri Mandar | cat: senjata
+   - REP-SULSEL-SENJATA | Badik Gecong Luwu | cat: senjata
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/b/b1/Galeri_Budaya_Nusantara_-_Rumah_Adat_Mandar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-SULBAR-TEMPAT | Rumah Adat Boyang Mamuju | cat: tempat
+   - REP_SULBAR_06 | Rumah Panggung Boyang Mandar | cat: arsitektur
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/0/0b/Pakaian_Adat_Sulawesi_Barat.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP_SULBAR_01 | Tradisi Kuda Menari Sayyang Pattu'du | cat: upacara_adat
+   - REP_SULBAR_05 | Badik Gayang Pusaka Mandar | cat: senjata
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Album_von_Cel%C3%A8bes-Typen._Circa_250_Abbildungen_auf_37_Tafeln_in_Lichtdruck._Herausgegeben_von_Dr_A.B._Meyer._Dresden%2C_Stengel_und_Markert%2C_1889._Album_de_105_phot._des_C%C3%A9l%C3%A8bes_par_A.B._Meyer._Des..._-_btv1b53281340c_%2853_of_61%29.jpg/1280px-thumbnail.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-SULSEL-BAJU | Baju Bodo Sutra Sengkang | cat: baju
+   - REP_SULSEL_04 | Baju Bodo & Sarung Sutra Sabbe | cat: baju
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tongkonan_Toraja.jpg/1280px-Tongkonan_Toraja.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-SULSEL-TEMPAT | Perahu Layar Phinisi & Tongkonan | cat: tempat
+   - REP_SULSEL_03 | Rumah Tongkonan Toraja | cat: arsitektur
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dayak_shirt_from_Kalimantan%2C_Indonesia%2C_pounded_tree_bark%2C_East-West_Center.JPG/1280px-Dayak_shirt_from_Kalimantan%2C_Indonesia%2C_pounded_tree_bark%2C_East-West_Center.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-SULTENG-BAJU | Kain Kulit Kayu Fuya | cat: baju
+   - REP_SULTENG_01 | Pakaian Kulit Kayu Fuya Purba | cat: wastra
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/6/6c/Pakaian_adat_suku_Tolaki_png.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-SULTRA-BAJU | Tenun Tolaki & Buton | cat: baju
+   - REP_SULTRA_05 | Ritus Hukum Adat Kalo Sara | cat: upacara_adat
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/f/fc/Detail_dari_Hulu_Keris_Bugis_-_Museum_Keris_Nusantara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-SULTRA-SENJATA | Keris Meeto Buton | cat: senjata
+   - REP_SULTRA_06 | Keris Pusaka Kesultanan Buton | cat: senjata
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/4/47/Kain_bentenan_of_kinderdraagdoek_afkomstig_uit_Celebes%2C_KITLV_5513.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-SULUT-BAJU | Kain Tenun Bentenan Purba | cat: baju
+   - REP_SULUT_05 | Kain Tenun Sutra Bentenan | cat: wastra
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Kolintang.JPG/1280px-Kolintang.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-SULUT-MUSIK | Kolintang Kayu Minahasa | cat: alat_musik
+   - REP_SULUT_01 | Musik Kolintang Kayu Minahasa | cat: alat_musik
+
+[2x] https://upload.wikimedia.org/wikipedia/commons/9/92/Pakaian_Tari_Kabasaran_Minahasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+   - REP-SULUT-SENJATA | Pedang Santi Bara Kabasaran | cat: senjata
+   - REP_SULUT_06 | Pedang Santi Pusaka Ksatria | cat: senjata
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/1280px-Rumah_Gadang.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-SUMBAR-TEMPAT | Rumah Gadang Gonjong | cat: tempat
+   - REP_SUMBAR_02 | Rumah Gadang Bagonjong | cat: arsitektur
+
+[2x] https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gendang_sambilan_tampak_dari_samping.jpg/1280px-Gendang_sambilan_tampak_dari_samping.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+   - REP-SUMUT-MUSIK | Gordang Sambilan | cat: alat_musik
+   - REP_SUMUT_05 | Gordang Sambilan Mandailing | cat: alat_musik
+

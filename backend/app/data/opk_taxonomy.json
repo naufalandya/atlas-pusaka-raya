@@ -1,0 +1,52 @@
+[
+  {
+    "code": "OPK-01",
+    "name": "Manuskrip",
+    "description": "Naskah beserta segala bentuk informasi yang terkandung di dalamnya yang memiliki nilai sejarah, ilmu pengetahuan, dan kebudayaan yang ditulis dengan tangan."
+  },
+  {
+    "code": "OPK-02",
+    "name": "Tradisi Lisan",
+    "description": "Tuturan yang diwariskan secara turun-temurun oleh masyarakat, meliputi cerita rakyat, mitos, legenda, pantun, dan ungkapan tradisional."
+  },
+  {
+    "code": "OPK-03",
+    "name": "Adat Istiadat",
+    "description": "Kebiasaan yang didasarkan pada nilai kesusilaan dan norma hukum adat yang secara turun-temurun dilakukan di dalam masyarakat."
+  },
+  {
+    "code": "OPK-04",
+    "name": "Ritus",
+    "description": "Tata cara pelaksanaan upacara adat atau perayaan yang didasarkan pada nilai keagamaan atau kepercayaan lokal."
+  },
+  {
+    "code": "OPK-05",
+    "name": "Pengetahuan Tradisional",
+    "description": "Ide dan gagasan dalam masyarakat yang memuat nilai-nilai kearifan lokal mengenai alam, kosmos, dan etnomedisin/pengobatan herbal."
+  },
+  {
+    "code": "OPK-06",
+    "name": "Teknologi Tradisional",
+    "description": "Metode atau teknik produksi peralatan, arsitektur vernakular, maritim, dan kerajinan berbasis kearifan lokal."
+  },
+  {
+    "code": "OPK-07",
+    "name": "Seni",
+    "description": "Ekspresi artistik masyarakat dalam bentuk seni pertunjukan, seni rupa, sastra, tari, musik tradisional, dan teater rakyat."
+  },
+  {
+    "code": "OPK-08",
+    "name": "Bahasa",
+    "description": "Sistem tanda bunyi atau lambang yang disepakati secara arbitrer yang digunakan oleh masyarakat penutur di daerah tertentu."
+  },
+  {
+    "code": "OPK-09",
+    "name": "Permainan Rakyat",
+    "description": "Berbagai aktivitas permainan yang tumbuh dan berkembang dalam tradisi masyarakat yang memiliki aturan dan nilai sportivitas lokal."
+  },
+  {
+    "code": "OPK-10",
+    "name": "Olahraga Tradisional",
+    "description": "Aktivitas fisik tradisional yang mengandung unsur rekreasi, ketahanan, atau pertahanan diri seperti pencak silat, lompat batu, pacu jawi."
+  }
+]

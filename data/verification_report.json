@@ -1,0 +1,439 @@
+{
+  "audit_timestamp": "2026-11-21T15:08:51Z",
+  "elapsed_seconds": 993.26,
+  "province_profiles": {
+    "total": 38,
+    "live_valid": 38,
+    "items": [
+      {
+        "name": "Aceh",
+        "landmark": "Masjid Raya Baiturrahman",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Meuseujid_Raya_Baiturrahman_.jpg/1280px-Meuseujid_Raya_Baiturrahman_.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Sumatera Utara",
+        "landmark": "Danau Toba",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Lake_Toba_and_the_surrounding_hills.jpg/1280px-Lake_Toba_and_the_surrounding_hills.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Sumatera Barat",
+        "landmark": "Rumah Gadang",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/1280px-Rumah_Gadang.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Riau",
+        "landmark": "Istana Siak Sri Inderapura",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Istana_Kerajaan_Siak_%282%29.jpg/1280px-Istana_Kerajaan_Siak_%282%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Kepulauan Riau",
+        "landmark": "Masjid Raya Sultan Riau",
+        "url": "https://thumb.wikimedia.org/wikipedia/id/thumb/4/40/Masjid_sultan_Riau_Penyengat.JPG/1280px-Masjid_sultan_Riau_Penyengat.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Jambi",
+        "landmark": "Candi Muaro Jambi",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Candi_Muaro_Jambi_dengan_langit_biru.jpg/1280px-Candi_Muaro_Jambi_dengan_langit_biru.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Sumatera Selatan",
+        "landmark": "Jembatan Ampera",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Jembatan_Ampera_at_night.JPG/1280px-Jembatan_Ampera_at_night.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Kepulauan Bangka Belitung",
+        "landmark": "Pantai Tanjung Tinggi",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Tanjung_Tinggi_Beach%2C_Bangka-Belitung_Province%2C_Indonesia.jpg/1280px-Tanjung_Tinggi_Beach%2C_Bangka-Belitung_Province%2C_Indonesia.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Bengkulu",
+        "landmark": "Benteng Marlborough",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Fort_Marlborough_Depan.jpg/1280px-Fort_Marlborough_Depan.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Lampung",
+        "landmark": "Menara Siger",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Pelabuhan_Bakaheuni.jpeg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "DKI Jakarta",
+        "landmark": "Monumen Nasional",
+        "url": "https://upload.wikimedia.org/wikipedia/id/b/b1/Merdeka_Square_Monas_02.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Jawa Barat",
+        "landmark": "Gedung Sate",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg/1280px-Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Banten",
+        "landmark": "Masjid Agung Banten",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Masjid_agung_banten_lama.jpg/1280px-Masjid_agung_banten_lama.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Jawa Tengah",
+        "landmark": "Borobudur",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pradaksina.jpg/1280px-Pradaksina.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "DI Yogyakarta",
+        "landmark": "Keraton Ngayogyakarta Hadiningrat",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Yogyakarta_Sultanate_Hamengkubhuwono_X_Emblem.svg/1280px-Yogyakarta_Sultanate_Hamengkubhuwono_X_Emblem.svg.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Jawa Timur",
+        "landmark": "Gunung Bromo",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mount_Bromo_at_sunrise%2C_showing_its_volcanoes_and_Mount_Semeru_%28background%29.jpg/1280px-Mount_Bromo_at_sunrise%2C_showing_its_volcanoes_and_Mount_Semeru_%28background%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Bali",
+        "landmark": "Pura Luhur Uluwatu",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Temple_uluwatu_ag1.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Nusa Tenggara Barat",
+        "landmark": "Gunung Rinjani",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/KAGAGAHAN_RIJANI.jpg/1280px-KAGAGAHAN_RIJANI.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Nusa Tenggara Timur",
+        "landmark": "Gunung Kelimutu",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Flores_Moni_Kelimutu.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Kalimantan Barat",
+        "landmark": "Tugu Khatulistiwa",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Eksterior_Tugu_Khatulistiwa_Pontianak_%282026%29.jpg/1280px-Eksterior_Tugu_Khatulistiwa_Pontianak_%282026%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Kalimantan Tengah",
+        "landmark": "Taman Nasional Tanjung Puting",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Win_the_Orangutang_in_Tanjung_Puting_National_Park_2005.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Kalimantan Selatan",
+        "landmark": "Pasar Terapung Lok Baintan",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Floating_Market_Lok_Baintan%2C_Lok_Baintan_Port.JPG/1280px-Floating_Market_Lok_Baintan%2C_Lok_Baintan_Port.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Kalimantan Timur",
+        "landmark": "Kepulauan Derawan",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Derawan_Island_East_Kalimantan.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Kalimantan Utara",
+        "landmark": "Taman Nasional Kayan Mentarang",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Boat_A.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Sulawesi Utara",
+        "landmark": "Taman Nasional Bunaken",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bunaken01.JPG/1280px-Bunaken01.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Gorontalo",
+        "landmark": "Benteng Otanaha",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Otanaha_Fortress.JPG/1280px-Otanaha_Fortress.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Sulawesi Tengah",
+        "landmark": "Lembah Bada",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/COLLECTIE_TROPENMUSEUM_Megalitisch_beeld_in_een_rijstveld_TMnr_20018337.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Sulawesi Barat",
+        "landmark": "Sandeq",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fishermen_in_Majene.jpg/1280px-Fishermen_in_Majene.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Sulawesi Selatan",
+        "landmark": "Tongkonan",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tongkonan_Toraja.jpg/1280px-Tongkonan_Toraja.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Sulawesi Tenggara",
+        "landmark": "Benteng Keraton Buton",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/COLLECTIE_TROPENMUSEUM_Bastion_van_de_kraton_Bolyol_gebouwd_onder_leiding_van_de_V.O.C_TMnr_10002089.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Maluku",
+        "landmark": "Benteng Belgica",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Fort_Belgica_01.JPG/1280px-Fort_Belgica_01.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Maluku Utara",
+        "landmark": "Pulau Maitara",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Pulau_Maitara.jpg/1280px-Pulau_Maitara.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Papua",
+        "landmark": "Danau Sentani",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sentani_Lake.jpg/1280px-Sentani_Lake.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Papua Barat",
+        "landmark": "Pegunungan Arfak",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Arfak_Mountains.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "name": "Papua Selatan",
+        "landmark": "Merauke",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Taman_0_Kilometer_Merauke_-_Sabang.jpg/1280px-Taman_0_Kilometer_Merauke_-_Sabang.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Papua Tengah",
+        "landmark": "Taman Nasional Lorentz",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Taman_Nasional_Lorentz.jpg/1280px-Taman_Nasional_Lorentz.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Papua Pegunungan",
+        "landmark": "Lembah Baliem",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Vall%C3%A9e_de_Baliem_en_Papouasie_%28Indon%C3%A9sie%29_Trek.JPG/1280px-Vall%C3%A9e_de_Baliem_en_Papouasie_%28Indon%C3%A9sie%29_Trek.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "name": "Papua Barat Daya",
+        "landmark": "Kepulauan Raja Ampat",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Raja_Ampat_Islands_-_journal.pbio.1001457.g001.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      }
+    ]
+  },
+  "diorama_photos": {
+    "total": 14,
+    "live_valid": 14,
+    "items": [
+      {
+        "id": "sum_01",
+        "title": "Kemegahan Rumah Gadang Minangkabau",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/1280px-Rumah_Gadang.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "sum_02",
+        "title": "Koleksi Pusaka Rencong & Songket Emas",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/COLLECTIE_TROPENMUSEUM_Dolk_met_rechthoekig_gebogen_hoornen_greep_en_houten_schede_TMnr_151-19.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "id": "jaw_01",
+        "title": "Mahakarya Candi Borobudur Dinasti Syailendra",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pradaksina.jpg/1280px-Pradaksina.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "jaw_02",
+        "title": "Perangkat Gamelan Ageng & Keris Jawa Pusaka",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Traditional_indonesian_instruments02.jpg/1280px-Traditional_indonesian_instruments02.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "kal_01",
+        "title": "Rumah Betang Panjang Dayak & Hutan Tropis",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rumah_Betang_Sei_Pasah_180505002.JPG/1280px-Rumah_Betang_Sei_Pasah_180505002.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "kal_02",
+        "title": "Prasasti Yupa Kutai & Mandau Pusaka Dayak",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Prasasti-Yupa02.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "id": "bal_01",
+        "title": "Pura Luhur Uluwatu & Tari Kecak Api Sunset",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Kecak_Dance_1.jpg/1280px-Kecak_Dance_1.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "bal_02",
+        "title": "Instrumen Daun Lontar Sasando Rote & Tenun Sumba",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Basel_Museum_der_Kulturen_Sasando_West_Timor_25102013.jpg/1280px-Basel_Museum_der_Kulturen_Sasando_West_Timor_25102013.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "sul_01",
+        "title": "Kapal Layar Tradisional Pinisi Bugis Makassar",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/COLLECTIE_TROPENMUSEUM_Het_Mandarse_zeilschip_de_Pelari_bij_Zuid-Celebes_TMnr_10010700.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "id": "sul_02",
+        "title": "Atap Melengkung Rumah Adat Tongkonan Toraja",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tongkonan_Toraja.jpg/1280px-Tongkonan_Toraja.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "mal_01",
+        "title": "Kepulauan Rempah Banda & Benteng Belgica",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Fort_Belgica_01.JPG/1280px-Fort_Belgica_01.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "mal_02",
+        "title": "Perahu Tradisional Kora-Kora & Tifa Maluku",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Molukken-Kora_kora_vloot_uit_Ternate_en_Tidore_voor_Ambon.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      },
+      {
+        "id": "pap_01",
+        "title": "Keagungan Rumah Adat Honai Lembah Baliem",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dani_people_traditional_house_near_Wamena%2C_Papua%2C_Indonesia_04.jpg/1280px-Dani_people_traditional_house_near_Wamena%2C_Papua%2C_Indonesia_04.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "verified": true
+      },
+      {
+        "id": "pap_02",
+        "title": "Ukiran Totem Mbis Asmat & Tas Noken UNESCO",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Orang_Asmat.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "verified": true
+      }
+    ]
+  },
+  "representations": {
+    "total": 431,
+    "live_valid": 431,
+    "sample_verified": [
+      {
+        "id": "REP-ACH-BAJU",
+        "province": "Aceh",
+        "title": "Kupiah Meukeutop & Kasab",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/COLLECTIE_TROPENMUSEUM_Mannenhoofddeksel_TMnr_2381-64.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "reason": "id_wiki_direct:meukeutop"
+      },
+      {
+        "id": "REP-ACH-HEWAN",
+        "province": "Aceh",
+        "title": "Burung Cempala Kuneng",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Copsychus_pyrropygus_1993_Indonesia_stamp.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "reason": "id_wiki_direct:Kucica ekor-kuning"
+      },
+      {
+        "id": "REP-ACH-MUSIK",
+        "province": "Aceh",
+        "title": "Serune Kalee",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Meuseujid_Raya_Baiturrahman%2C_Aceh.jpg/1280px-Meuseujid_Raya_Baiturrahman%2C_Aceh.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "reason": "id_wiki_direct:aceh"
+      },
+      {
+        "id": "REP-ACH-SENJATA",
+        "province": "Aceh",
+        "title": "Rencong Meucugek",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/COLLECTIE_TROPENMUSEUM_Dolk_met_rechthoekig_gebogen_hoornen_greep_en_houten_schede_TMnr_151-19.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "reason": "id_wiki_direct:rencong"
+      },
+      {
+        "id": "REP-ACH-TEMPAT",
+        "province": "Aceh",
+        "title": "Masjid Baiturrahman",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Meuseujid_Raya_Baiturrahman_.jpg/1280px-Meuseujid_Raya_Baiturrahman_.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "reason": "id_wiki_direct:Masjid Raya Baiturrahman"
+      },
+      {
+        "id": "REP_ACEH_01",
+        "province": "Aceh",
+        "title": "Rencong Meucugek",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/COLLECTIE_TROPENMUSEUM_Dolk_met_rechthoekig_gebogen_hoornen_greep_en_houten_schede_TMnr_151-19.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "reason": "id_wiki_direct:Rencong"
+      },
+      {
+        "id": "REP_ACEH_02",
+        "province": "Aceh",
+        "title": "Tari Saman Gayo",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Saman_dance.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "reason": "id_wiki_direct:Tari Saman"
+      },
+      {
+        "id": "REP_ACEH_03",
+        "province": "Aceh",
+        "title": "Rumoh Aceh Krong Pade",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/View_of_Santa_Maria_del_Fiore_in_Florence.jpg/1280px-View_of_Santa_Maria_del_Fiore_in_Florence.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "reason": "id_wiki_direct:Arsitektur"
+      },
+      {
+        "id": "REP_ACEH_04",
+        "province": "Aceh",
+        "title": "Kuah Beulangong Maulid",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kuah_Beulangong.JPG/1280px-Kuah_Beulangong.JPG?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "reason": "id_wiki_direct:Kuah Beulangong"
+      },
+      {
+        "id": "REP_ACEH_05",
+        "province": "Aceh",
+        "title": "Serune Kalee & Rapai",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/COLLECTIE_TROPENMUSEUM_Tamboerijn_TMnr_674-744.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "reason": "id_wiki_direct:Rapai"
+      },
+      {
+        "id": "REP_ACEH_06",
+        "province": "Aceh",
+        "title": "Adat Pernikahan & Malam Boh Gaca",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Acara_Adat_Simalungun_yaitu_setelah_pernikahan_di_Sumatra_Utara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "reason": "commons_search:Adat Pernikahan"
+      },
+      {
+        "id": "REP-BALI-BAJU",
+        "province": "Bali",
+        "title": "Busana Adat Payas Agung",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Charvet_shirt.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "reason": "id_wiki_direct:baju"
+      },
+      {
+        "id": "REP-BALI-HEWAN",
+        "province": "Bali",
+        "title": "Burung Jalak Bali",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bali_Myna_0A2A9443.jpg/1280px-Bali_Myna_0A2A9443.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "reason": "id_wiki_direct:Jalak Bali"
+      },
+      {
+        "id": "REP-BALI-MUSIK",
+        "province": "Bali",
+        "title": "Gamelan Gong Kebyar",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Pura_Ulun_Danu_Bratan%2C_2022.jpg/1280px-Pura_Ulun_Danu_Bratan%2C_2022.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "reason": "id_wiki_direct:bali"
+      },
+      {
+        "id": "REP-BALI-SENJATA",
+        "province": "Bali",
+        "title": "Keris Tayuhan Bali",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Pura_Ulun_Danu_Bratan%2C_2022.jpg/1280px-Pura_Ulun_Danu_Bratan%2C_2022.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+        "reason": "id_wiki_direct:bali"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3019 @@
+[
+  {
+    "id": "REP-ACH-MUSIK",
+    "province_name": "Aceh",
+    "category": "alat_musik",
+    "title": "Serune Kalee",
+    "secondary_title": "Instrumen Tiup Melodi Sakral"
+  },
+  {
+    "id": "REP_ACEH_05",
+    "province_name": "Aceh",
+    "category": "alat_musik",
+    "title": "Serune Kalee & Rapai",
+    "secondary_title": "Aerofon Tiup & Perkusi Rebana Suci"
+  },
+  {
+    "id": "REP_ACEH_03",
+    "province_name": "Aceh",
+    "category": "arsitektur",
+    "title": "Rumoh Aceh Krong Pade",
+    "secondary_title": "Rumah Kayu Panggung Tahan Gempa"
+  },
+  {
+    "id": "REP-ACH-BAJU",
+    "province_name": "Aceh",
+    "category": "baju",
+    "title": "Kupiah Meukeutop & Kasab",
+    "secondary_title": "Mahkota Perjuangan Teuku Umar"
+  },
+  {
+    "id": "REP-ACH-HEWAN",
+    "province_name": "Aceh",
+    "category": "hewan",
+    "title": "Burung Cempala Kuneng",
+    "secondary_title": "Kucica Ekor Kuning Maskot Fauna Aceh"
+  },
+  {
+    "id": "REP_ACEH_04",
+    "province_name": "Aceh",
+    "category": "kuliner",
+    "title": "Kuah Beulangong Maulid",
+    "secondary_title": "Gulai Kari Kawah Tembaga Nangka Muda"
+  },
+  {
+    "id": "REP_ACEH_02",
+    "province_name": "Aceh",
+    "category": "seni_pertunjukan",
+    "title": "Tari Saman Gayo",
+    "secondary_title": "Tarian Seribu Tangan Bersaf Rapat"
+  },
+  {
+    "id": "REP-ACH-SENJATA",
+    "province_name": "Aceh",
+    "category": "senjata",
+    "title": "Rencong Meucugek",
+    "secondary_title": "Pusaka Ksatria Serambi Mekkah"
+  },
+  {
+    "id": "REP_ACEH_01",
+    "province_name": "Aceh",
+    "category": "senjata",
+    "title": "Rencong Meucugek",
+    "secondary_title": "Bilah Tikam Berhulu Lengkung Karakter Bismillah"
+  },
+  {
+    "id": "REP-ACH-TEMPAT",
+    "province_name": "Aceh",
+    "category": "tempat",
+    "title": "Masjid Baiturrahman",
+    "secondary_title": "Ikon Keteguhan Spiritual Serambi Mekkah"
+  },
+  {
+    "id": "REP_ACEH_06",
+    "province_name": "Aceh",
+    "category": "upacara_adat",
+    "title": "Adat Pernikahan & Malam Boh Gaca",
+    "secondary_title": "Ritus Melukis Daun Inai Merah Suci"
+  },
+  {
+    "id": "REP-BALI-MUSIK",
+    "province_name": "Bali",
+    "category": "alat_musik",
+    "title": "Gamelan Gong Kebyar",
+    "secondary_title": "Dinamika Menggelegar Penuh Energi"
+  },
+  {
+    "id": "REP_BALI_02",
+    "province_name": "Bali",
+    "category": "arsitektur",
+    "title": "Lanskap Budaya Subak Bali",
+    "secondary_title": "Sistem Irigasi Terasering Filosofi Tri Hita Karana"
+  },
+  {
+    "id": "REP-BALI-BAJU",
+    "province_name": "Bali",
+    "category": "baju",
+    "title": "Busana Adat Payas Agung",
+    "secondary_title": "Mahkota Emas Kemegahan Bangsawan Dewata"
+  },
+  {
+    "id": "REP_BALI_05",
+    "province_name": "Bali",
+    "category": "baju",
+    "title": "Busana Adat Payas Agung",
+    "secondary_title": "Mahkota Emas Kencana & Kain Songket Prada"
+  },
+  {
+    "id": "REP-BALI-HEWAN",
+    "province_name": "Bali",
+    "category": "hewan",
+    "title": "Burung Jalak Bali",
+    "secondary_title": "Curik Putih Suci Pulau Dewata"
+  },
+  {
+    "id": "REP_BALI_03",
+    "province_name": "Bali",
+    "category": "kuliner",
+    "title": "Ayam Betutu Bumbu Base Genep",
+    "secondary_title": "Ayam Panggang Bara Sekam 24 Jam Rempah Komplit"
+  },
+  {
+    "id": "REP_BALI_01",
+    "province_name": "Bali",
+    "category": "seni_pertunjukan",
+    "title": "Tari Kecak Ramayana Uluwatu",
+    "secondary_title": "Paduan Vokal Akapela Berlatar Api Obor Suci"
+  },
+  {
+    "id": "REP_BALI_06",
+    "province_name": "Bali",
+    "category": "senjata",
+    "title": "Keris Bali Berhulu Batara Bayu",
+    "secondary_title": "Bilah Pamor Lar Gangsir Hulu Gading Bertatah Permata"
+  },
+  {
+    "id": "REP-BALI-SENJATA",
+    "province_name": "Bali",
+    "category": "senjata",
+    "title": "Keris Tayuhan Bali",
+    "secondary_title": "Pusaka Gagang Dewa Nawa Sanga"
+  },
+  {
+    "id": "REP-BALI-TEMPAT",
+    "province_name": "Bali",
+    "category": "tempat",
+    "title": "Pura Uluwatu & Tari Kecak",
+    "secondary_title": "Paduan Suara Suci Api Sunset Tebing Laut"
+  },
+  {
+    "id": "REP_BALI_04",
+    "province_name": "Bali",
+    "category": "wastra",
+    "title": "Tenun Ikat Ganda Gringsing",
+    "secondary_title": "Wastra Tenun Langka Pewarna Alami Tolak Bala"
+  },
+  {
+    "id": "REP-BABEL-MUSIK",
+    "province_name": "Bangka Belitung",
+    "category": "alat_musik",
+    "title": "Dambus Melayu Kepala Rusa",
+    "secondary_title": "Alat Petik Dawai Hulu Hewan"
+  },
+  {
+    "id": "REP-BABEL-BAJU",
+    "province_name": "Bangka Belitung",
+    "category": "baju",
+    "title": "Kain Cual Sutra Bangka",
+    "secondary_title": "Wastra Tenun Songket Sulam Pesisir"
+  },
+  {
+    "id": "REP-BABEL-HEWAN",
+    "province_name": "Bangka Belitung",
+    "category": "hewan",
+    "title": "Mentilin / Tarsius Bancanus",
+    "secondary_title": "Primata Mata Bulat Nokturnal Endemik"
+  },
+  {
+    "id": "REP-BABEL-SENJATA",
+    "province_name": "Bangka Belitung",
+    "category": "senjata",
+    "title": "Siwar Panjang Belitung",
+    "secondary_title": "Senjata Tikam Pusaka Pesisir Timah"
+  },
+  {
+    "id": "REP-BABEL-TEMPAT",
+    "province_name": "Bangka Belitung",
+    "category": "tempat",
+    "title": "Batu Granit Tanjung Tinggi",
+    "secondary_title": "Gugusan Granit Purba Negeri Laskar Pelangi"
+  },
+  {
+    "id": "REP-BANTEN-MUSIK",
+    "province_name": "Banten",
+    "category": "alat_musik",
+    "title": "Dogdog Lojor Baduy",
+    "secondary_title": "Tabuhan Ritual Seren Taun Padi"
+  },
+  {
+    "id": "REP_BANTEN_05",
+    "province_name": "Banten",
+    "category": "arsitektur",
+    "title": "Rumah Sulah Nyanda Baduy",
+    "secondary_title": "Arsitektur Ramah Lingkungan Pasak Kayu Alam"
+  },
+  {
+    "id": "REP-BANTEN-BAJU",
+    "province_name": "Banten",
+    "category": "baju",
+    "title": "Busana Adat Baduy Dalam",
+    "secondary_title": "Kain Tenun Putih Kemurnian Alam"
+  },
+  {
+    "id": "REP_BTN_01",
+    "province_name": "Banten",
+    "category": "gaya_hidup",
+    "title": "Kearifan Pikukuh Adat Baduy Kanekes",
+    "secondary_title": "Harmoni Menjaga Alam Tanpa Merusak Bumi"
+  },
+  {
+    "id": "REP-BANTEN-HEWAN",
+    "province_name": "Banten",
+    "category": "hewan",
+    "title": "Badak Jawa Cula Satu",
+    "secondary_title": "Satwa Purba Terlangka di Dunia"
+  },
+  {
+    "id": "REP_BANTEN_06",
+    "province_name": "Banten",
+    "category": "kuliner",
+    "title": "Rabeg Kambing Bumbu Rempah",
+    "secondary_title": "Gulai Kambing Harum Kayu Manis Peninggalan Sultan"
+  },
+  {
+    "id": "REP_BANTEN_01",
+    "province_name": "Banten",
+    "category": "kuliner",
+    "title": "Sate Bandeng Tanpa Duri",
+    "secondary_title": "Kuliner Ikan Bandeng Duri Halus Cabut Kesultanan"
+  },
+  {
+    "id": "REP_BTN_03",
+    "province_name": "Banten",
+    "category": "kuliner",
+    "title": "Sate Bandeng Tanpa Duri Serang",
+    "secondary_title": "Kuliner Istana Sultan Berdaging Lembut"
+  },
+  {
+    "id": "REP_BANTEN_02",
+    "province_name": "Banten",
+    "category": "seni_pertunjukan",
+    "title": "Debus & Rampak Bedug Banten",
+    "secondary_title": "Atraksi Seni Kanuragan & Tabuhan Bedug Kolosal"
+  },
+  {
+    "id": "REP_BTN_02",
+    "province_name": "Banten",
+    "category": "senjata",
+    "title": "Golok Ciomas & Debus Banten",
+    "secondary_title": "Bilah Tempaan Besi Sakral & Seni Ketangkasan"
+  },
+  {
+    "id": "REP-BANTEN-SENJATA",
+    "province_name": "Banten",
+    "category": "senjata",
+    "title": "Golok Ciomas Jawara",
+    "secondary_title": "Pusaka Baja Jawara Banten"
+  },
+  {
+    "id": "REP_BANTEN_03",
+    "province_name": "Banten",
+    "category": "senjata",
+    "title": "Golok Ciomas Pusaka",
+    "secondary_title": "Senjata Tempa Sakral Bertuah Warisan Jawara"
+  },
+  {
+    "id": "REP-BANTEN-TEMPAT",
+    "province_name": "Banten",
+    "category": "tempat",
+    "title": "Keraton Surosowan & Masjid Agung",
+    "secondary_title": "Kejayaan Maritim Kesultanan Banten"
+  },
+  {
+    "id": "REP_BANTEN_04",
+    "province_name": "Banten",
+    "category": "wastra",
+    "title": "Batik Banten Motif Mandalikan",
+    "secondary_title": "Wastra Batik Filosofi Artefak Keraton Kaibon"
+  },
+  {
+    "id": "REP_BENGKULU_03",
+    "province_name": "Bengkulu",
+    "category": "alat_musik",
+    "title": "Alat Musik Dol Tabut Bengkulu",
+    "secondary_title": "Perkusi Bedug Batang Kelapa Suara Menggelegar"
+  },
+  {
+    "id": "REP-BKL-MUSIK",
+    "province_name": "Bengkulu",
+    "category": "alat_musik",
+    "title": "Musik Dol Bengkulu",
+    "secondary_title": "Gendang Raksasa Ritual Tabot"
+  },
+  {
+    "id": "REP_BENGKULU_05",
+    "province_name": "Bengkulu",
+    "category": "arsitektur",
+    "title": "Rumah Bubungan Lima",
+    "secondary_title": "Rumah Panggung Kayu Medang Bertanduk Lima"
+  },
+  {
+    "id": "REP_BKL_03",
+    "province_name": "Bengkulu",
+    "category": "baju",
+    "title": "Batik Besurek Kaligrafi Arab",
+    "secondary_title": "Kain Batik Bertuliskan Huruf Kaligrafi Gundul"
+  },
+  {
+    "id": "REP-BKL-BAJU",
+    "province_name": "Bengkulu",
+    "category": "baju",
+    "title": "Kain Besurek Kaligrafi",
+    "secondary_title": "Batik Kaligrafi Arab & Bunga Rafflesia"
+  },
+  {
+    "id": "REP-BKL-HEWAN",
+    "province_name": "Bengkulu",
+    "category": "hewan",
+    "title": "Bunga Rafflesia Arnoldii",
+    "secondary_title": "Puspa Langka Raksasa Terbesar Dunia"
+  },
+  {
+    "id": "REP_BKL_01",
+    "province_name": "Bengkulu",
+    "category": "hewan",
+    "title": "Bunga Raksasa Rafflesia arnoldii",
+    "secondary_title": "Puspa Langka Raksasa Endemik Hutan Hujan"
+  },
+  {
+    "id": "REP_BENGKULU_01",
+    "province_name": "Bengkulu",
+    "category": "kuliner",
+    "title": "Pendap Ikan Daun Talas",
+    "secondary_title": "Ikan Laut Bungkus Daun Talas Rebus 8 Jam"
+  },
+  {
+    "id": "REP_BKL_02",
+    "province_name": "Bengkulu",
+    "category": "seni_pertunjukan",
+    "title": "Ritual Adat Festival Tabot",
+    "secondary_title": "Prosesi Budaya Menara Keramat 10 Muharram"
+  },
+  {
+    "id": "REP_BENGKULU_04",
+    "province_name": "Bengkulu",
+    "category": "seni_pertunjukan",
+    "title": "Tari Andun Bimbang Gedang",
+    "secondary_title": "Tarian Pergaulan Sakral Pesta Pernikahan Adat"
+  },
+  {
+    "id": "REP_BENGKULU_06",
+    "province_name": "Bengkulu",
+    "category": "senjata",
+    "title": "Keris Bengkulu Luk Tiga",
+    "secondary_title": "Bilah Pamor Wos Wutah Sarung Kayu Gaharu"
+  },
+  {
+    "id": "REP-BKL-SENJATA",
+    "province_name": "Bengkulu",
+    "category": "senjata",
+    "title": "Keris Rambai Ayam",
+    "secondary_title": "Pusaka Lengkung Ekor Ayam"
+  },
+  {
+    "id": "REP-BKL-TEMPAT",
+    "province_name": "Bengkulu",
+    "category": "tempat",
+    "title": "Benteng Fort Marlborough",
+    "secondary_title": "Benteng Kolonial Inggris Terkokoh di Asia"
+  },
+  {
+    "id": "REP_BENGKULU_02",
+    "province_name": "Bengkulu",
+    "category": "wastra",
+    "title": "Kain Wastra Besurek Kaligrafi",
+    "secondary_title": "Batik Perpaduan Kaligrafi Arab & Bunga Rafflesia"
+  },
+  {
+    "id": "REP-DIY-MUSIK",
+    "province_name": "DI Yogyakarta",
+    "category": "alat_musik",
+    "title": "Gamelan Sekaten Guntur Madu",
+    "secondary_title": "Tetabuhan Pusaka Maulid Nabi"
+  },
+  {
+    "id": "REP_DIY_01",
+    "province_name": "DI Yogyakarta",
+    "category": "arsitektur",
+    "title": "Sumbu Filosofi Yogyakarta UNESCO",
+    "secondary_title": "Garis Kosmologis Suci Panggung Krapyak Keraton Tugu"
+  },
+  {
+    "id": "REP-DIY-BAJU",
+    "province_name": "DI Yogyakarta",
+    "category": "baju",
+    "title": "Batik Parang Barong",
+    "secondary_title": "Motif Sakral Larangan Para Raja"
+  },
+  {
+    "id": "REP_DIY_03",
+    "province_name": "DI Yogyakarta",
+    "category": "baju",
+    "title": "Busana Pengantin Paes Ageng",
+    "secondary_title": "Riasan Dahi Prada Emas & Kain Dodot Kampuh"
+  },
+  {
+    "id": "REP-DIY-HEWAN",
+    "province_name": "DI Yogyakarta",
+    "category": "hewan",
+    "title": "Burung Perkutut Jawa",
+    "secondary_title": "Klangenan Para Sultan & Ningrat"
+  },
+  {
+    "id": "REP_DIY_02",
+    "province_name": "DI Yogyakarta",
+    "category": "kuliner",
+    "title": "Gudeg Manggar & Nangka Yu Djum",
+    "secondary_title": "Kuliner Ikonik Masak 24 Jam Kuali Tanah Liat"
+  },
+  {
+    "id": "REP_DIY_04",
+    "province_name": "DI Yogyakarta",
+    "category": "seni_pertunjukan",
+    "title": "Wayang Kulit Gagrak Ngayogyakarta",
+    "secondary_title": "Teater Bayang Kulit Kerbau Tatah Sungging Dalang"
+  },
+  {
+    "id": "REP_DIY_05",
+    "province_name": "DI Yogyakarta",
+    "category": "senjata",
+    "title": "Keris Kyai Joko Piturun",
+    "secondary_title": "Pusaka Mahkota Lambang Kedaulatan Sultan"
+  },
+  {
+    "id": "REP-DIY-SENJATA",
+    "province_name": "DI Yogyakarta",
+    "category": "senjata",
+    "title": "Tombak Kyai Pleret",
+    "secondary_title": "Pusaka Sakral Kemenangan Mataram"
+  },
+  {
+    "id": "REP-DIY-TEMPAT",
+    "province_name": "DI Yogyakarta",
+    "category": "tempat",
+    "title": "Keraton Yogyakarta & Wayang",
+    "secondary_title": "Episentrum Peradaban Mataram & Wayang Kulit"
+  },
+  {
+    "id": "REP_DIY_06",
+    "province_name": "DI Yogyakarta",
+    "category": "wastra",
+    "title": "Batik Motif Parang Rusak Barong",
+    "secondary_title": "Wastra Motif Larangan Kasultanan Jogja"
+  },
+  {
+    "id": "REP-DKI-MUSIK",
+    "province_name": "DKI Jakarta",
+    "category": "alat_musik",
+    "title": "Gambang Kromong Betawi",
+    "secondary_title": "Orkestra Harmoni Akulturasi Tionghoa-Betawi"
+  },
+  {
+    "id": "REP_JKT_06",
+    "province_name": "DKI Jakarta",
+    "category": "alat_musik",
+    "title": "Orkes Gambang Kromong & Tanjidor",
+    "secondary_title": "Ansambel Gesek Tionghoa & Tiup Kuningan Belanda"
+  },
+  {
+    "id": "REP_JKT_03",
+    "province_name": "DKI Jakarta",
+    "category": "arsitektur",
+    "title": "Rumah Kebaya Bapang Betawi",
+    "secondary_title": "Rumah Beranda Luas Berpagar Ornamen Gigi Balang"
+  },
+  {
+    "id": "REP-DKI-BAJU",
+    "province_name": "DKI Jakarta",
+    "category": "baju",
+    "title": "Kebaya Encim & Baju Sadariah",
+    "secondary_title": "Busana Anggun Peranakan Pesisir"
+  },
+  {
+    "id": "REP-DKI-HEWAN",
+    "province_name": "DKI Jakarta",
+    "category": "hewan",
+    "title": "Burung Elang Bondol",
+    "secondary_title": "Panglima Sayap Kepulauan Seribu"
+  },
+  {
+    "id": "REP_JKT_01",
+    "province_name": "DKI Jakarta",
+    "category": "kuliner",
+    "title": "Kerak Telor Bang Udin",
+    "secondary_title": "Kudapan Beras Ketan & Serundeng Tanpa Minyak"
+  },
+  {
+    "id": "REP_JKT_02",
+    "province_name": "DKI Jakarta",
+    "category": "seni_pertunjukan",
+    "title": "Ondel-Ondel Raksasa Betawi",
+    "secondary_title": "Boneka Anyaman Penjaga Tolak Bala"
+  },
+  {
+    "id": "REP-DKI-SENJATA",
+    "province_name": "DKI Jakarta",
+    "category": "senjata",
+    "title": "Golok Betawi Ujung Turun",
+    "secondary_title": "Senjata Sabet Pendekar Si Pitung"
+  },
+  {
+    "id": "REP_JKT_04",
+    "province_name": "DKI Jakarta",
+    "category": "senjata",
+    "title": "Golok Gobang & Baju Sadariah",
+    "secondary_title": "Senjata Pendekar Silat Beksi Betawi"
+  },
+  {
+    "id": "REP-DKI-TEMPAT",
+    "province_name": "DKI Jakarta",
+    "category": "tempat",
+    "title": "Monas & Ondel-Ondel",
+    "secondary_title": "Ikon Megapolitan & Boneka Sakral Betawi"
+  },
+  {
+    "id": "REP_JKT_05",
+    "province_name": "DKI Jakarta",
+    "category": "upacara_adat",
+    "title": "Tradisi Palang Pintu & Roti Buaya",
+    "secondary_title": "Adu Silat Berbalas Pantun Pintu Pengantin"
+  },
+  {
+    "id": "REP_GORONTALO_05",
+    "province_name": "Gorontalo",
+    "category": "alat_musik",
+    "title": "Alat Musik Bambu Polopalo",
+    "secondary_title": "Instrumen Musik Pukul Garpu Tala Berongga Suara"
+  },
+  {
+    "id": "REP-GORONTALO-MUSIK",
+    "province_name": "Gorontalo",
+    "category": "alat_musik",
+    "title": "Polopalo Bambu Ketuk",
+    "secondary_title": "Alat Musik Getar Rongga Bambu"
+  },
+  {
+    "id": "REP_GORONTALO_03",
+    "province_name": "Gorontalo",
+    "category": "arsitektur",
+    "title": "Rumah Adat Dulohupa",
+    "secondary_title": "Balai Panggung Musyawarah 32 Tiang Pilar Adat"
+  },
+  {
+    "id": "REP_GORONTALO_06",
+    "province_name": "Gorontalo",
+    "category": "baju",
+    "title": "Busana Pengantin Bili'u Emas",
+    "secondary_title": "Mahkota Adat Sembilan Tingkat Ratu Gorontalo"
+  },
+  {
+    "id": "REP-GORONTALO-BAJU",
+    "province_name": "Gorontalo",
+    "category": "baju",
+    "title": "Sulam Karawo Gorontalo",
+    "secondary_title": "Karya Agung Sulam Cabut Benang Tangan"
+  },
+  {
+    "id": "REP_GTO_01",
+    "province_name": "Gorontalo",
+    "category": "baju",
+    "title": "Sulaman Kerawang Karawo Gorontalo",
+    "secondary_title": "Seni Cabut Benang Halus Berketelitian Tinggi"
+  },
+  {
+    "id": "REP-GORONTALO-HEWAN",
+    "province_name": "Gorontalo",
+    "category": "hewan",
+    "title": "Hiu Paus Botubarani",
+    "secondary_title": "Raksasa Laut Jinak Teluk Tomini"
+  },
+  {
+    "id": "REP_GTO_02",
+    "province_name": "Gorontalo",
+    "category": "kuliner",
+    "title": "Binte Biluhuta (Milu Siram Jagung)",
+    "secondary_title": "Sup Jagung Manis Udang Ikan Cakalang Asam"
+  },
+  {
+    "id": "REP_GORONTALO_02",
+    "province_name": "Gorontalo",
+    "category": "kuliner",
+    "title": "Binte Biluhuta Jagung Manis",
+    "secondary_title": "Sup Jagung Manis Cakalang Udang Kuah Limau"
+  },
+  {
+    "id": "REP_GTO_03",
+    "province_name": "Gorontalo",
+    "category": "seni_pertunjukan",
+    "title": "Tari Dana-Dana Pergaulan Remaja",
+    "secondary_title": "Gerak Lincah Rebana Bernafaskan Syiar Islam"
+  },
+  {
+    "id": "REP_GORONTALO_04",
+    "province_name": "Gorontalo",
+    "category": "seni_pertunjukan",
+    "title": "Tari Selendang Saronde",
+    "secondary_title": "Tarian Pria Mengibaskan Selendang Meminang Gadis"
+  },
+  {
+    "id": "REP-GORONTALO-SENJATA",
+    "province_name": "Gorontalo",
+    "category": "senjata",
+    "title": "Wamilo & Bitu\\",
+    "secondary_title": "Golok Bersarung Kayu Kuning Tradisi"
+  },
+  {
+    "id": "REP-GORONTALO-TEMPAT",
+    "province_name": "Gorontalo",
+    "category": "tempat",
+    "title": "Benteng Otanaha Limboto",
+    "secondary_title": "Benteng Batu Perekat Putih Telur Burung"
+  },
+  {
+    "id": "REP_GORONTALO_01",
+    "province_name": "Gorontalo",
+    "category": "wastra",
+    "title": "Kain Sulam Tangan Karawo",
+    "secondary_title": "Wastra Sulam Cabut Benang Halus Pusaka Gorontalo"
+  },
+  {
+    "id": "REP-JAMBI-MUSIK",
+    "province_name": "Jambi",
+    "category": "alat_musik",
+    "title": "Kelintang Perunggu",
+    "secondary_title": "Gong Kecil Logam Melayu Kuno"
+  },
+  {
+    "id": "REP_JAMBI_04",
+    "province_name": "Jambi",
+    "category": "arsitektur",
+    "title": "Rumah Panggung Kajang Lako",
+    "secondary_title": "Rumah Tradisional Atap Perahu Lipat Delapan Ruang"
+  },
+  {
+    "id": "REP-JAMBI-BAJU",
+    "province_name": "Jambi",
+    "category": "baju",
+    "title": "Batik Jambi Kapal Sanggat",
+    "secondary_title": "Wastra Pewarna Alami Getah Kayu"
+  },
+  {
+    "id": "REP-JAMBI-HEWAN",
+    "province_name": "Jambi",
+    "category": "hewan",
+    "title": "Harimau Sumatera Rimba",
+    "secondary_title": "Raja Rimba Taman Nasional Kerinci"
+  },
+  {
+    "id": "REP_JAMBI_01",
+    "province_name": "Jambi",
+    "category": "kuliner",
+    "title": "Tempoyak Ikan Patin Batanghari",
+    "secondary_title": "Kuliner Fermentasi Durian Rempah Ikan Sungai"
+  },
+  {
+    "id": "REP_JAMBI_02",
+    "province_name": "Jambi",
+    "category": "seni_pertunjukan",
+    "title": "Tari Sekapur Sirih",
+    "secondary_title": "Tarian Sakral Penyambutan Tamu Kehormatan"
+  },
+  {
+    "id": "REP-JAMBI-SENJATA",
+    "province_name": "Jambi",
+    "category": "senjata",
+    "title": "Keris Siginjai Jambi",
+    "secondary_title": "Pusaka Kedaulatan Kesultanan Jambi"
+  },
+  {
+    "id": "REP_JAMBI_03",
+    "province_name": "Jambi",
+    "category": "senjata",
+    "title": "Keris Siginjai Pusaka Kerajaan",
+    "secondary_title": "Bilah Luk Lima Bertakhta Intan Berlian"
+  },
+  {
+    "id": "REP-JAMBI-TEMPAT",
+    "province_name": "Jambi",
+    "category": "tempat",
+    "title": "Candi Muaro Jambi",
+    "secondary_title": "Percandian Bata Merah Terluas Asia"
+  },
+  {
+    "id": "REP_JAMBI_06",
+    "province_name": "Jambi",
+    "category": "upacara_adat",
+    "title": "Tari Selampit Delapan Perkawinan",
+    "secondary_title": "Ritus Anyaman Selendang Penyatuan Dua Klan"
+  },
+  {
+    "id": "REP_JAMBI_05",
+    "province_name": "Jambi",
+    "category": "wastra",
+    "title": "Batik Jambi Motif Angso Duo",
+    "secondary_title": "Wastra Pewarna Alami Lambang Asal Mula Negeri"
+  },
+  {
+    "id": "REP_JBR_01",
+    "province_name": "Jawa Barat",
+    "category": "alat_musik",
+    "title": "Angklung Bambu Saung Udjo",
+    "secondary_title": "Harmoni Getaran Tabung Bambu Nusantara"
+  },
+  {
+    "id": "REP-JABAR-MUSIK",
+    "province_name": "Jawa Barat",
+    "category": "alat_musik",
+    "title": "Angklung Bambu Sunda",
+    "secondary_title": "Harmoni Gotong Royong Pasundan"
+  },
+  {
+    "id": "REP_JABAR_01",
+    "province_name": "Jawa Barat",
+    "category": "alat_musik",
+    "title": "Angklung Bambu Udjo",
+    "secondary_title": "Instrumen Musik Bambu Getar Warisan Dunia"
+  },
+  {
+    "id": "REP_JABAR_06",
+    "province_name": "Jawa Barat",
+    "category": "arsitektur",
+    "title": "Rumah Julang Ngapak Pasundan",
+    "secondary_title": "Arsitektur Atap Sayap Burung Mengepak Pasak Umpak"
+  },
+  {
+    "id": "REP-JABAR-BAJU",
+    "province_name": "Jawa Barat",
+    "category": "baju",
+    "title": "Batik Mega Mendung Cirebon",
+    "secondary_title": "Gumpalan Awan Kasepuhan Cirebon"
+  },
+  {
+    "id": "REP-JABAR-HEWAN",
+    "province_name": "Jawa Barat",
+    "category": "hewan",
+    "title": "Macan Tutul Jawa",
+    "secondary_title": "Kucing Besar Penjaga Rimba Pasundan"
+  },
+  {
+    "id": "REP_JABAR_05",
+    "province_name": "Jawa Barat",
+    "category": "kuliner",
+    "title": "Nasi Timbel Komplit Hayam Bakakak",
+    "secondary_title": "Beras Bungkus Daun Pisang Sambal Terasi Dadak"
+  },
+  {
+    "id": "REP_JABAR_02",
+    "province_name": "Jawa Barat",
+    "category": "seni_pertunjukan",
+    "title": "Wayang Golek & Jaipongan",
+    "secondary_title": "Teater Boneka Kayu Karakter Jenaka Si Cepot"
+  },
+  {
+    "id": "REP_JBR_03",
+    "province_name": "Jawa Barat",
+    "category": "seni_pertunjukan",
+    "title": "Wayang Golek Cepot Purwa",
+    "secondary_title": "Teater Boneka Kayu Jenaka Sarat Nasihat"
+  },
+  {
+    "id": "REP-JABAR-SENJATA",
+    "province_name": "Jawa Barat",
+    "category": "senjata",
+    "title": "Kujang Pajajaran",
+    "secondary_title": "Pusaka Sakral Prabu Siliwangi"
+  },
+  {
+    "id": "REP_JBR_02",
+    "province_name": "Jawa Barat",
+    "category": "senjata",
+    "title": "Kujang Pusaka Ciung Wanara Pajajaran",
+    "secondary_title": "Bilah Keramat Lambang Keberanian Prabu Siliwangi"
+  },
+  {
+    "id": "REP_JABAR_03",
+    "province_name": "Jawa Barat",
+    "category": "senjata",
+    "title": "Kujang Pusaka Pajajaran",
+    "secondary_title": "Bilah Melengkung Sakral Lambang Tanah Pasundan"
+  },
+  {
+    "id": "REP-JABAR-TEMPAT",
+    "province_name": "Jawa Barat",
+    "category": "tempat",
+    "title": "Gedung Sate & Kawah Putih",
+    "secondary_title": "Ikon Art Deco & Kaldera Belerang Purba"
+  },
+  {
+    "id": "REP_JABAR_04",
+    "province_name": "Jawa Barat",
+    "category": "wastra",
+    "title": "Batik Mega Mendung Cirebon",
+    "secondary_title": "Wastra Awan Biru Berlapis Simbol Kelapangan Jiwa"
+  },
+  {
+    "id": "REP_JATENG_02",
+    "province_name": "Jawa Tengah",
+    "category": "alat_musik",
+    "title": "Gamelan Jawa Laras Pelog Slendro",
+    "secondary_title": "Orkestrasi Musik Adiluhung Warisan Dunia UNESCO"
+  },
+  {
+    "id": "REP-JATENG-MUSIK",
+    "province_name": "Jawa Tengah",
+    "category": "alat_musik",
+    "title": "Gamelan Jawa Pelog Slendro",
+    "secondary_title": "Orkestra Gong Perunggu Adiluhung"
+  },
+  {
+    "id": "REP_JATENG_01",
+    "province_name": "Jawa Tengah",
+    "category": "arsitektur",
+    "title": "Candi Borobudur Mahakarya Dunia",
+    "secondary_title": "Monumen Buddha Monolit Terbesar di Dunia"
+  },
+  {
+    "id": "REP_JATENG_03",
+    "province_name": "Jawa Tengah",
+    "category": "arsitektur",
+    "title": "Rumah Joglo Kudus Gebyok Jati",
+    "secondary_title": "Mahakarya Seni Ukir Tembus Kayu Jati Tumpangsari"
+  },
+  {
+    "id": "REP-JATENG-BAJU",
+    "province_name": "Jawa Tengah",
+    "category": "baju",
+    "title": "Batik Solo Sidomukti",
+    "secondary_title": "Doa Kemuliaan & Kesejahteraan Hidup"
+  },
+  {
+    "id": "REP_JTG_03",
+    "province_name": "Jawa Tengah",
+    "category": "gaya_hidup",
+    "title": "Jamu Tradisional Gendong",
+    "secondary_title": "Kearifan Ramuan Herbal Alami Nusantara"
+  },
+  {
+    "id": "REP-JATENG-HEWAN",
+    "province_name": "Jawa Tengah",
+    "category": "hewan",
+    "title": "Burung Kepodang Emas",
+    "secondary_title": "Bulu Kuning Kemilau Keselarasan Jiwa"
+  },
+  {
+    "id": "REP_JATENG_04",
+    "province_name": "Jawa Tengah",
+    "category": "kuliner",
+    "title": "Lumpia Semarang Rebung Ebi",
+    "secondary_title": "Kulit Renyah Isi Rebung Gurih Saus Bawang"
+  },
+  {
+    "id": "REP_JTG_02",
+    "province_name": "Jawa Tengah",
+    "category": "senjata",
+    "title": "Keris Jawa Luk 7 Nagasasra",
+    "secondary_title": "Bilah Tempaan Pamor Meteorit Para Empu"
+  },
+  {
+    "id": "REP_JATENG_05",
+    "province_name": "Jawa Tengah",
+    "category": "senjata",
+    "title": "Keris Jawa Luk Sembilan Pamor Meteorit",
+    "secondary_title": "Senjata Pusaka Spiritual Tempaan Empu Keraton"
+  },
+  {
+    "id": "REP-JATENG-SENJATA",
+    "province_name": "Jawa Tengah",
+    "category": "senjata",
+    "title": "Keris Luk 7 Empu Keraton",
+    "secondary_title": "Tempaan Meteorit Empu Keraton"
+  },
+  {
+    "id": "REP-JATENG-TEMPAT",
+    "province_name": "Jawa Tengah",
+    "category": "tempat",
+    "title": "Candi Agung Borobudur",
+    "secondary_title": "Monumen Buddha Terbesar di Dunia"
+  },
+  {
+    "id": "REP_JTG_01",
+    "province_name": "Jawa Tengah",
+    "category": "tempat",
+    "title": "Mahakarya Candi Borobudur",
+    "secondary_title": "Monumen Stupa Buddha Terbesar di Dunia"
+  },
+  {
+    "id": "REP_JATENG_06",
+    "province_name": "Jawa Tengah",
+    "category": "wastra",
+    "title": "Batik Tulis Canting Sidomukti",
+    "secondary_title": "Wastra Malam Canting Motif Pengantin Kebahagiaan"
+  },
+  {
+    "id": "REP-JATIM-MUSIK",
+    "province_name": "Jawa Timur",
+    "category": "alat_musik",
+    "title": "Terompet Reog Selompret",
+    "secondary_title": "Tiupan Bernada Tinggi Pengobar Reog"
+  },
+  {
+    "id": "REP_JATIM_05",
+    "province_name": "Jawa Timur",
+    "category": "arsitektur",
+    "title": "Gapura Bajang Ratu Majapahit",
+    "secondary_title": "Pintu Gerbang Paduraksa Bata Merah Trowulan"
+  },
+  {
+    "id": "REP-JATIM-BAJU",
+    "province_name": "Jawa Timur",
+    "category": "baju",
+    "title": "Busana Gandrung & Pesa\\",
+    "secondary_title": "Busana Emas Penari Blambangan"
+  },
+  {
+    "id": "REP-JATIM-HEWAN",
+    "province_name": "Jawa Timur",
+    "category": "hewan",
+    "title": "Ayam Bekisar Madura",
+    "secondary_title": "Kokok Melengking Satwa Endemik Madura"
+  },
+  {
+    "id": "REP_JTM_02",
+    "province_name": "Jawa Timur",
+    "category": "kuliner",
+    "title": "Rawon Daging Hitam Keluak Jawa Timur",
+    "secondary_title": "Sup Daging Sapi Kuah Hitam Rempah Eksotis"
+  },
+  {
+    "id": "REP_JATIM_02",
+    "province_name": "Jawa Timur",
+    "category": "kuliner",
+    "title": "Rawon Daging Sapi Kluwek",
+    "secondary_title": "Sup Daging Kuah Hitam Rempah Tertua di Dunia"
+  },
+  {
+    "id": "REP_JTM_01",
+    "province_name": "Jawa Timur",
+    "category": "seni_pertunjukan",
+    "title": "Reog Ponorogo Singo Barong",
+    "secondary_title": "Topeng Kepala Singa Raksasa Bulu Merak 50 Kg"
+  },
+  {
+    "id": "REP_JATIM_01",
+    "province_name": "Jawa Timur",
+    "category": "seni_pertunjukan",
+    "title": "Reog Ponorogo Singo Barong",
+    "secondary_title": "Tarian Singa Bermahkota Bulu Merak 50 Kg"
+  },
+  {
+    "id": "REP_JATIM_03",
+    "province_name": "Jawa Timur",
+    "category": "seni_pertunjukan",
+    "title": "Tari Gandrung Banyuwangi",
+    "secondary_title": "Tarian Anggun Persembahan Dewi Kemakmuran Padi"
+  },
+  {
+    "id": "REP-JATIM-SENJATA",
+    "province_name": "Jawa Timur",
+    "category": "senjata",
+    "title": "Celurit Sakera Madura",
+    "secondary_title": "Senjata Lengkung Ksatria Madura"
+  },
+  {
+    "id": "REP_JATIM_04",
+    "province_name": "Jawa Timur",
+    "category": "senjata",
+    "title": "Celurit Sakral Madura",
+    "secondary_title": "Bilah Melengkung Bulan Sabit Pembela Martabat"
+  },
+  {
+    "id": "REP_JTM_03",
+    "province_name": "Jawa Timur",
+    "category": "senjata",
+    "title": "Keris Surya Majapahit & Celurit Madura",
+    "secondary_title": "Bilah Surya Kencana & Senjata Lengkung Pendekar"
+  },
+  {
+    "id": "REP-JATIM-TEMPAT",
+    "province_name": "Jawa Timur",
+    "category": "tempat",
+    "title": "Topeng Reog Ponorogo",
+    "secondary_title": "Dadak Merak 50 Kg Kekuatan Gigi Warok"
+  },
+  {
+    "id": "REP_JATIM_06",
+    "province_name": "Jawa Timur",
+    "category": "wastra",
+    "title": "Batik Tulis Gentongan Madura",
+    "secondary_title": "Wastra Warna Menyala Rendaman Gentong Alami"
+  },
+  {
+    "id": "REP_KALBAR_04",
+    "province_name": "Kalimantan Barat",
+    "category": "alat_musik",
+    "title": "Sape Dayak Petik Kayu Adau",
+    "secondary_title": "Alat Musik Petik Akustik Ukir Melodi Magis Hutan"
+  },
+  {
+    "id": "REP-KALBAR-MUSIK",
+    "province_name": "Kalimantan Barat",
+    "category": "alat_musik",
+    "title": "Tuma Gendang Dayak",
+    "secondary_title": "Tabuhan Kulit Labi-Labi Panjang"
+  },
+  {
+    "id": "REP_KALBAR_02",
+    "province_name": "Kalimantan Barat",
+    "category": "arsitektur",
+    "title": "Rumah Radakng Betang Panjang",
+    "secondary_title": "Rumah Panggung Kayu Belian Terpanjang di Indonesia"
+  },
+  {
+    "id": "REP-KALBAR-BAJU",
+    "province_name": "Kalimantan Barat",
+    "category": "baju",
+    "title": "King Baba & Manik Dayak",
+    "secondary_title": "Busana Kulit Kayu Kapuo Alami"
+  },
+  {
+    "id": "REP-KALBAR-HEWAN",
+    "province_name": "Kalimantan Barat",
+    "category": "hewan",
+    "title": "Burung Enggang Gading",
+    "secondary_title": "Panglima Sayap Rimba Borneo"
+  },
+  {
+    "id": "REP_KALBAR_03",
+    "province_name": "Kalimantan Barat",
+    "category": "kuliner",
+    "title": "Bubur Pedas Sambas Daun Kesum",
+    "secondary_title": "Bubur Beras Sangrai Tumbuk 30 Daun Hutan Tropis"
+  },
+  {
+    "id": "REP_KALBAR_01",
+    "province_name": "Kalimantan Barat",
+    "category": "senjata",
+    "title": "Mandau Pusaka Dayak Kalimantan",
+    "secondary_title": "Senjata Pusaka Bertatah Tembaga Hulu Tanduk Rusa"
+  },
+  {
+    "id": "REP-KALBAR-SENJATA",
+    "province_name": "Kalimantan Barat",
+    "category": "senjata",
+    "title": "Mandau Terbang Dayak",
+    "secondary_title": "Bilah Baja Bertatah Kuningan"
+  },
+  {
+    "id": "REP-KALBAR-TEMPAT",
+    "province_name": "Kalimantan Barat",
+    "category": "tempat",
+    "title": "Rumah Radakng Panggung",
+    "secondary_title": "Rumah Panjang Terpanjang Nusantara"
+  },
+  {
+    "id": "REP_KALBAR_06",
+    "province_name": "Kalimantan Barat",
+    "category": "upacara_adat",
+    "title": "Ritual Syukur Panen Naik Dango",
+    "secondary_title": "Ritus Persembahan Padi Huma Kepada Nek Jubata"
+  },
+  {
+    "id": "REP_KALBAR_05",
+    "province_name": "Kalimantan Barat",
+    "category": "wastra",
+    "title": "Tenun Songket Sambas Cual",
+    "secondary_title": "Wastra Tenun Sutra Benang Emas Kesultanan Sambas"
+  },
+  {
+    "id": "REP_KALSEL_04",
+    "province_name": "Kalimantan Selatan",
+    "category": "alat_musik",
+    "title": "Musik Panting Akustik Banjar",
+    "secondary_title": "Instrumen Petik Berdawai Labu Kayu Berukir"
+  },
+  {
+    "id": "REP-KALSEL-MUSIK",
+    "province_name": "Kalimantan Selatan",
+    "category": "alat_musik",
+    "title": "Musik Panting Banjar",
+    "secondary_title": "Petikan Ceria Dawai Suku Banjar"
+  },
+  {
+    "id": "REP_KALSEL_05",
+    "province_name": "Kalimantan Selatan",
+    "category": "arsitektur",
+    "title": "Rumah Bubungan Tinggi Baanjung",
+    "secondary_title": "Istana Kayu Ulin Atap Terjal Kesultanan Banjar"
+  },
+  {
+    "id": "REP-KALSEL-BAJU",
+    "province_name": "Kalimantan Selatan",
+    "category": "baju",
+    "title": "Kain Sasirangan Jelujur",
+    "secondary_title": "Wastra Celup Pengusir Bala Putri Junjung Buih"
+  },
+  {
+    "id": "REP-KALSEL-HEWAN",
+    "province_name": "Kalimantan Selatan",
+    "category": "hewan",
+    "title": "Bekantan Hidung Panjang",
+    "secondary_title": "Monyet Belanda Rawa Barito"
+  },
+  {
+    "id": "REP_KALSEL_01",
+    "province_name": "Kalimantan Selatan",
+    "category": "kuliner",
+    "title": "Soto Banjar Ayam Kampung Asli",
+    "secondary_title": "Sup Ayam Berkuah Rempah Kapulaga & Susu"
+  },
+  {
+    "id": "REP_KALSEL_03",
+    "province_name": "Kalimantan Selatan",
+    "category": "seni_pertunjukan",
+    "title": "Tari Keraton Baksa Kembang",
+    "secondary_title": "Tarian Menyambut Tamu Rangkaian Melati Bogam"
+  },
+  {
+    "id": "REP-KALSEL-SENJATA",
+    "province_name": "Kalimantan Selatan",
+    "category": "senjata",
+    "title": "Keris Sampana Carita Banjar",
+    "secondary_title": "Pusaka Pasak Bumi Kesultanan Banjar"
+  },
+  {
+    "id": "REP-KALSEL-TEMPAT",
+    "province_name": "Kalimantan Selatan",
+    "category": "tempat",
+    "title": "Pasar Terapung Lok Baintan",
+    "secondary_title": "Perniagaan Perahu Jukung Sungai Martapura"
+  },
+  {
+    "id": "REP_KALSEL_06",
+    "province_name": "Kalimantan Selatan",
+    "category": "upacara_adat",
+    "title": "Pasar Terapung Lok Baintan",
+    "secondary_title": "Pusat Niaga Perahu Jukung Sungai Martapura"
+  },
+  {
+    "id": "REP_KALSEL_02",
+    "province_name": "Kalimantan Selatan",
+    "category": "wastra",
+    "title": "Kain Wastra Sasirangan",
+    "secondary_title": "Kain Rintang Jelujur Berajah Pengobatan Adat"
+  },
+  {
+    "id": "REP-KALTENG-MUSIK",
+    "province_name": "Kalimantan Tengah",
+    "category": "alat_musik",
+    "title": "Garantung Gong Dayak Ngaju",
+    "secondary_title": "Gong Perunggu Suara Alam Semesta"
+  },
+  {
+    "id": "REP_KALTENG_03",
+    "province_name": "Kalimantan Tengah",
+    "category": "arsitektur",
+    "title": "Rumah Betang Tumbang Malahoi",
+    "secondary_title": "Rumah Panggung Ulin Berhalaman Sandung Sapundu"
+  },
+  {
+    "id": "REP-KALTENG-BAJU",
+    "province_name": "Kalimantan Tengah",
+    "category": "baju",
+    "title": "Benang Bintik Batang Garing",
+    "secondary_title": "Batik Pohon Kehidupan Suku Dayak"
+  },
+  {
+    "id": "REP-KALTENG-HEWAN",
+    "province_name": "Kalimantan Tengah",
+    "category": "hewan",
+    "title": "Orangutan Tanjung Puting",
+    "secondary_title": "Kera Besar Penjaga Hutan Gambut"
+  },
+  {
+    "id": "REP_KALTENG_02",
+    "province_name": "Kalimantan Tengah",
+    "category": "kuliner",
+    "title": "Juhu Singkah Umbut Rotan",
+    "secondary_title": "Kuliner Pucuk Rotan Muda Berkuah Ikan Baung"
+  },
+  {
+    "id": "REP_KALTENG_06",
+    "province_name": "Kalimantan Tengah",
+    "category": "seni_pertunjukan",
+    "title": "Tari Perang Ksatria Mandau",
+    "secondary_title": "Tarian Ketangkasan Memutar Mandau & Tameng Talawang"
+  },
+  {
+    "id": "REP_KALTENG_04",
+    "province_name": "Kalimantan Tengah",
+    "category": "senjata",
+    "title": "Sipet Sumpit Berburu & Mandau",
+    "secondary_title": "Senjata Tiup Pemburu Damak Beracun Hutan Gambut"
+  },
+  {
+    "id": "REP-KALTENG-SENJATA",
+    "province_name": "Kalimantan Tengah",
+    "category": "senjata",
+    "title": "Sumpit Damek Belanga",
+    "secondary_title": "Senjata Tiup Anak Panah Beracun Ipoh"
+  },
+  {
+    "id": "REP-KALTENG-TEMPAT",
+    "province_name": "Kalimantan Tengah",
+    "category": "tempat",
+    "title": "Rumah Betang Kahayan",
+    "secondary_title": "Arsitektur Kayu Ulin Penuh Filosofi"
+  },
+  {
+    "id": "REP_KALTENG_01",
+    "province_name": "Kalimantan Tengah",
+    "category": "upacara_adat",
+    "title": "Upacara Sakral Tiwah Dayak",
+    "secondary_title": "Ritus Pemindahan Tulang Leluhur ke Sandung Suci"
+  },
+  {
+    "id": "REP_KALTENG_05",
+    "province_name": "Kalimantan Tengah",
+    "category": "wastra",
+    "title": "Batik Benang Bintik Batang Garing",
+    "secondary_title": "Wastra Simbol Pohon Hayat Kosmologis Kaharingan"
+  },
+  {
+    "id": "REP-KALTIM-MUSIK",
+    "province_name": "Kalimantan Timur",
+    "category": "alat_musik",
+    "title": "Kecapi Sampe Dayak",
+    "secondary_title": "Dawai Jiwa Rimba Belantara"
+  },
+  {
+    "id": "REP_KALTIM_05",
+    "province_name": "Kalimantan Timur",
+    "category": "alat_musik",
+    "title": "Sape Dayak Kenyah Mahakam",
+    "secondary_title": "Instrumen Petik Kayu Adau Nada Surgawi Hutan"
+  },
+  {
+    "id": "REP_KALTIM_03",
+    "province_name": "Kalimantan Timur",
+    "category": "arsitektur",
+    "title": "Rumah Lamin Adat Dayak Kenyah",
+    "secondary_title": "Rumah Panggung Kolosal Kayu Ulin Naga Aso"
+  },
+  {
+    "id": "REP-KALTIM-BAJU",
+    "province_name": "Kalimantan Timur",
+    "category": "baju",
+    "title": "Tenun Ulap Doyo Benuaq",
+    "secondary_title": "Wastra Serat Daun Alami Suku Dayak"
+  },
+  {
+    "id": "REP-KALTIM-HEWAN",
+    "province_name": "Kalimantan Timur",
+    "category": "hewan",
+    "title": "Pesut Mahakam",
+    "secondary_title": "Lumba-lumba Air Tawar Sungai Mahakam"
+  },
+  {
+    "id": "REP_KALTIM_04",
+    "province_name": "Kalimantan Timur",
+    "category": "kuliner",
+    "title": "Nasi Bekepor Daging Bumi Hangus",
+    "secondary_title": "Nasi Kuali Perunggu Ikan Asin Daging Rempah Kutai"
+  },
+  {
+    "id": "REP_KALTIM_01",
+    "province_name": "Kalimantan Timur",
+    "category": "seni_pertunjukan",
+    "title": "Tari Ritual Topeng Hudoq Dayak",
+    "secondary_title": "Tarian Sakral Penolak Hama Padi Burung Enggang"
+  },
+  {
+    "id": "REP-KALTIM-SENJATA",
+    "province_name": "Kalimantan Timur",
+    "category": "senjata",
+    "title": "Mandau Dayak Kenyah",
+    "secondary_title": "Pusaka Baja Pamor Berhulu Tanduk Rusa"
+  },
+  {
+    "id": "REP-KALTIM-TEMPAT",
+    "province_name": "Kalimantan Timur",
+    "category": "tempat",
+    "title": "Karst Sangkulirang Mangkalihat",
+    "secondary_title": "Gua Gambar Cadas Prasejarah Tertua Dunia"
+  },
+  {
+    "id": "REP_KALTIM_06",
+    "province_name": "Kalimantan Timur",
+    "category": "upacara_adat",
+    "title": "Festival Adat Erau Kesultanan Kutai",
+    "secondary_title": "Ritus Sakral Pembersihan Diri Belimbur Air Mahakam"
+  },
+  {
+    "id": "REP_KALTIM_02",
+    "province_name": "Kalimantan Timur",
+    "category": "wastra",
+    "title": "Tenun Serat Daun Ulap Doyo",
+    "secondary_title": "Wastra Alami Tenunan Pintalan Serat Daun Doyo"
+  },
+  {
+    "id": "REP-KALTARA-MUSIK",
+    "province_name": "Kalimantan Utara",
+    "category": "alat_musik",
+    "title": "Babun Tabuh Bulat",
+    "secondary_title": "Gendang Irama Pesta Panen Krayan"
+  },
+  {
+    "id": "REP_KALTARA_03",
+    "province_name": "Kalimantan Utara",
+    "category": "arsitektur",
+    "title": "Rumah Baloy Mayo Tidung",
+    "secondary_title": "Rumah Panggung Kayu Ulin Empat Balai Persidangan"
+  },
+  {
+    "id": "REP-KALTARA-BAJU",
+    "province_name": "Kalimantan Utara",
+    "category": "baju",
+    "title": "Busana Ta\\",
+    "secondary_title": "Rompi Kulit & Sulaman Manik Perak Ksatria"
+  },
+  {
+    "id": "REP_KALTARA_05",
+    "province_name": "Kalimantan Utara",
+    "category": "baju",
+    "title": "Pakaian Pengantin Sina Beranti",
+    "secondary_title": "Busana Beludru Kuning Emas Mahkota Jamang"
+  },
+  {
+    "id": "REP-KALTARA-HEWAN",
+    "province_name": "Kalimantan Utara",
+    "category": "hewan",
+    "title": "Beruang Madu Rimba Kayan",
+    "secondary_title": "Mamalia Cakar Kuat Hutan Primer"
+  },
+  {
+    "id": "REP_KALTARA_02",
+    "province_name": "Kalimantan Utara",
+    "category": "kuliner",
+    "title": "Kepiting Soka Saus Tarakan",
+    "secondary_title": "Kepiting Cangkang Lunak Goreng Krispi Renyah"
+  },
+  {
+    "id": "REP_KALTARA_01",
+    "province_name": "Kalimantan Utara",
+    "category": "seni_pertunjukan",
+    "title": "Tari Ketangkasan Bambu Lalatip",
+    "secondary_title": "Tarian Akrobatik Melompat di Sela Jepitan Bambu"
+  },
+  {
+    "id": "REP-KALTARA-SENJATA",
+    "province_name": "Kalimantan Utara",
+    "category": "senjata",
+    "title": "Mandau Dayak Lundayeh",
+    "secondary_title": "Baja Pusaka Ksatria Dataran Tinggi Krayan"
+  },
+  {
+    "id": "REP_KALTARA_06",
+    "province_name": "Kalimantan Utara",
+    "category": "senjata",
+    "title": "Mandau Pusaka Dayak Tahol",
+    "secondary_title": "Senjata Baja Tempa Berhulu Tulang Tanduk Rusa"
+  },
+  {
+    "id": "REP-KALTARA-TEMPAT",
+    "province_name": "Kalimantan Utara",
+    "category": "tempat",
+    "title": "TN Kayan Mentarang",
+    "secondary_title": "Benteng Rimba Primer Jantung Borneo"
+  },
+  {
+    "id": "REP_KALTARA_04",
+    "province_name": "Kalimantan Utara",
+    "category": "upacara_adat",
+    "title": "Pesta Bahari Iraw Tengkayu",
+    "secondary_title": "Pelarungan Perahu Padaw Tuju Dulung Pesisir"
+  },
+  {
+    "id": "REP_BABEL_03",
+    "province_name": "Kepulauan Bangka Belitung",
+    "category": "alat_musik",
+    "title": "Musik Dambus Kepala Kijang",
+    "secondary_title": "Instrumen Petik Berukir Kepala Rusa Akustik"
+  },
+  {
+    "id": "REP_BABEL_06",
+    "province_name": "Kepulauan Bangka Belitung",
+    "category": "baju",
+    "title": "Busana Pengantin Paksian Emas",
+    "secondary_title": "Mahkota Burung Hong Akulturasi Melayu Tionghoa"
+  },
+  {
+    "id": "REP_BABEL_01",
+    "province_name": "Kepulauan Bangka Belitung",
+    "category": "kuliner",
+    "title": "Lempah Kuning Ikan Nanas",
+    "secondary_title": "Sup Ikan Kuah Kuning Nanas Segar Terasi Tobelo"
+  },
+  {
+    "id": "REP_BABEL_04",
+    "province_name": "Kepulauan Bangka Belitung",
+    "category": "seni_pertunjukan",
+    "title": "Tari Campak Belitung",
+    "secondary_title": "Tarian Pergaulan Lincah Berbalas Pantun"
+  },
+  {
+    "id": "REP_BABEL_05",
+    "province_name": "Kepulauan Bangka Belitung",
+    "category": "upacara_adat",
+    "title": "Tradisi Nganggung Sepintu Sedulang",
+    "secondary_title": "Kenduri Gotong Royong Dulang Tudung Saji"
+  },
+  {
+    "id": "REP_BABEL_02",
+    "province_name": "Kepulauan Bangka Belitung",
+    "category": "wastra",
+    "title": "Kain Tenun Cual Bangka",
+    "secondary_title": "Tenun Ikat Songket Sutra Benang Emas Muntok"
+  },
+  {
+    "id": "REP-KEPRI-MUSIK",
+    "province_name": "Kepulauan Riau",
+    "category": "alat_musik",
+    "title": "Gendang Nobat Diraja",
+    "secondary_title": "Musik Orkes Sakral Kesultanan Lingga"
+  },
+  {
+    "id": "REP_KEPRI_05",
+    "province_name": "Kepulauan Riau",
+    "category": "alat_musik",
+    "title": "Kompang Tabuh Rebana Melayu",
+    "secondary_title": "Perkusi Kulit Kambing Ritmis Maritim"
+  },
+  {
+    "id": "REP_KEPRI_03",
+    "province_name": "Kepulauan Riau",
+    "category": "arsitektur",
+    "title": "Rumah Belah Bubung Kelong",
+    "secondary_title": "Arsitektur Panggung Kayu Pesisir Samudera"
+  },
+  {
+    "id": "REP-KEPRI-BAJU",
+    "province_name": "Kepulauan Riau",
+    "category": "baju",
+    "title": "Baju Kurung Teluk Belanga",
+    "secondary_title": "Kain Sutra Pesisir Segantang Lada"
+  },
+  {
+    "id": "REP-KEPRI-HEWAN",
+    "province_name": "Kepulauan Riau",
+    "category": "hewan",
+    "title": "Ikan Kakap Merah Natuna",
+    "secondary_title": "Raja Perairan Laut Natuna Utara"
+  },
+  {
+    "id": "REP_KEPRI_02",
+    "province_name": "Kepulauan Riau",
+    "category": "kuliner",
+    "title": "Otak-Otak Tenggiri Panggang",
+    "secondary_title": "Ikan Tenggiri Rempah Balut Daun Kelapa"
+  },
+  {
+    "id": "REP_KEPRI_04",
+    "province_name": "Kepulauan Riau",
+    "category": "seni_pertunjukan",
+    "title": "Gurindam Dua Belas Raja Ali Haji",
+    "secondary_title": "Mahakarya Sastra Adat Nilai Budi Pekerti"
+  },
+  {
+    "id": "REP-KEPRI-SENJATA",
+    "province_name": "Kepulauan Riau",
+    "category": "senjata",
+    "title": "Badik Tumbuk Lada",
+    "secondary_title": "Senjata Tikam Pendekar Bahari"
+  },
+  {
+    "id": "REP_KEPRI_06",
+    "province_name": "Kepulauan Riau",
+    "category": "senjata",
+    "title": "Keris Warisan Kesultanan Riau-Lingga",
+    "secondary_title": "Pusaka Bilah Pamor Emas Permaisuri"
+  },
+  {
+    "id": "REP-KEPRI-TEMPAT",
+    "province_name": "Kepulauan Riau",
+    "category": "tempat",
+    "title": "Pulau Penyengat Gurindam",
+    "secondary_title": "Pusat Bahasa Indonesia & Sastra Melayu"
+  },
+  {
+    "id": "REP_KEPRI_01",
+    "province_name": "Kepulauan Riau",
+    "category": "upacara_adat",
+    "title": "Upacara Tepuk Tepung Tawar",
+    "secondary_title": "Ritus Renjis Daun Setawar Sedingin"
+  },
+  {
+    "id": "REP-LPG-MUSIK",
+    "province_name": "Lampung",
+    "category": "alat_musik",
+    "title": "Gamolan Pekhing Bambu",
+    "secondary_title": "Gamelan Purba Bambu Tertua"
+  },
+  {
+    "id": "REP_LAMPUNG_05",
+    "province_name": "Lampung",
+    "category": "alat_musik",
+    "title": "Gamolan Pekhing Bambu Purba",
+    "secondary_title": "Instrumen Musik Bambu 8 Tangga Nada Nusantara"
+  },
+  {
+    "id": "REP_LAMPUNG_06",
+    "province_name": "Lampung",
+    "category": "arsitektur",
+    "title": "Rumah Nuwo Sesat Lamban",
+    "secondary_title": "Balai Adat Panggung Kolosal Persidangan Pepadun"
+  },
+  {
+    "id": "REP_LPG_01",
+    "province_name": "Lampung",
+    "category": "baju",
+    "title": "Kain Tapis Inuh Bersulam Benang Emas",
+    "secondary_title": "Wastra Tenun Tangan Berlambang Pohon Hayat"
+  },
+  {
+    "id": "REP_LAMPUNG_01",
+    "province_name": "Lampung",
+    "category": "baju",
+    "title": "Kain Tapis Sulam Benang Emas",
+    "secondary_title": "Wastra Tenun Tradisional Sulam Emas Adiluhung"
+  },
+  {
+    "id": "REP_LPG_02",
+    "province_name": "Lampung",
+    "category": "baju",
+    "title": "Mahkota Siger Emas Saibatin & Pepadun",
+    "secondary_title": "Lambang Kehormatan & Derajat Tertinggi Wanita"
+  },
+  {
+    "id": "REP-LPG-BAJU",
+    "province_name": "Lampung",
+    "category": "baju",
+    "title": "Siger Emas & Kain Tapis",
+    "secondary_title": "Mahkota Sembilan Lekuk & Tenun Benang Emas"
+  },
+  {
+    "id": "REP-LPG-HEWAN",
+    "province_name": "Lampung",
+    "category": "hewan",
+    "title": "Gajah Sumatera Way Kambas",
+    "secondary_title": "Suaka Konservasi Satwa Raksasa"
+  },
+  {
+    "id": "REP_LPG_03",
+    "province_name": "Lampung",
+    "category": "kuliner",
+    "title": "Seruit Ikan Baung Tempoyak",
+    "secondary_title": "Makan Bersama Ikan Bakar Sambal Durian"
+  },
+  {
+    "id": "REP_LAMPUNG_03",
+    "province_name": "Lampung",
+    "category": "kuliner",
+    "title": "Seruit Sambal Tempoyak Kweni",
+    "secondary_title": "Ikan Sungai Bakar Santap Bersama Tempoyak"
+  },
+  {
+    "id": "REP_LAMPUNG_04",
+    "province_name": "Lampung",
+    "category": "seni_pertunjukan",
+    "title": "Tari Cangget Gawi Adat",
+    "secondary_title": "Tarian Sakral Sidang Penobatan Gelar Bujang Gadis"
+  },
+  {
+    "id": "REP-LPG-SENJATA",
+    "province_name": "Lampung",
+    "category": "senjata",
+    "title": "Badik Terapang Pusaka",
+    "secondary_title": "Senjata Bangsawan Saibatin & Pepadun"
+  },
+  {
+    "id": "REP-LPG-TEMPAT",
+    "province_name": "Lampung",
+    "category": "tempat",
+    "title": "Menara Siger Bakauheni",
+    "secondary_title": "Gerbang Mahkota Emas Pulau Sumatera"
+  },
+  {
+    "id": "REP_LAMPUNG_02",
+    "province_name": "Lampung",
+    "category": "upacara_adat",
+    "title": "Mahkota Siger Emas Lampung",
+    "secondary_title": "Mahkota Keagungan Adat Lambang Kehormatan Wanita"
+  },
+  {
+    "id": "REP_MALUKU_06",
+    "province_name": "Maluku",
+    "category": "alat_musik",
+    "title": "Ansambel Tifa Totobuang",
+    "secondary_title": "Gong Perunggu Diatonis & Perkusi Tabuh Kayu"
+  },
+  {
+    "id": "REP-MALUKU-MUSIK",
+    "province_name": "Maluku",
+    "category": "alat_musik",
+    "title": "Tifa Totobuang Siwalima",
+    "secondary_title": "Tetabuhan Irama Ambon Kota Musik Dunia"
+  },
+  {
+    "id": "REP_MALUKU_03",
+    "province_name": "Maluku",
+    "category": "arsitektur",
+    "title": "Rumah Adat Baileo Siwa Lima",
+    "secondary_title": "Balai Panggung Kayu Terbuka Sembilan Tiang Penyangga"
+  },
+  {
+    "id": "REP-MALUKU-BAJU",
+    "province_name": "Maluku",
+    "category": "baju",
+    "title": "Kain Tenun Ikat Tanimbar",
+    "secondary_title": "Wastra Garis Alam Motif Perahu Ulerati"
+  },
+  {
+    "id": "REP-MALUKU-HEWAN",
+    "province_name": "Maluku",
+    "category": "hewan",
+    "title": "Burung Nuri Merah Maluku",
+    "secondary_title": "Burung Berbulu Merah Terang Kepulauan Rempah"
+  },
+  {
+    "id": "REP_MALUKU_02",
+    "province_name": "Maluku",
+    "category": "kuliner",
+    "title": "Papeda Kuah Kuning Pala Banda",
+    "secondary_title": "Pati Sagu Kenyal Kuah Ikan Rempah Biji Pala Asli"
+  },
+  {
+    "id": "REP_MALUKU_01",
+    "province_name": "Maluku",
+    "category": "seni_pertunjukan",
+    "title": "Tari Perang Ksatria Cakalele",
+    "secondary_title": "Tarian Ksatria Parang Salawaku Kobaran Pattimura"
+  },
+  {
+    "id": "REP-MALUKU-SENJATA",
+    "province_name": "Maluku",
+    "category": "senjata",
+    "title": "Parang & Salawaku Pattimura",
+    "secondary_title": "Perisai Bertatahkan Kulit Kerang Mutiara"
+  },
+  {
+    "id": "REP_MALUKU_04",
+    "province_name": "Maluku",
+    "category": "senjata",
+    "title": "Parang Salawaku Kulit Kerang",
+    "secondary_title": "Pedang Baja & Perisai Kayu Ramping Bertatah Mutiara"
+  },
+  {
+    "id": "REP-MALUKU-TEMPAT",
+    "province_name": "Maluku",
+    "category": "tempat",
+    "title": "Benteng Belgica Banda Neira",
+    "secondary_title": "Episentrum Jalur Rempah Pala Dunia"
+  },
+  {
+    "id": "REP_MALUKU_05",
+    "province_name": "Maluku",
+    "category": "wastra",
+    "title": "Tenun Ikat Pusaka Tanimbar",
+    "secondary_title": "Kain Tenun Tradisional Motif Tais Matan Rajawali"
+  },
+  {
+    "id": "REP-MALUT-MUSIK",
+    "province_name": "Maluku Utara",
+    "category": "alat_musik",
+    "title": "Cikir Tabuh Batok Tidore",
+    "secondary_title": "Ritme Maritim Kesultanan Tidore"
+  },
+  {
+    "id": "REP_MALUT_03",
+    "province_name": "Maluku Utara",
+    "category": "arsitektur",
+    "title": "Rumah Adat Sasadu Suku Sahu",
+    "secondary_title": "Balai Panggung Enam Pintu Masuk Perahu Kagunga"
+  },
+  {
+    "id": "REP-MALUT-BAJU",
+    "province_name": "Maluku Utara",
+    "category": "baju",
+    "title": "Baju Manteren Lamo Sultan",
+    "secondary_title": "Jubah Beludru Merah Sulaman Emas Ternate"
+  },
+  {
+    "id": "REP_MALUT_06",
+    "province_name": "Maluku Utara",
+    "category": "baju",
+    "title": "Busana Pengantin Manjojo Kesultanan",
+    "secondary_title": "Mahkota Bidadari Boki Beludru Ungu Sulam Emas"
+  },
+  {
+    "id": "REP-MALUT-HEWAN",
+    "province_name": "Maluku Utara",
+    "category": "hewan",
+    "title": "Burung Bidadari Halmahera",
+    "secondary_title": "Burung Surga Wallacea Berpita Putih"
+  },
+  {
+    "id": "REP_MALUT_02",
+    "province_name": "Maluku Utara",
+    "category": "kuliner",
+    "title": "Gohu Ikan Tuna Mentah Ternate",
+    "secondary_title": "Sashimi Tuna Segar Minyak Kelapa Panas Kenari"
+  },
+  {
+    "id": "REP_MALUT_01",
+    "province_name": "Maluku Utara",
+    "category": "seni_pertunjukan",
+    "title": "Tari Perang Heroik Soya-Soya",
+    "secondary_title": "Tarian Kemenangan Sultan Baabullah Mengusir Penjajah"
+  },
+  {
+    "id": "REP-MALUT-SENJATA",
+    "province_name": "Maluku Utara",
+    "category": "senjata",
+    "title": "Parang Kalawai Morotai",
+    "secondary_title": "Tombak Trisula Pelaut Pasifik"
+  },
+  {
+    "id": "REP_MALUT_04",
+    "province_name": "Maluku Utara",
+    "category": "senjata",
+    "title": "Parang Salawaku Halmahera",
+    "secondary_title": "Bilah Baja Pedang & Perisai Bertatah Cangkang Mutiara"
+  },
+  {
+    "id": "REP-MALUT-TEMPAT",
+    "province_name": "Maluku Utara",
+    "category": "tempat",
+    "title": "Benteng Tolukko & Cengkeh Afo",
+    "secondary_title": "Benteng Batu Karang & Pohon Cengkeh Tertua"
+  },
+  {
+    "id": "REP_MALUT_05",
+    "province_name": "Maluku Utara",
+    "category": "wastra",
+    "title": "Tenun Pualam Cengkeh Ternate",
+    "secondary_title": "Wastra Tenun Sutra Motif Bunga Cengkeh Pala Alami"
+  },
+  {
+    "id": "REP_NTB_03",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "alat_musik",
+    "title": "Gendang Beleq Kolosal Sasak",
+    "secondary_title": "Perkusi Tabuh Panjang Raksasa Musik Prajurit"
+  },
+  {
+    "id": "REP-NTB-MUSIK",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "alat_musik",
+    "title": "Gendang Beleq Sasak",
+    "secondary_title": "Gendang Raksasa Semangat Ksatria Perang"
+  },
+  {
+    "id": "REP_NTB_05",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "arsitektur",
+    "title": "Rumah Bale Tani Desa Sade",
+    "secondary_title": "Arsitektur Lantai Tanah Padat Atap Membungkuk"
+  },
+  {
+    "id": "REP-NTB-BAJU",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "baju",
+    "title": "Tenun Songket Sukarara",
+    "secondary_title": "Wastra Subahnale Buatan Tangan Gadis Sasak"
+  },
+  {
+    "id": "REP-NTB-HEWAN",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "hewan",
+    "title": "Kuda Liar Sumbawa",
+    "secondary_title": "Satwa Tangguh Sabana Tambora"
+  },
+  {
+    "id": "REP_NTB_02",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "kuliner",
+    "title": "Ayam Taliwang Bakar Pedas",
+    "secondary_title": "Ayam Kampung Muda Sambal Terasi Lengkare"
+  },
+  {
+    "id": "REP_NTB_01",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "seni_pertunjukan",
+    "title": "Tarung Tradisional Peresean",
+    "secondary_title": "Laga Ketangkasan Ksatria Rotan & Perisai Kulit"
+  },
+  {
+    "id": "REP_NTB_06",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "senjata",
+    "title": "Keris Sampari Pusaka Kesultanan Bima",
+    "secondary_title": "Bilah Baja Lurus Bertakhta Warangka Perak"
+  },
+  {
+    "id": "REP-NTB-SENJATA",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "senjata",
+    "title": "Tulup Suku Sasak",
+    "secondary_title": "Senjata Sumpit Tiup Berburu Sasak"
+  },
+  {
+    "id": "REP-NTB-TEMPAT",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "tempat",
+    "title": "Desa Sade & Gunung Rinjani",
+    "secondary_title": "Perkampungan Tradisi Jerami & Kaldera Suci"
+  },
+  {
+    "id": "REP_NTB_04",
+    "province_name": "Nusa Tenggara Barat",
+    "category": "wastra",
+    "title": "Tenun Songket Sukarara Subahnale",
+    "secondary_title": "Tenun Benang Emas Zikir Takjub Tradisional"
+  },
+  {
+    "id": "REP-NTT-MUSIK",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "alat_musik",
+    "title": "Alat Musik Sasando",
+    "secondary_title": "Dawai Merdu Daun Lontar Rote"
+  },
+  {
+    "id": "REP_NTT_01",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "alat_musik",
+    "title": "Sasando Daun Lontar Rote",
+    "secondary_title": "Instrumen Musik Petik Dawai Akustik Eksotis"
+  },
+  {
+    "id": "REP_NTT_02",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "arsitektur",
+    "title": "Rumah Kerucut Mbaru Niang Wae Rebo",
+    "secondary_title": "Arsitektur Rumah Adat Kerucut Lima Tingkat"
+  },
+  {
+    "id": "REP-NTT-BAJU",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "baju",
+    "title": "Tenun Ikat Kuda Sumba",
+    "secondary_title": "Wastra Pewarna Akar Mengkudu Alami"
+  },
+  {
+    "id": "REP-NTT-HEWAN",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "hewan",
+    "title": "Komodo Sang Naga Purba",
+    "secondary_title": "Kadal Terbesar Warisan Zaman Dinosaurus"
+  },
+  {
+    "id": "REP_NTT_03",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "kuliner",
+    "title": "Daging Asap Se'i Kayu Kosambi",
+    "secondary_title": "Daging Asap Tradisional Beraroma Daun Kosambi"
+  },
+  {
+    "id": "REP_NTT_04",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "seni_pertunjukan",
+    "title": "Tari Perang Caci Manggarai",
+    "secondary_title": "Atraksi Beladiri Cambuk Kulit Kerbau & Perisai"
+  },
+  {
+    "id": "REP-NTT-SENJATA",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "senjata",
+    "title": "Parang Kabeala Sumba",
+    "secondary_title": "Bilah Baja Tanduk Kerbau Penjaga Marwah"
+  },
+  {
+    "id": "REP_NTT_06",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "senjata",
+    "title": "Parang Katana Ksatria Sumba",
+    "secondary_title": "Senjata Baja Tempa Ksatria Berkuda Marapu"
+  },
+  {
+    "id": "REP-NTT-TEMPAT",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "tempat",
+    "title": "Danau Triwarna Kelimutu",
+    "secondary_title": "Tiga Kawah Berubah Warna Magis"
+  },
+  {
+    "id": "REP_NTT_05",
+    "province_name": "Nusa Tenggara Timur",
+    "category": "wastra",
+    "title": "Tenun Ikat Pusaka Sumba",
+    "secondary_title": "Wastra Pewarna Akar Mengkudu Motif Kuda Marapu"
+  },
+  {
+    "id": "REP_PAPUA_01",
+    "province_name": "Papua",
+    "category": "alat_musik",
+    "title": "Alat Musik Tifa Kulit Biawak",
+    "secondary_title": "Perkusi Tabung Kayu Membran Kulit Kadal Alami"
+  },
+  {
+    "id": "REP-PAPUA-MUSIK",
+    "province_name": "Papua",
+    "category": "alat_musik",
+    "title": "Tifa Sakral Asmat",
+    "secondary_title": "Gendang Membran Kulit Biawak & Darah"
+  },
+  {
+    "id": "REP_PAPUA_04",
+    "province_name": "Papua",
+    "category": "arsitektur",
+    "title": "Rumah Adat Kariwari Sentani",
+    "secondary_title": "Pusat Inisiasi Pemuda Kerucut Segi Delapan 30 Meter"
+  },
+  {
+    "id": "REP-PAPUA-BAJU",
+    "province_name": "Papua",
+    "category": "baju",
+    "title": "Tas Noken Rajut Anggrek",
+    "secondary_title": "Anyaman Serat Kulit Kayu Warisan Dunia"
+  },
+  {
+    "id": "REP-PAPUA-HEWAN",
+    "province_name": "Papua",
+    "category": "hewan",
+    "title": "Burung Cendrawasih Surga",
+    "secondary_title": "Pesona Kuning Emas Bird of Paradise"
+  },
+  {
+    "id": "REP_PAPUA_02",
+    "province_name": "Papua",
+    "category": "kuliner",
+    "title": "Papeda Kuah Kuning Ikan Gabus Sentani",
+    "secondary_title": "Pati Sagu Kenyal Kuah Kuning Rempah Danau"
+  },
+  {
+    "id": "REP_PAPUA_03",
+    "province_name": "Papua",
+    "category": "seni_pertunjukan",
+    "title": "Tari Pergaulan Yospan Pancar",
+    "secondary_title": "Tarian Dinamis Melompat Akrobatik Persaudaraan"
+  },
+  {
+    "id": "REP_PAPUA_06",
+    "province_name": "Papua",
+    "category": "senjata",
+    "title": "Belati Tulang Burung Kasuari",
+    "secondary_title": "Senjata Pusaka Pahat Tulang Kasuari Bertatah Bulu"
+  },
+  {
+    "id": "REP-PAPUA-SENJATA",
+    "province_name": "Papua",
+    "category": "senjata",
+    "title": "Tombak Kayu Besi Asmat",
+    "secondary_title": "Ukiran Magis Kepala Tulang Kasuari"
+  },
+  {
+    "id": "REP-PAPUA-TEMPAT",
+    "province_name": "Papua",
+    "category": "tempat",
+    "title": "Rumah Tradisional Honai",
+    "secondary_title": "Kearifan Jerami Lembah Baliem"
+  },
+  {
+    "id": "REP_PAPUA_05",
+    "province_name": "Papua",
+    "category": "wastra",
+    "title": "Lukisan Kulit Kayu Khombow",
+    "secondary_title": "Seni Lukis Tradisional Lembaran Kulit Pohon Sentani"
+  },
+  {
+    "id": "REP-PAPBAR-MUSIK",
+    "province_name": "Papua Barat",
+    "category": "alat_musik",
+    "title": "Krombi Bambu Dawai Tehit",
+    "secondary_title": "Alat Musik Petik Serat Bambu Alami"
+  },
+  {
+    "id": "REP_PABAR_02",
+    "province_name": "Papua Barat",
+    "category": "arsitektur",
+    "title": "Rumah Kaki Seribu Mod Aki Aksa",
+    "secondary_title": "Rumah Panggung Bertiang Ribuan Pilar Kayu Arfak"
+  },
+  {
+    "id": "REP-PAPBAR-BAJU",
+    "province_name": "Papua Barat",
+    "category": "baju",
+    "title": "Kain Rumput Seram & Mahkota Bulu",
+    "secondary_title": "Anyaman Serat Alam & Mahkota Kasuari"
+  },
+  {
+    "id": "REP-PAPBAR-HEWAN",
+    "province_name": "Papua Barat",
+    "category": "hewan",
+    "title": "Burung Kasuari Gelambir Ganda",
+    "secondary_title": "Burung Purba Raksasa Bermahkota Tanduk"
+  },
+  {
+    "id": "REP_PABAR_03",
+    "province_name": "Papua Barat",
+    "category": "kuliner",
+    "title": "Ikan Bakar Batu Saus Cabai Tumbuk",
+    "secondary_title": "Ikan Laut Panggang Hamparan Batu Kali Cabai Pedas"
+  },
+  {
+    "id": "REP_PABAR_04",
+    "province_name": "Papua Barat",
+    "category": "seni_pertunjukan",
+    "title": "Tari Persaudaraan Magasa Arfak",
+    "secondary_title": "Tarian Massal Bergandengan Tangan Melompat Ritmis"
+  },
+  {
+    "id": "REP-PAPBAR-SENJATA",
+    "province_name": "Papua Barat",
+    "category": "senjata",
+    "title": "Busur Bambu & Panah Kalawai",
+    "secondary_title": "Senjata Tulang Kasuari Pemburu Rimba"
+  },
+  {
+    "id": "REP_PABAR_06",
+    "province_name": "Papua Barat",
+    "category": "senjata",
+    "title": "Busur Panah Bambu Berburu Arfak",
+    "secondary_title": "Senjata Panah Tali Serat Rotan Pemburu Pegunungan"
+  },
+  {
+    "id": "REP-PAPBAR-TEMPAT",
+    "province_name": "Papua Barat",
+    "category": "tempat",
+    "title": "Kepulauan Karst Raja Ampat",
+    "secondary_title": "Ibu Kota Terumbu Karang Dunia Terindah"
+  },
+  {
+    "id": "REP_PABAR_05",
+    "province_name": "Papua Barat",
+    "category": "wastra",
+    "title": "Kain Timur Pusaka Suku Arfak",
+    "secondary_title": "Wastra Tenun Pusaka Berharga Jalur Sutra Kuno"
+  },
+  {
+    "id": "REP_PABAR_01",
+    "province_name": "Papua Barat",
+    "category": "wastra",
+    "title": "Noken Rajut Kulit Kayu Anggrek",
+    "secondary_title": "Tas Jaring Anyaman Tradisional Dahi Kepala UNESCO"
+  },
+  {
+    "id": "REP_PABARDA_04",
+    "province_name": "Papua Barat Daya",
+    "category": "arsitektur",
+    "title": "Rumah Kaki Seribu Suku Moi Pesisir",
+    "secondary_title": "Rumah Kayu Pesisir Bertiang Pancang Laut Dangkal"
+  },
+  {
+    "id": "REP_PABADA_03",
+    "province_name": "Papua Barat Daya",
+    "category": "baju",
+    "title": "Kain Tenun Timur Kain Timor Maybrat",
+    "secondary_title": "Kain Tenun Pertukaran Adat & Maskawin Bersejarah"
+  },
+  {
+    "id": "REP_PABARDA_02",
+    "province_name": "Papua Barat Daya",
+    "category": "kuliner",
+    "title": "Ikan Kuah Kuning Kelapa Muda Raja Ampat",
+    "secondary_title": "Ikan Kakap Laut Karang Kuah Kunyit Air Kelapa"
+  },
+  {
+    "id": "REP_PABARDA_01",
+    "province_name": "Papua Barat Daya",
+    "category": "seni_pertunjukan",
+    "title": "Orkes Musik Tari Suling Tambur",
+    "secondary_title": "Tarian Kolosal Tiup Suling Bambu & Genderang Tambur"
+  },
+  {
+    "id": "REP_PABADA_02",
+    "province_name": "Papua Barat Daya",
+    "category": "seni_pertunjukan",
+    "title": "Tari Mansorandak Injak Piring Biak-Raja Ampat",
+    "secondary_title": "Upacara Penyambutan Saudara yang Pulang Merantau"
+  },
+  {
+    "id": "REP_PABARDA_06",
+    "province_name": "Papua Barat Daya",
+    "category": "senjata",
+    "title": "Tombak Kalawai Cabang Lima",
+    "secondary_title": "Senjata Tradisional Pemburu Ikan Karang Bahari"
+  },
+  {
+    "id": "REP_PABADA_01",
+    "province_name": "Papua Barat Daya",
+    "category": "tempat",
+    "title": "Gugusan Karang Geopark Global Raja Ampat",
+    "secondary_title": "Pusat Keanekaragaman Hayati Laut Terkaya di Planet Bumi"
+  },
+  {
+    "id": "REP_PABARDA_05",
+    "province_name": "Papua Barat Daya",
+    "category": "upacara_adat",
+    "title": "Tradisi Konservasi Sasi Laut",
+    "secondary_title": "Hukum Adat Larangan Panen Demi Kelestarian Biota Laut"
+  },
+  {
+    "id": "REP_PABARDA_03",
+    "province_name": "Papua Barat Daya",
+    "category": "wastra",
+    "title": "Kain Timur Pusaka Maybrat",
+    "secondary_title": "Wastra Tenun Sakral Mahar Kehormatan Perkawinan"
+  },
+  {
+    "id": "REP_PALPEG_02",
+    "province_name": "Papua Pegunungan",
+    "category": "alat_musik",
+    "title": "Alat Musik Tiup Getar Pikon Bambu",
+    "secondary_title": "Instrumen Musik Rongga Mulut Tradisional Suku Dani"
+  },
+  {
+    "id": "REP_PALPEG_01",
+    "province_name": "Papua Pegunungan",
+    "category": "arsitektur",
+    "title": "Rumah Adat Honai Lembah Baliem",
+    "secondary_title": "Rumah Bundar Kubah Jerami Alang-Alang Tebal Penahan Dingin"
+  },
+  {
+    "id": "REP_PAPEG_01",
+    "province_name": "Papua Pegunungan",
+    "category": "arsitektur",
+    "title": "Rumah Honai Bundar Beratap Jerami",
+    "secondary_title": "Rumah Kayu Panggung Tanpa Jendela Penahan Hawa Dingin"
+  },
+  {
+    "id": "REP_PALPEG_04",
+    "province_name": "Papua Pegunungan",
+    "category": "kuliner",
+    "title": "Ubi Hipere Bakar Batu Barapen",
+    "secondary_title": "Ubi Jalar Manis Alami Panggang Lubang Batu Panas"
+  },
+  {
+    "id": "REP_PAPEG_03",
+    "province_name": "Papua Pegunungan",
+    "category": "kuliner",
+    "title": "Udang Selingkuh Danau Habema",
+    "secondary_title": "Udang Air Tawar Bertubuh Lobster Bercapit Kepiting"
+  },
+  {
+    "id": "REP_PALPEG_03",
+    "province_name": "Papua Pegunungan",
+    "category": "seni_pertunjukan",
+    "title": "Festival Budaya Lembah Baliem",
+    "secondary_title": "Atraksi Kolosal Simulasi Perang Ksatria Lembah"
+  },
+  {
+    "id": "REP_PALPEG_06",
+    "province_name": "Papua Pegunungan",
+    "category": "senjata",
+    "title": "Tombak Sege Kayu Besi Wamena",
+    "secondary_title": "Senjata Tombak Ksatria Lembah Baliem Pembela Suku"
+  },
+  {
+    "id": "REP_PAPEG_02",
+    "province_name": "Papua Pegunungan",
+    "category": "tempat",
+    "title": "Mumi Leluhur Jiwika Suku Dani (Mumi Wimontok Mabel)",
+    "secondary_title": "Pengawetan Alami Asap Ratusan Tahun Sang Panglima"
+  },
+  {
+    "id": "REP_PALPEG_05",
+    "province_name": "Papua Pegunungan",
+    "category": "wastra",
+    "title": "Noken Serat Kayu Lembah Baliem",
+    "secondary_title": "Tas Anyaman Tradisional Dahi Kepala Warisan Dunia"
+  },
+  {
+    "id": "REP_PALSEL_04",
+    "province_name": "Papua Selatan",
+    "category": "alat_musik",
+    "title": "Tifa Asmat Berukir Kepala Burung",
+    "secondary_title": "Perkusi Silinder Kayu Pegangan Ukir Kulit Biawak"
+  },
+  {
+    "id": "REP_PASEL_02",
+    "province_name": "Papua Selatan",
+    "category": "arsitektur",
+    "title": "Rumah Bujang Adat Jew Asmat",
+    "secondary_title": "Rumah Panjang Musyawarah Kaum Pria Adat"
+  },
+  {
+    "id": "REP_PALSEL_06",
+    "province_name": "Papua Selatan",
+    "category": "arsitektur",
+    "title": "Rumah Bujang Adat Jew Asmat",
+    "secondary_title": "Balai Panggung Kolosal 50 Meter Sanggar Pahat"
+  },
+  {
+    "id": "REP_PALSEL_02",
+    "province_name": "Papua Selatan",
+    "category": "arsitektur",
+    "title": "Rumah Tinggi Pohon Korowai",
+    "secondary_title": "Rumah Panggung di Atas Tajuk Pohon 50 Meter"
+  },
+  {
+    "id": "REP_PASEL_03",
+    "province_name": "Papua Selatan",
+    "category": "kuliner",
+    "title": "Sagu Sep Bakar Daging Rusa Merauke",
+    "secondary_title": "Kudapan Sagu Daun Pisang Isi Daging Padang Savana"
+  },
+  {
+    "id": "REP_PALSEL_03",
+    "province_name": "Papua Selatan",
+    "category": "kuliner",
+    "title": "Sagu Sep Panggang Daging Rusa",
+    "secondary_title": "Adonan Sagu Bakar Batu Isi Daging Rusa Gurih"
+  },
+  {
+    "id": "REP_PASEL_01",
+    "province_name": "Papua Selatan",
+    "category": "seni_pertunjukan",
+    "title": "Seni Ukir Kayu Tiang Mbis Suku Asmat",
+    "secondary_title": "Mahakarya Seni Pahat Penghormatan Arwah Leluhur"
+  },
+  {
+    "id": "REP_PALSEL_01",
+    "province_name": "Papua Selatan",
+    "category": "seni_pertunjukan",
+    "title": "Seni Ukir Pahat Kayu Asmat UNESCO",
+    "secondary_title": "Mahakarya Seni Pahat Patung Roh Leluhur Mbis"
+  },
+  {
+    "id": "REP_PALSEL_05",
+    "province_name": "Papua Selatan",
+    "category": "senjata",
+    "title": "Perisai Perang Jamas Asmat",
+    "secondary_title": "Tameng Ukir Kayu Belian Pewarna Alami Darah Kapur"
+  },
+  {
+    "id": "REP_PALTENG_03",
+    "province_name": "Papua Tengah",
+    "category": "arsitektur",
+    "title": "Rumah Emawa Suku Mee",
+    "secondary_title": "Rumah Kayu Atap Jerami Alang-Alang Penahan Dingin"
+  },
+  {
+    "id": "REP_PATENG_02",
+    "province_name": "Papua Tengah",
+    "category": "baju",
+    "title": "Noken Serat Anggrek Emas Nabire",
+    "secondary_title": "Anyaman Mewah Serat Batang Anggrek Hutan"
+  },
+  {
+    "id": "REP_PATENG_01",
+    "province_name": "Papua Tengah",
+    "category": "gaya_hidup",
+    "title": "Pesta Tradisi Bakar Batu (Barapen)",
+    "secondary_title": "Ritus Memasak Komunal & Perdamaian Antarsuku"
+  },
+  {
+    "id": "REP_PATENG_03",
+    "province_name": "Papua Tengah",
+    "category": "hewan",
+    "title": "Hiu Paus Teluk Cenderawasih (Rhincodon typus)",
+    "secondary_title": "Raksasa Jinak Laut Samudra Pasifik"
+  },
+  {
+    "id": "REP_PALTENG_04",
+    "province_name": "Papua Tengah",
+    "category": "kuliner",
+    "title": "Ayam Bakar Batu Ubi Manis Paniai",
+    "secondary_title": "Ayam Panggang Alami Lubang Batu Panas Daun Hutan"
+  },
+  {
+    "id": "REP_PALTENG_05",
+    "province_name": "Papua Tengah",
+    "category": "seni_pertunjukan",
+    "title": "Tari Perang Perdamaian Yuwi",
+    "secondary_title": "Tarian Vokal Heroik Menghentakkan Busur Panah Suku"
+  },
+  {
+    "id": "REP_PALTENG_06",
+    "province_name": "Papua Tengah",
+    "category": "senjata",
+    "title": "Busur Panah Wani Ksatria Mee",
+    "secondary_title": "Senjata Panah Tali Serat Rotan Bermata Kayu Besi"
+  },
+  {
+    "id": "REP_PALTENG_01",
+    "province_name": "Papua Tengah",
+    "category": "upacara_adat",
+    "title": "Upacara Bakar Batu Barapen Damai",
+    "secondary_title": "Ritus Masak Lubang Batu Panas Pemersatu Persaudaraan"
+  },
+  {
+    "id": "REP_PALTENG_02",
+    "province_name": "Papua Tengah",
+    "category": "wastra",
+    "title": "Noken Rajut Serat Anggrek Emas",
+    "secondary_title": "Tas Tradisional Rajutan Serat Batang Anggrek Kuning"
+  },
+  {
+    "id": "REP-RIAU-MUSIK",
+    "province_name": "Riau",
+    "category": "alat_musik",
+    "title": "Gambus Selodang",
+    "secondary_title": "Alat Musik Petik Dawai Melayu"
+  },
+  {
+    "id": "REP_RIAU_02",
+    "province_name": "Riau",
+    "category": "arsitektur",
+    "title": "Rumah Selaso Jatuh Kembar",
+    "secondary_title": "Balai Panggung Bertakhta Selembayung"
+  },
+  {
+    "id": "REP-RIAU-BAJU",
+    "province_name": "Riau",
+    "category": "baju",
+    "title": "Tanjak & Tenun Siak",
+    "secondary_title": "Mahkota Kain Lipat Ksatria Melayu"
+  },
+  {
+    "id": "REP-RIAU-HEWAN",
+    "province_name": "Riau",
+    "category": "hewan",
+    "title": "Burung Serindit Melayu",
+    "secondary_title": "Burung Paruh Bengkok Maskot Riau"
+  },
+  {
+    "id": "REP_RIAU_04",
+    "province_name": "Riau",
+    "category": "kuliner",
+    "title": "Gulai Belacan Udang Sungai",
+    "secondary_title": "Gulai Santan Pedas Gurih Terasi Belacan Bakar"
+  },
+  {
+    "id": "REP_RIAU_01",
+    "province_name": "Riau",
+    "category": "seni_pertunjukan",
+    "title": "Tari Zapin Siak Riau",
+    "secondary_title": "Tarian Langkah Santun Akulturasi Melayu Arab"
+  },
+  {
+    "id": "REP-RIAU-SENJATA",
+    "province_name": "Riau",
+    "category": "senjata",
+    "title": "Pedang Jenawi Melayu",
+    "secondary_title": "Bilah Baja Lurus Panglima Siak"
+  },
+  {
+    "id": "REP_RIAU_05",
+    "province_name": "Riau",
+    "category": "senjata",
+    "title": "Pedang Jenawi Panglima Melayu",
+    "secondary_title": "Pedang Lurus Perang Bermata Satu"
+  },
+  {
+    "id": "REP-RIAU-TEMPAT",
+    "province_name": "Riau",
+    "category": "tempat",
+    "title": "Istana Asserayah Hasyimiah",
+    "secondary_title": "Istana Matahari Timur Kesultanan Siak"
+  },
+  {
+    "id": "REP_RIAU_06",
+    "province_name": "Riau",
+    "category": "upacara_adat",
+    "title": "Perkawinan Adat Berinai Lebat",
+    "secondary_title": "Ritus Daun Inai & Balas Pantun Pintu"
+  },
+  {
+    "id": "REP_RIAU_03",
+    "province_name": "Riau",
+    "category": "wastra",
+    "title": "Tenun Siak Songket Emas",
+    "secondary_title": "Wastra Sutra Bertekat Benang Emas Kerajaan"
+  },
+  {
+    "id": "REP-SULBAR-MUSIK",
+    "province_name": "Sulawesi Barat",
+    "category": "alat_musik",
+    "title": "Calong Bambu Mandar",
+    "secondary_title": "Perkusi Bambu Tabung Berdawai"
+  },
+  {
+    "id": "REP_SULBAR_04",
+    "province_name": "Sulawesi Barat",
+    "category": "arsitektur",
+    "title": "Perahu Layar Sandeq Mandar",
+    "secondary_title": "Perahu Layar Bercadik Tertipis Tercepat di Dunia"
+  },
+  {
+    "id": "REP_SULBAR_06",
+    "province_name": "Sulawesi Barat",
+    "category": "arsitektur",
+    "title": "Rumah Panggung Boyang Mandar",
+    "secondary_title": "Rumah Kayu Pesisir Bertiang 30 Pilar Atap Tombong"
+  },
+  {
+    "id": "REP-SULBAR-BAJU",
+    "province_name": "Sulawesi Barat",
+    "category": "baju",
+    "title": "Tenun Sa\\",
+    "secondary_title": "Sarung Sutra Kemilau Kebanggaan Suku Mandar"
+  },
+  {
+    "id": "REP-SULBAR-HEWAN",
+    "province_name": "Sulawesi Barat",
+    "category": "hewan",
+    "title": "Burung Rangkong Mandar",
+    "secondary_title": "Burung Berparuh Besar Penunggu Pesisir"
+  },
+  {
+    "id": "REP_SULBAR_02",
+    "province_name": "Sulawesi Barat",
+    "category": "kuliner",
+    "title": "Jepa Sagu Bakar & Bau Peapi",
+    "secondary_title": "Lempengan Sagu Bakar Kuali Ikan Kuah Kuning"
+  },
+  {
+    "id": "REP_SULBAR_05",
+    "province_name": "Sulawesi Barat",
+    "category": "senjata",
+    "title": "Badik Gayang Pusaka Mandar",
+    "secondary_title": "Bilah Baja Pamor Kurissi Hulu Ukir Kayu Kemuning"
+  },
+  {
+    "id": "REP-SULBAR-SENJATA",
+    "province_name": "Sulawesi Barat",
+    "category": "senjata",
+    "title": "Badik Gayatri Mandar",
+    "secondary_title": "Senjata Pamor Daun Sukun Pelindung Diri"
+  },
+  {
+    "id": "REP-SULBAR-TEMPAT",
+    "province_name": "Sulawesi Barat",
+    "category": "tempat",
+    "title": "Rumah Adat Boyang Mamuju",
+    "secondary_title": "Rumah Panggung Beratap Bertingkat Mandar"
+  },
+  {
+    "id": "REP_SULBAR_01",
+    "province_name": "Sulawesi Barat",
+    "category": "upacara_adat",
+    "title": "Tradisi Kuda Menari Sayyang Pattu'du",
+    "secondary_title": "Arak-arakan Pengantin Berkuda Menari Ritmis"
+  },
+  {
+    "id": "REP_SULBAR_03",
+    "province_name": "Sulawesi Barat",
+    "category": "wastra",
+    "title": "Tenun Sutra Sa'be Mandar",
+    "secondary_title": "Sarung Sutra Berkilau Motif Kotak Sure Salaka"
+  },
+  {
+    "id": "REP-SULSEL-MUSIK",
+    "province_name": "Sulawesi Selatan",
+    "category": "alat_musik",
+    "title": "Gesok-Gesok Keso",
+    "secondary_title": "Rebab Pembawa Epos I La Galigo"
+  },
+  {
+    "id": "REP_SULSEL_01",
+    "province_name": "Sulawesi Selatan",
+    "category": "arsitektur",
+    "title": "Kapal Layar Pinisi Bulukumba",
+    "secondary_title": "Mahakarya Perahu Kayu Layar Pelaut Ulung Dunia"
+  },
+  {
+    "id": "REP_SULSEL_03",
+    "province_name": "Sulawesi Selatan",
+    "category": "arsitektur",
+    "title": "Rumah Tongkonan Toraja",
+    "secondary_title": "Arsitektur Panggung Kayu Atap Perahu Menjulang"
+  },
+  {
+    "id": "REP_SULSEL_04",
+    "province_name": "Sulawesi Selatan",
+    "category": "baju",
+    "title": "Baju Bodo & Sarung Sutra Sabbe",
+    "secondary_title": "Busana Tradisional Tertua di Dunia Khas Bugis"
+  },
+  {
+    "id": "REP-SULSEL-BAJU",
+    "province_name": "Sulawesi Selatan",
+    "category": "baju",
+    "title": "Baju Bodo Sutra Sengkang",
+    "secondary_title": "Busana Tertua Segi Empat Transparan"
+  },
+  {
+    "id": "REP-SULSEL-HEWAN",
+    "province_name": "Sulawesi Selatan",
+    "category": "hewan",
+    "title": "Kupu-Kupu Kerajaan Bantimurung",
+    "secondary_title": "The Kingdom of Butterflies Alfred Wallace"
+  },
+  {
+    "id": "REP_SULSEL_02",
+    "province_name": "Sulawesi Selatan",
+    "category": "kuliner",
+    "title": "Coto Makassar Kuah Kacang 40 Bumbu",
+    "secondary_title": "Sup Daging Sapi Rempah Kental Mangkuk Tanah Liat"
+  },
+  {
+    "id": "REP_SULSEL_05",
+    "province_name": "Sulawesi Selatan",
+    "category": "seni_pertunjukan",
+    "title": "Tari Kipas Pakarena Gowa",
+    "secondary_title": "Tarian Kipas Anggun Irama Genderang Gandrang Cepat"
+  },
+  {
+    "id": "REP-SULSEL-SENJATA",
+    "province_name": "Sulawesi Selatan",
+    "category": "senjata",
+    "title": "Badik Gecong Luwu",
+    "secondary_title": "Pusaka Bertuah Pamor Kurissi Bugis"
+  },
+  {
+    "id": "REP_SULSEL_06",
+    "province_name": "Sulawesi Selatan",
+    "category": "senjata",
+    "title": "Badik Gecong Pamor Kurissi",
+    "secondary_title": "Senjata Pusaka Pembela Kehormatan Diri Siri'"
+  },
+  {
+    "id": "REP-SULSEL-TEMPAT",
+    "province_name": "Sulawesi Selatan",
+    "category": "tempat",
+    "title": "Perahu Layar Phinisi & Tongkonan",
+    "secondary_title": "Mahakarya Pelaut Bugis & Atap Perahu Toraja"
+  },
+  {
+    "id": "REP_SULTENG_06",
+    "province_name": "Sulawesi Tengah",
+    "category": "alat_musik",
+    "title": "Ansambel Kakula Gong Perunggu",
+    "secondary_title": "Deretan Gong Kecil Berlaras Nada Pentatonis"
+  },
+  {
+    "id": "REP-SULTENG-MUSIK",
+    "province_name": "Sulawesi Tengah",
+    "category": "alat_musik",
+    "title": "Geso-Geso Tempurung Kelapa",
+    "secondary_title": "Rebab Dawai Tunggal Penggesek Jiwa"
+  },
+  {
+    "id": "REP_SULTENG_04",
+    "province_name": "Sulawesi Tengah",
+    "category": "arsitektur",
+    "title": "Rumah Tambi Piramida Kerucut",
+    "secondary_title": "Rumah Panggung Atap Ijuk Terjal Tanduk Kerbau"
+  },
+  {
+    "id": "REP-SULTENG-BAJU",
+    "province_name": "Sulawesi Tengah",
+    "category": "baju",
+    "title": "Kain Kulit Kayu Fuya",
+    "secondary_title": "Tekstil Tertua Ketukan Pohon Beringin"
+  },
+  {
+    "id": "REP-SULTENG-HEWAN",
+    "province_name": "Sulawesi Tengah",
+    "category": "hewan",
+    "title": "Babirusa & Burung Maleo",
+    "secondary_title": "Satwa Bertaring Melengkung & Telur Pasir Panas"
+  },
+  {
+    "id": "REP_SULTENG_02",
+    "province_name": "Sulawesi Tengah",
+    "category": "kuliner",
+    "title": "Kaledo Kaki Lembu Donggala",
+    "secondary_title": "Sup Sumsum Tulang Sapi Kuah Asam Jawa Pedas"
+  },
+  {
+    "id": "REP_SULTENG_03",
+    "province_name": "Sulawesi Tengah",
+    "category": "seni_pertunjukan",
+    "title": "Tari Dero Lingkaran Persaudaraan",
+    "secondary_title": "Tarian Massal Bergandengan Tangan Semalam Suntuk"
+  },
+  {
+    "id": "REP-SULTENG-SENJATA",
+    "province_name": "Sulawesi Tengah",
+    "category": "senjata",
+    "title": "Pasatimpo Pusaka Kaili",
+    "secondary_title": "Senjata Tajam Bergagang Bengkok Magis"
+  },
+  {
+    "id": "REP-SULTENG-TEMPAT",
+    "province_name": "Sulawesi Tengah",
+    "category": "tempat",
+    "title": "Megalitikum Lembah Bada",
+    "secondary_title": "Misteri Patung Kuno Tertua Nusantara"
+  },
+  {
+    "id": "REP_SULTENG_01",
+    "province_name": "Sulawesi Tengah",
+    "category": "wastra",
+    "title": "Pakaian Kulit Kayu Fuya Purba",
+    "secondary_title": "Wastra Serat Kulit Pohon Warisan Neolitikum UNESCO"
+  },
+  {
+    "id": "REP_SULTENG_05",
+    "province_name": "Sulawesi Tengah",
+    "category": "wastra",
+    "title": "Tenun Sutra Donggala Buya Bomba",
+    "secondary_title": "Wastra Tenun Sutra Halus Motif Bunga Tradisional"
+  },
+  {
+    "id": "REP-SULTRA-MUSIK",
+    "province_name": "Sulawesi Tenggara",
+    "category": "alat_musik",
+    "title": "Baasa Gong Muna",
+    "secondary_title": "Tabuhan Gong Pengiring Tarian Lariangi"
+  },
+  {
+    "id": "REP_SULTRA_01",
+    "province_name": "Sulawesi Tenggara",
+    "category": "arsitektur",
+    "title": "Benteng Keraton Wolio Buton",
+    "secondary_title": "Benteng Batu Kapur Karang Terluas di Dunia"
+  },
+  {
+    "id": "REP-SULTRA-BAJU",
+    "province_name": "Sulawesi Tenggara",
+    "category": "baju",
+    "title": "Tenun Tolaki & Buton",
+    "secondary_title": "Wastra Corak Leko Motif Daun Pakis"
+  },
+  {
+    "id": "REP-SULTRA-HEWAN",
+    "province_name": "Sulawesi Tenggara",
+    "category": "hewan",
+    "title": "Anoa Dataran Rendah",
+    "secondary_title": "Sapi Kerdil Endemik Hutan Buton"
+  },
+  {
+    "id": "REP_SULTRA_03",
+    "province_name": "Sulawesi Tenggara",
+    "category": "kuliner",
+    "title": "Sinonggi Sagu Kuah Palumara",
+    "secondary_title": "Pati Sagu Kenyal Gurih Ikan Kuah Kuning Belimbing"
+  },
+  {
+    "id": "REP_SULTRA_02",
+    "province_name": "Sulawesi Tenggara",
+    "category": "seni_pertunjukan",
+    "title": "Tari Persaudaraan Molulo",
+    "secondary_title": "Tarian Massal Bergandengan Tangan Lingkaran Rukun"
+  },
+  {
+    "id": "REP-SULTRA-SENJATA",
+    "province_name": "Sulawesi Tenggara",
+    "category": "senjata",
+    "title": "Keris Meeto Buton",
+    "secondary_title": "Pusaka Bertatahkan Perak Kesultanan Buton"
+  },
+  {
+    "id": "REP_SULTRA_06",
+    "province_name": "Sulawesi Tenggara",
+    "category": "senjata",
+    "title": "Keris Pusaka Kesultanan Buton",
+    "secondary_title": "Bilah Luk Lima Bertatahkan Emas Sultan Murhum"
+  },
+  {
+    "id": "REP-SULTRA-TEMPAT",
+    "province_name": "Sulawesi Tenggara",
+    "category": "tempat",
+    "title": "Benteng Keraton Wolio Buton",
+    "secondary_title": "Benteng Keraton Terluas di Dunia"
+  },
+  {
+    "id": "REP_SULTRA_05",
+    "province_name": "Sulawesi Tenggara",
+    "category": "upacara_adat",
+    "title": "Ritus Hukum Adat Kalo Sara",
+    "secondary_title": "Lingkaran Rotan Suci Pemersatu Hukum Perdamaian"
+  },
+  {
+    "id": "REP_SULTRA_04",
+    "province_name": "Sulawesi Tenggara",
+    "category": "wastra",
+    "title": "Tenun Tradisional Masalili Muna",
+    "secondary_title": "Wastra Tenun Gedogan Pewarna Alami Daun Mangga"
+  },
+  {
+    "id": "REP-SULUT-MUSIK",
+    "province_name": "Sulawesi Utara",
+    "category": "alat_musik",
+    "title": "Kolintang Kayu Minahasa",
+    "secondary_title": "Gamelan Harmoni Kayu Cempaka"
+  },
+  {
+    "id": "REP_SULUT_01",
+    "province_name": "Sulawesi Utara",
+    "category": "alat_musik",
+    "title": "Musik Kolintang Kayu Minahasa",
+    "secondary_title": "Instrumen Perkusi Bilah Kayu Cempaka Warisan Dunia"
+  },
+  {
+    "id": "REP_SULUT_04",
+    "province_name": "Sulawesi Utara",
+    "category": "arsitektur",
+    "title": "Rumah Panggung Kayu Woloan",
+    "secondary_title": "Rumah Kayu Bongkar Pasang Anti-Gempa Bumi"
+  },
+  {
+    "id": "REP-SULUT-BAJU",
+    "province_name": "Sulawesi Utara",
+    "category": "baju",
+    "title": "Kain Tenun Bentenan Purba",
+    "secondary_title": "Wastra Tenun Serat Nanas & Bambu"
+  },
+  {
+    "id": "REP-SULUT-HEWAN",
+    "province_name": "Sulawesi Utara",
+    "category": "hewan",
+    "title": "Tarsius Spectrum Siau",
+    "secondary_title": "Primata Mungil Malam Mata Bola"
+  },
+  {
+    "id": "REP_SULUT_02",
+    "province_name": "Sulawesi Utara",
+    "category": "kuliner",
+    "title": "Tinutuan Bubur Manado Asli",
+    "secondary_title": "Bubur Labu Kuning Sehat Daun Gedi & Dabu-Dabu"
+  },
+  {
+    "id": "REP_SULUT_03",
+    "province_name": "Sulawesi Utara",
+    "category": "seni_pertunjukan",
+    "title": "Tari Perang Kabasaran",
+    "secondary_title": "Tarian Ksatria Merah Menyala Pedang Santi"
+  },
+  {
+    "id": "REP-SULUT-SENJATA",
+    "province_name": "Sulawesi Utara",
+    "category": "senjata",
+    "title": "Pedang Santi Bara Kabasaran",
+    "secondary_title": "Pedang Baja Ksatria Tarian Perang"
+  },
+  {
+    "id": "REP_SULUT_06",
+    "province_name": "Sulawesi Utara",
+    "category": "senjata",
+    "title": "Pedang Santi Pusaka Ksatria",
+    "secondary_title": "Bilah Baja Lurus Tajam Hulu Ukir Kepala Burung"
+  },
+  {
+    "id": "REP-SULUT-TEMPAT",
+    "province_name": "Sulawesi Utara",
+    "category": "tempat",
+    "title": "Taman Laut Bunaken",
+    "secondary_title": "Dinding Karang Bawah Laut Kelas Dunia"
+  },
+  {
+    "id": "REP_SULUT_05",
+    "province_name": "Sulawesi Utara",
+    "category": "wastra",
+    "title": "Kain Tenun Sutra Bentenan",
+    "secondary_title": "Wastra Tenun Ikat Lungsi Langka Pewarna Alami"
+  },
+  {
+    "id": "REP_SUMBAR_06",
+    "province_name": "Sumatera Barat",
+    "category": "alat_musik",
+    "title": "Saluang & Talempong Pacik",
+    "secondary_title": "Tiup Bambu Melankolis & Gong Logam Ritmis"
+  },
+  {
+    "id": "REP-SUMBAR-MUSIK",
+    "province_name": "Sumatera Barat",
+    "category": "alat_musik",
+    "title": "Saluang Tradisi Minang",
+    "secondary_title": "Tiupan Syahdu Bambu Talang"
+  },
+  {
+    "id": "REP_SUMBAR_02",
+    "province_name": "Sumatera Barat",
+    "category": "arsitektur",
+    "title": "Rumah Gadang Bagonjong",
+    "secondary_title": "Arsitektur Tahan Gempa Simbol Kemenangan Adat"
+  },
+  {
+    "id": "REP-SUMBAR-BAJU",
+    "province_name": "Sumatera Barat",
+    "category": "baju",
+    "title": "Songket Pandai Sikek",
+    "secondary_title": "Kemilau Wastra Limpapeh Rumah Nan Gadang"
+  },
+  {
+    "id": "REP_SUMBAR_04",
+    "province_name": "Sumatera Barat",
+    "category": "baju",
+    "title": "Songket Pandai Sikek & Suntiang",
+    "secondary_title": "Tenun Emas Makao & Mahkota Pengantin 5 Kg"
+  },
+  {
+    "id": "REP-SUMBAR-HEWAN",
+    "province_name": "Sumatera Barat",
+    "category": "hewan",
+    "title": "Burung Kuau Raja",
+    "secondary_title": "Seratus Mata Rimba Bukit Barisan"
+  },
+  {
+    "id": "REP_SUMBAR_01",
+    "province_name": "Sumatera Barat",
+    "category": "kuliner",
+    "title": "Rendang Daging Minangkabau",
+    "secondary_title": "Mahakarya Kuliner Terlezat Dunia Warisan Leluhur"
+  },
+  {
+    "id": "REP_SUMBAR_03",
+    "province_name": "Sumatera Barat",
+    "category": "seni_pertunjukan",
+    "title": "Tari Piring & Randai",
+    "secondary_title": "Atraksi Menginjak Pecahan Piring Beling Kaca"
+  },
+  {
+    "id": "REP-SUMBAR-SENJATA",
+    "province_name": "Sumatera Barat",
+    "category": "senjata",
+    "title": "Karih Minangkabau",
+    "secondary_title": "Belati Saluak Pusaka Ninik Mamak"
+  },
+  {
+    "id": "REP_SUMBAR_05",
+    "province_name": "Sumatera Barat",
+    "category": "senjata",
+    "title": "Kurambiak Cakar Harimau",
+    "secondary_title": "Bilah Melengkung Silat Tradisional Harimau"
+  },
+  {
+    "id": "REP-SUMBAR-TEMPAT",
+    "province_name": "Sumatera Barat",
+    "category": "tempat",
+    "title": "Rumah Gadang Gonjong",
+    "secondary_title": "Arsitektur Adat Tahan Gempa"
+  },
+  {
+    "id": "REP-SUMSEL-MUSIK",
+    "province_name": "Sumatera Selatan",
+    "category": "alat_musik",
+    "title": "Genggong Besemah",
+    "secondary_title": "Alat Musik Getar Resonansi Mulut"
+  },
+  {
+    "id": "REP_SUMSEL_04",
+    "province_name": "Sumatera Selatan",
+    "category": "arsitektur",
+    "title": "Rumah Limas Kekijing",
+    "secondary_title": "Arsitektur Panggung Lima Tingkat Kehormatan"
+  },
+  {
+    "id": "REP_SUMSEL_05",
+    "province_name": "Sumatera Selatan",
+    "category": "baju",
+    "title": "Busana Pengantin Aesan Gede",
+    "secondary_title": "Pakaian Kebesaran Adat Bertatah Mahkota Emas"
+  },
+  {
+    "id": "REP-SUMSEL-BAJU",
+    "province_name": "Sumatera Selatan",
+    "category": "baju",
+    "title": "Songket Lepus Emas",
+    "secondary_title": "Kemilau Emas Kemaharajaan Sriwijaya"
+  },
+  {
+    "id": "REP-SUMSEL-HEWAN",
+    "province_name": "Sumatera Selatan",
+    "category": "hewan",
+    "title": "Ikan Belida Sungai Musi",
+    "secondary_title": "Ikan Purba Maskot Wong Kito"
+  },
+  {
+    "id": "REP_SUMSEL_01",
+    "province_name": "Sumatera Selatan",
+    "category": "kuliner",
+    "title": "Pempek Palembang Cuko Asli",
+    "secondary_title": "Ikon Kuliner Ikan Tenggiri Saus Gula Batok Hitam"
+  },
+  {
+    "id": "REP_SUMSEL_03",
+    "province_name": "Sumatera Selatan",
+    "category": "seni_pertunjukan",
+    "title": "Tari Gending Sriwijaya",
+    "secondary_title": "Tarian Sakral Sambutan Tamu Agung Tepak Emas"
+  },
+  {
+    "id": "REP_SUMSEL_06",
+    "province_name": "Sumatera Selatan",
+    "category": "senjata",
+    "title": "Tombak Trisula & Keris Palembang",
+    "secondary_title": "Pusaka Sakral Tiga Mata Senjata Maritim"
+  },
+  {
+    "id": "REP-SUMSEL-SENJATA",
+    "province_name": "Sumatera Selatan",
+    "category": "senjata",
+    "title": "Trisula Pusaka Palembang",
+    "secondary_title": "Tombak Mata Tiga Pengawal Mahkota"
+  },
+  {
+    "id": "REP-SUMSEL-TEMPAT",
+    "province_name": "Sumatera Selatan",
+    "category": "tempat",
+    "title": "Jembatan Ampera & Benteng Kuto Besak",
+    "secondary_title": "Ikon Megah Tepian Sungai Musi"
+  },
+  {
+    "id": "REP_SUMSEL_02",
+    "province_name": "Sumatera Selatan",
+    "category": "wastra",
+    "title": "Songket Lepus Emas Palembang",
+    "secondary_title": "Mahakarya Tenun Emas Bernilai Seni Tertinggi"
+  },
+  {
+    "id": "REP-SUMUT-MUSIK",
+    "province_name": "Sumatera Utara",
+    "category": "alat_musik",
+    "title": "Gordang Sambilan",
+    "secondary_title": "Sembilan Gendang Sakral Mandailing"
+  },
+  {
+    "id": "REP_SUMUT_05",
+    "province_name": "Sumatera Utara",
+    "category": "alat_musik",
+    "title": "Gordang Sambilan Mandailing",
+    "secondary_title": "Sembilan Genderang Dinamis Musik Kerajaan"
+  },
+  {
+    "id": "REP_SUMUT_03",
+    "province_name": "Sumatera Utara",
+    "category": "arsitektur",
+    "title": "Rumah Bolon Batak",
+    "secondary_title": "Lengkung Atap Pelana Pelindung Kaum"
+  },
+  {
+    "id": "REP-SUMUT-BAJU",
+    "province_name": "Sumatera Utara",
+    "category": "baju",
+    "title": "Kain Ulos Batak",
+    "secondary_title": "Wastra Sakral Danau Toba"
+  },
+  {
+    "id": "REP_SUMUT_01",
+    "province_name": "Sumatera Utara",
+    "category": "baju",
+    "title": "Tenun Ulos Ragidup Batak",
+    "secondary_title": "Wastra Suci Tenun Pengikat Jiwa & Restu"
+  },
+  {
+    "id": "REP-SUMUT-HEWAN",
+    "province_name": "Sumatera Utara",
+    "category": "hewan",
+    "title": "Burung Beo Nias",
+    "secondary_title": "Magihr Endemik Berparas Elok"
+  },
+  {
+    "id": "REP_SUMUT_04",
+    "province_name": "Sumatera Utara",
+    "category": "kuliner",
+    "title": "Arsik Ikan Mas Andaliman",
+    "secondary_title": "Olahan Ikan Berbumbu 'Merica Batak'"
+  },
+  {
+    "id": "REP_SUMUT_02",
+    "province_name": "Sumatera Utara",
+    "category": "seni_pertunjukan",
+    "title": "Tari Tor-Tor & Sigale-Gale",
+    "secondary_title": "Gerak Ritmis Persembahan Roh Leluhur"
+  },
+  {
+    "id": "REP-SUMUT-SENJATA",
+    "province_name": "Sumatera Utara",
+    "category": "senjata",
+    "title": "Piso Gaja Dompak",
+    "secondary_title": "Pusaka Sakral Raja Sisingamangaraja"
+  },
+  {
+    "id": "REP-SUMUT-TEMPAT",
+    "province_name": "Sumatera Utara",
+    "category": "tempat",
+    "title": "Istana Maimun Kesultanan Deli",
+    "secondary_title": "Kemegahan Arsitektur Melayu Mogul"
+  },
+  {
+    "id": "REP_SUMUT_06",
+    "province_name": "Sumatera Utara",
+    "category": "upacara_adat",
+    "title": "Lompat Batu Fahombo Nias",
+    "secondary_title": "Uji Nyali Monolit Kedewasaan Ksatria"
+  }
+]

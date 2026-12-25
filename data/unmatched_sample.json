@@ -1,0 +1,536 @@
+[
+  {
+    "id": "REP_BALI_04",
+    "prov": "Bali",
+    "title": "Tenun Ikat Ganda Gringsing",
+    "tags": "[\"Wastra\", \"Gringsing\", \"Tenganan\"]"
+  },
+  {
+    "id": "REP_BANTEN_04",
+    "prov": "Banten",
+    "title": "Batik Banten Motif Mandalikan",
+    "tags": "[\"Wastra\", \"Batik Banten\", \"Mandalikan\"]"
+  },
+  {
+    "id": "REP_BENGKULU_04",
+    "prov": "Bengkulu",
+    "title": "Tari Andun Bimbang Gedang",
+    "tags": "[\"Tari\", \"Andun\", \"Bimbang\"]"
+  },
+  {
+    "id": "REP_BENGKULU_06",
+    "prov": "Bengkulu",
+    "title": "Keris Bengkulu Luk Tiga",
+    "tags": "[\"Senjata\", \"Keris\", \"Bengkulu\"]"
+  },
+  {
+    "id": "REP_DIY_05",
+    "prov": "DI Yogyakarta",
+    "title": "Keris Kyai Joko Piturun",
+    "tags": "[\"Senjata\", \"Keris\", \"Keraton\"]"
+  },
+  {
+    "id": "REP_DIY_06",
+    "prov": "DI Yogyakarta",
+    "title": "Batik Motif Parang Rusak Barong",
+    "tags": "[\"UNESCO\", \"Batik\", \"Parang Rusak\"]"
+  },
+  {
+    "id": "REP_GORONTALO_04",
+    "prov": "Gorontalo",
+    "title": "Tari Selendang Saronde",
+    "tags": "[\"Tari\", \"Saronde\", \"Pernikahan\"]"
+  },
+  {
+    "id": "REP_GTO_03",
+    "prov": "Gorontalo",
+    "title": "Tari Dana-Dana Pergaulan Remaja",
+    "tags": "[\"Tari\", \"Dana-Dana\"]"
+  },
+  {
+    "id": "REP_JABAR_05",
+    "prov": "Jawa Barat",
+    "title": "Nasi Timbel Komplit Hayam Bakakak",
+    "tags": "[\"Kuliner\", \"Nasi Timbel\", \"Sunda\"]"
+  },
+  {
+    "id": "REP_JATENG_05",
+    "prov": "Jawa Tengah",
+    "title": "Keris Jawa Luk Sembilan Pamor Meteorit",
+    "tags": "[\"UNESCO\", \"Keris\", \"Senjata\", \"Pusaka\"]"
+  },
+  {
+    "id": "REP_JATENG_06",
+    "prov": "Jawa Tengah",
+    "title": "Batik Tulis Canting Sidomukti",
+    "tags": "[\"UNESCO\", \"Batik\", \"Wastra\", \"Jateng\"]"
+  },
+  {
+    "id": "REP_JTG_02",
+    "prov": "Jawa Tengah",
+    "title": "Keris Jawa Luk 7 Nagasasra",
+    "tags": "[\"UNESCO\", \"Keris\", \"Surakarta\"]"
+  },
+  {
+    "id": "REP_JATIM_04",
+    "prov": "Jawa Timur",
+    "title": "Celurit Sakral Madura",
+    "tags": "[\"Senjata\", \"Celurit\", \"Madura\"]"
+  },
+  {
+    "id": "REP_JATIM_06",
+    "prov": "Jawa Timur",
+    "title": "Batik Tulis Gentongan Madura",
+    "tags": "[\"Wastra\", \"Batik Madura\", \"Gentongan\"]"
+  },
+  {
+    "id": "REP_KALBAR_05",
+    "prov": "Kalimantan Barat",
+    "title": "Tenun Songket Sambas Cual",
+    "tags": "[\"Wastra\", \"Songket Sambas\", \"Tenun\"]"
+  },
+  {
+    "id": "REP_KALSEL_02",
+    "prov": "Kalimantan Selatan",
+    "title": "Kain Wastra Sasirangan",
+    "tags": "[\"Wastra\", \"Sasirangan\", \"Banjar\"]"
+  },
+  {
+    "id": "REP_KALSEL_03",
+    "prov": "Kalimantan Selatan",
+    "title": "Tari Keraton Baksa Kembang",
+    "tags": "[\"Tari\", \"Baksa Kembang\", \"Keraton\"]"
+  },
+  {
+    "id": "REP_KALSEL_04",
+    "prov": "Kalimantan Selatan",
+    "title": "Musik Panting Akustik Banjar",
+    "tags": "[\"Alat Musik\", \"Panting\", \"Banjar\"]"
+  },
+  {
+    "id": "REP-KALTENG-BAJU",
+    "prov": "Kalimantan Tengah",
+    "title": "Benang Bintik Batang Garing",
+    "tags": "[\"benang bintik\", \"baju\", \"kalteng\"]"
+  },
+  {
+    "id": "REP_KALTENG_05",
+    "prov": "Kalimantan Tengah",
+    "title": "Batik Benang Bintik Batang Garing",
+    "tags": "[\"Wastra\", \"Benang Bintik\", \"Batik\"]"
+  },
+  {
+    "id": "REP_KALTIM_01",
+    "prov": "Kalimantan Timur",
+    "title": "Tari Ritual Topeng Hudoq Dayak",
+    "tags": "[\"UNESCO\", \"Hudoq\", \"Tari\", \"Kaltim\"]"
+  },
+  {
+    "id": "REP_KALTIM_04",
+    "prov": "Kalimantan Timur",
+    "title": "Nasi Bekepor Daging Bumi Hangus",
+    "tags": "[\"Kuliner\", \"Nasi Bekepor\", \"Kutai\"]"
+  },
+  {
+    "id": "REP_KALTARA_01",
+    "prov": "Kalimantan Utara",
+    "title": "Tari Ketangkasan Bambu Lalatip",
+    "tags": "[\"Tari\", \"Lalatip\", \"Bambu\", \"Kaltara\"]"
+  },
+  {
+    "id": "REP_KALTARA_02",
+    "prov": "Kalimantan Utara",
+    "title": "Kepiting Soka Saus Tarakan",
+    "tags": "[\"Kuliner\", \"Kepiting Soka\", \"Tarakan\"]"
+  },
+  {
+    "id": "REP_BABEL_04",
+    "prov": "Kepulauan Bangka Belitung",
+    "title": "Tari Campak Belitung",
+    "tags": "[\"Tari\", \"Campak\", \"Belitung\"]"
+  },
+  {
+    "id": "REP_KEPRI_02",
+    "prov": "Kepulauan Riau",
+    "title": "Otak-Otak Tenggiri Panggang",
+    "tags": "[\"Kuliner\", \"Otak-Otak\", \"Tenggiri\", \"Kepri\"]"
+  },
+  {
+    "id": "REP_KEPRI_05",
+    "prov": "Kepulauan Riau",
+    "title": "Kompang Tabuh Rebana Melayu",
+    "tags": "[\"Alat Musik\", \"Kompang\", \"Melayu\"]"
+  },
+  {
+    "id": "REP_KEPRI_06",
+    "prov": "Kepulauan Riau",
+    "title": "Keris Warisan Kesultanan Riau-Lingga",
+    "tags": "[\"Senjata\", \"Keris\", \"Lingga\"]"
+  },
+  {
+    "id": "REP_LAMPUNG_04",
+    "prov": "Lampung",
+    "title": "Tari Cangget Gawi Adat",
+    "tags": "[\"Tari\", \"Cangget\", \"Begawi\"]"
+  },
+  {
+    "id": "REP_MALUKU_01",
+    "prov": "Maluku",
+    "title": "Tari Perang Ksatria Cakalele",
+    "tags": "[\"Tari\", \"Cakalele\", \"Pattimura\", \"Maluku\"]"
+  },
+  {
+    "id": "REP_MALUKU_04",
+    "prov": "Maluku",
+    "title": "Parang Salawaku Kulit Kerang",
+    "tags": "[\"Senjata\", \"Salawaku\", \"Parang\"]"
+  },
+  {
+    "id": "REP_MALUKU_05",
+    "prov": "Maluku",
+    "title": "Tenun Ikat Pusaka Tanimbar",
+    "tags": "[\"Wastra\", \"Tenun Tanimbar\", \"Ikat\"]"
+  },
+  {
+    "id": "REP_MALUKU_06",
+    "prov": "Maluku",
+    "title": "Ansambel Tifa Totobuang",
+    "tags": "[\"Alat Musik\", \"Totobuang\", \"Tifa\"]"
+  },
+  {
+    "id": "REP-MALUT-BAJU",
+    "prov": "Maluku Utara",
+    "title": "Baju Manteren Lamo Sultan",
+    "tags": "[\"manteren lamo\", \"baju\", \"ternate\"]"
+  },
+  {
+    "id": "REP_MALUT_01",
+    "prov": "Maluku Utara",
+    "title": "Tari Perang Heroik Soya-Soya",
+    "tags": "[\"Tari\", \"Soya Soya\", \"Ternate\", \"Malut\"]"
+  },
+  {
+    "id": "REP_MALUT_02",
+    "prov": "Maluku Utara",
+    "title": "Gohu Ikan Tuna Mentah Ternate",
+    "tags": "[\"Kuliner\", \"Gohu Ikan\", \"Ternate\"]"
+  },
+  {
+    "id": "REP_MALUT_04",
+    "prov": "Maluku Utara",
+    "title": "Parang Salawaku Halmahera",
+    "tags": "[\"Senjata\", \"Salawaku\", \"Tidore\"]"
+  },
+  {
+    "id": "REP_MALUT_05",
+    "prov": "Maluku Utara",
+    "title": "Tenun Pualam Cengkeh Ternate",
+    "tags": "[\"Wastra\", \"Tenun Ternate\", \"Cengkeh\"]"
+  },
+  {
+    "id": "REP-NTB-BAJU",
+    "prov": "Nusa Tenggara Barat",
+    "title": "Tenun Songket Sukarara",
+    "tags": "[\"sukarara\", \"tenun\", \"baju\", \"ntb\"]"
+  },
+  {
+    "id": "REP_NTB_04",
+    "prov": "Nusa Tenggara Barat",
+    "title": "Tenun Songket Sukarara Subahnale",
+    "tags": "[\"Wastra\", \"Songket\", \"Sukarara\"]"
+  },
+  {
+    "id": "REP_NTB_06",
+    "prov": "Nusa Tenggara Barat",
+    "title": "Keris Sampari Pusaka Kesultanan Bima",
+    "tags": "[\"Senjata\", \"Sampari\", \"Bima\"]"
+  },
+  {
+    "id": "REP_NTT_02",
+    "prov": "Nusa Tenggara Timur",
+    "title": "Rumah Kerucut Mbaru Niang Wae Rebo",
+    "tags": "[\"UNESCO\", \"Mbaru Niang\", \"Arsitektur\", \"Flores\"]"
+  },
+  {
+    "id": "REP_NTT_03",
+    "prov": "Nusa Tenggara Timur",
+    "title": "Daging Asap Se'i Kayu Kosambi",
+    "tags": "[\"Kuliner\", \"Sei Sapi\", \"Kupang\"]"
+  },
+  {
+    "id": "REP_NTT_05",
+    "prov": "Nusa Tenggara Timur",
+    "title": "Tenun Ikat Pusaka Sumba",
+    "tags": "[\"Wastra\", \"Tenun Sumba\", \"Marapu\"]"
+  },
+  {
+    "id": "REP_NTT_06",
+    "prov": "Nusa Tenggara Timur",
+    "title": "Parang Katana Ksatria Sumba",
+    "tags": "[\"Senjata\", \"Parang Sumba\", \"Pusaka\"]"
+  },
+  {
+    "id": "REP_PAPUA_01",
+    "prov": "Papua",
+    "title": "Alat Musik Tifa Kulit Biawak",
+    "tags": "[\"UNESCO\", \"Tifa\", \"Musik\", \"Papua\"]"
+  },
+  {
+    "id": "REP_PAPUA_03",
+    "prov": "Papua",
+    "title": "Tari Pergaulan Yospan Pancar",
+    "tags": "[\"Tari\", \"Yospan\", \"Biak\", \"Papua\"]"
+  },
+  {
+    "id": "REP_PAPUA_05",
+    "prov": "Papua",
+    "title": "Lukisan Kulit Kayu Khombow",
+    "tags": "[\"Wastra\", \"Khombow\", \"Seni\"]"
+  },
+  {
+    "id": "REP_PABAR_01",
+    "prov": "Papua Barat",
+    "title": "Noken Rajut Kulit Kayu Anggrek",
+    "tags": "[\"UNESCO\", \"Noken\", \"Wastra\", \"Papua Barat\"]"
+  },
+  {
+    "id": "REP_PABAR_03",
+    "prov": "Papua Barat",
+    "title": "Ikan Bakar Batu Saus Cabai Tumbuk",
+    "tags": "[\"Kuliner\", \"Ikan Bakar\", \"Manokwari\"]"
+  },
+  {
+    "id": "REP_PABAR_04",
+    "prov": "Papua Barat",
+    "title": "Tari Persaudaraan Magasa Arfak",
+    "tags": "[\"Tari\", \"Magasa\", \"Arfak\"]"
+  },
+  {
+    "id": "REP_PABAR_05",
+    "prov": "Papua Barat",
+    "title": "Kain Timur Pusaka Suku Arfak",
+    "tags": "[\"Wastra\", \"Kain Timur\", \"Pusaka\"]"
+  },
+  {
+    "id": "REP_PABAR_06",
+    "prov": "Papua Barat",
+    "title": "Busur Panah Bambu Berburu Arfak",
+    "tags": "[\"Senjata\", \"Panah\", \"Arfak\"]"
+  },
+  {
+    "id": "REP_PABADA_03",
+    "prov": "Papua Barat Daya",
+    "title": "Kain Tenun Timur Kain Timor Maybrat",
+    "tags": "[\"Wastra\", \"Kain Timor\", \"Maybrat\"]"
+  },
+  {
+    "id": "REP_PABARDA_03",
+    "prov": "Papua Barat Daya",
+    "title": "Kain Timur Pusaka Maybrat",
+    "tags": "[\"Wastra\", \"Kain Timur\", \"Maybrat\"]"
+  },
+  {
+    "id": "REP_PABARDA_06",
+    "prov": "Papua Barat Daya",
+    "title": "Tombak Kalawai Cabang Lima",
+    "tags": "[\"Senjata\", \"Kalawai\", \"Bahari\"]"
+  },
+  {
+    "id": "REP_PALPEG_02",
+    "prov": "Papua Pegunungan",
+    "title": "Alat Musik Tiup Getar Pikon Bambu",
+    "tags": "[\"UNESCO\", \"Pikon\", \"Musik\", \"Dani\"]"
+  },
+  {
+    "id": "REP_PALPEG_04",
+    "prov": "Papua Pegunungan",
+    "title": "Ubi Hipere Bakar Batu Barapen",
+    "tags": "[\"Kuliner\", \"Hipere\", \"Bakar Batu\"]"
+  },
+  {
+    "id": "REP_PALPEG_06",
+    "prov": "Papua Pegunungan",
+    "title": "Tombak Sege Kayu Besi Wamena",
+    "tags": "[\"Senjata\", \"Tombak Sege\", \"Dani\"]"
+  },
+  {
+    "id": "REP_PAPEG_03",
+    "prov": "Papua Pegunungan",
+    "title": "Udang Selingkuh Danau Habema",
+    "tags": "[\"Kuliner\", \"Udang Selingkuh\"]"
+  },
+  {
+    "id": "REP_PALSEL_01",
+    "prov": "Papua Selatan",
+    "title": "Seni Ukir Pahat Kayu Asmat UNESCO",
+    "tags": "[\"UNESCO\", \"Asmat\", \"Ukir\", \"Pahat\"]"
+  },
+  {
+    "id": "REP_PALSEL_03",
+    "prov": "Papua Selatan",
+    "title": "Sagu Sep Panggang Daging Rusa",
+    "tags": "[\"Kuliner\", \"Sagu Sep\", \"Rusa\", \"Merauke\"]"
+  },
+  {
+    "id": "REP_PALSEL_04",
+    "prov": "Papua Selatan",
+    "title": "Tifa Asmat Berukir Kepala Burung",
+    "tags": "[\"Alat Musik\", \"Tifa\", \"Asmat\"]"
+  },
+  {
+    "id": "REP_PALSEL_05",
+    "prov": "Papua Selatan",
+    "title": "Perisai Perang Jamas Asmat",
+    "tags": "[\"Senjata\", \"Perisai\", \"Asmat\"]"
+  },
+  {
+    "id": "REP_PASEL_03",
+    "prov": "Papua Selatan",
+    "title": "Sagu Sep Bakar Daging Rusa Merauke",
+    "tags": "[\"Kuliner\", \"Sagu Sep\", \"Merauke\"]"
+  },
+  {
+    "id": "REP_PALTENG_02",
+    "prov": "Papua Tengah",
+    "title": "Noken Rajut Serat Anggrek Emas",
+    "tags": "[\"UNESCO\", \"Noken\", \"Anggrek\", \"Paniai\"]"
+  },
+  {
+    "id": "REP_PALTENG_04",
+    "prov": "Papua Tengah",
+    "title": "Ayam Bakar Batu Ubi Manis Paniai",
+    "tags": "[\"Kuliner\", \"Bakar Batu\", \"Paniai\"]"
+  },
+  {
+    "id": "REP_PALTENG_05",
+    "prov": "Papua Tengah",
+    "title": "Tari Perang Perdamaian Yuwi",
+    "tags": "[\"Tari\", \"Yuwi\", \"Kesenian\"]"
+  },
+  {
+    "id": "REP_PALTENG_06",
+    "prov": "Papua Tengah",
+    "title": "Busur Panah Wani Ksatria Mee",
+    "tags": "[\"Senjata\", \"Panah Wani\", \"Mee\"]"
+  },
+  {
+    "id": "REP_PATENG_02",
+    "prov": "Papua Tengah",
+    "title": "Noken Serat Anggrek Emas Nabire",
+    "tags": "[\"UNESCO\", \"Noken Anggrek\", \"Nabire\"]"
+  },
+  {
+    "id": "REP_RIAU_04",
+    "prov": "Riau",
+    "title": "Gulai Belacan Udang Sungai",
+    "tags": "[\"Kuliner\", \"Gulai Belacan\", \"Riau\"]"
+  },
+  {
+    "id": "REP-SULBAR-TEMPAT",
+    "prov": "Sulawesi Barat",
+    "title": "Rumah Adat Boyang Mamuju",
+    "tags": "[\"rumah boyang\", \"tempat\", \"sulbar\"]"
+  },
+  {
+    "id": "REP_SULBAR_02",
+    "prov": "Sulawesi Barat",
+    "title": "Jepa Sagu Bakar & Bau Peapi",
+    "tags": "[\"Kuliner\", \"Jepa\", \"Bau Peapi\", \"Mandar\"]"
+  },
+  {
+    "id": "REP_SULBAR_03",
+    "prov": "Sulawesi Barat",
+    "title": "Tenun Sutra Sa'be Mandar",
+    "tags": "[\"Wastra\", \"Sabe Mandar\", \"Sutra\"]"
+  },
+  {
+    "id": "REP_SULSEL_05",
+    "prov": "Sulawesi Selatan",
+    "title": "Tari Kipas Pakarena Gowa",
+    "tags": "[\"Tari\", \"Pakarena\", \"Gowa\"]"
+  },
+  {
+    "id": "REP-SULTENG-SENJATA",
+    "prov": "Sulawesi Tengah",
+    "title": "Pasatimpo Pusaka Kaili",
+    "tags": "[\"pasatimpo\", \"senjata\", \"kaili\"]"
+  },
+  {
+    "id": "REP_SULTENG_01",
+    "prov": "Sulawesi Tengah",
+    "title": "Pakaian Kulit Kayu Fuya Purba",
+    "tags": "[\"UNESCO\", \"Fuya\", \"Kulit Kayu\", \"Sulteng\"]"
+  },
+  {
+    "id": "REP_SULTENG_03",
+    "prov": "Sulawesi Tengah",
+    "title": "Tari Dero Lingkaran Persaudaraan",
+    "tags": "[\"Tari\", \"Dero\", \"Poso\"]"
+  },
+  {
+    "id": "REP_SULTENG_05",
+    "prov": "Sulawesi Tengah",
+    "title": "Tenun Sutra Donggala Buya Bomba",
+    "tags": "[\"Wastra\", \"Tenun Donggala\", \"Sutra\"]"
+  },
+  {
+    "id": "REP_SULTENG_06",
+    "prov": "Sulawesi Tengah",
+    "title": "Ansambel Kakula Gong Perunggu",
+    "tags": "[\"Alat Musik\", \"Kakula\", \"Gong\"]"
+  },
+  {
+    "id": "REP-SULTRA-SENJATA",
+    "prov": "Sulawesi Tenggara",
+    "title": "Keris Meeto Buton",
+    "tags": "[\"keris meeto\", \"senjata\", \"sultra\"]"
+  },
+  {
+    "id": "REP_SULTRA_02",
+    "prov": "Sulawesi Tenggara",
+    "title": "Tari Persaudaraan Molulo",
+    "tags": "[\"Tari\", \"Lulo\", \"Molulo\", \"Tolaki\"]"
+  },
+  {
+    "id": "REP_SULTRA_04",
+    "prov": "Sulawesi Tenggara",
+    "title": "Tenun Tradisional Masalili Muna",
+    "tags": "[\"Wastra\", \"Tenun Muna\", \"Masalili\"]"
+  },
+  {
+    "id": "REP_SULTRA_06",
+    "prov": "Sulawesi Tenggara",
+    "title": "Keris Pusaka Kesultanan Buton",
+    "tags": "[\"Senjata\", \"Keris Buton\", \"Pusaka\"]"
+  },
+  {
+    "id": "REP_SULUT_05",
+    "prov": "Sulawesi Utara",
+    "title": "Kain Tenun Sutra Bentenan",
+    "tags": "[\"Wastra\", \"Tenun Bentenan\", \"Minahasa\"]"
+  },
+  {
+    "id": "REP_SULUT_06",
+    "prov": "Sulawesi Utara",
+    "title": "Pedang Santi Pusaka Ksatria",
+    "tags": "[\"Senjata\", \"Pedang Santi\", \"Pusaka\"]"
+  },
+  {
+    "id": "REP_SUMBAR_05",
+    "prov": "Sumatera Barat",
+    "title": "Kurambiak Cakar Harimau",
+    "tags": "[\"Senjata\", \"Karambit\", \"Silek\"]"
+  },
+  {
+    "id": "REP_SUMSEL_02",
+    "prov": "Sumatera Selatan",
+    "title": "Songket Lepus Emas Palembang",
+    "tags": "[\"Wastra\", \"Songket\", \"Palembang\"]"
+  },
+  {
+    "id": "REP_SUMUT_01",
+    "prov": "Sumatera Utara",
+    "title": "Tenun Ulos Ragidup Batak",
+    "tags": "[\"Wastra\", \"Ulos\", \"Batak Toba\"]"
+  }
+]

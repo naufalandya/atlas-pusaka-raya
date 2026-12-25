@@ -1,0 +1,510 @@
+Total Provinces: 39
+
+=== Aceh (11 items) ===
+  [REP-ACH-BAJU] (baju) Kupiah Meukeutop & Kasab - Mahkota Perjuangan Teuku Umar
+  [REP-ACH-HEWAN] (hewan) Burung Cempala Kuneng - Kucica Ekor Kuning Maskot Fauna Aceh
+  [REP-ACH-MUSIK] (alat_musik) Serune Kalee - Instrumen Tiup Melodi Sakral
+  [REP-ACH-SENJATA] (senjata) Rencong Meucugek - Pusaka Ksatria Serambi Mekkah
+  [REP-ACH-TEMPAT] (tempat) Masjid Baiturrahman - Ikon Keteguhan Spiritual Serambi Mekkah
+  [REP_ACEH_01] (senjata) Rencong Meucugek - Bilah Tikam Berhulu Lengkung Karakter Bismillah
+  [REP_ACEH_02] (seni_pertunjukan) Tari Saman Gayo - Tarian Seribu Tangan Bersaf Rapat
+  [REP_ACEH_03] (arsitektur) Rumoh Aceh Krong Pade - Rumah Kayu Panggung Tahan Gempa
+  [REP_ACEH_04] (kuliner) Kuah Beulangong Maulid - Gulai Kari Kawah Tembaga Nangka Muda
+  [REP_ACEH_05] (alat_musik) Serune Kalee & Rapai - Aerofon Tiup & Perkusi Rebana Suci
+  [REP_ACEH_06] (upacara_adat) Adat Pernikahan & Malam Boh Gaca - Ritus Melukis Daun Inai Merah Suci
+
+=== Bali (11 items) ===
+  [REP-BALI-BAJU] (baju) Busana Adat Payas Agung - Mahkota Emas Kemegahan Bangsawan Dewata
+  [REP-BALI-HEWAN] (hewan) Burung Jalak Bali - Curik Putih Suci Pulau Dewata
+  [REP-BALI-MUSIK] (alat_musik) Gamelan Gong Kebyar - Dinamika Menggelegar Penuh Energi
+  [REP-BALI-SENJATA] (senjata) Keris Tayuhan Bali - Pusaka Gagang Dewa Nawa Sanga
+  [REP-BALI-TEMPAT] (tempat) Pura Uluwatu & Tari Kecak - Paduan Suara Suci Api Sunset Tebing Laut
+  [REP_BALI_01] (seni_pertunjukan) Tari Kecak Ramayana Uluwatu - Paduan Vokal Akapela Berlatar Api Obor Suci
+  [REP_BALI_02] (arsitektur) Lanskap Budaya Subak Bali - Sistem Irigasi Terasering Filosofi Tri Hita Karana
+  [REP_BALI_03] (kuliner) Ayam Betutu Bumbu Base Genep - Ayam Panggang Bara Sekam 24 Jam Rempah Komplit
+  [REP_BALI_04] (wastra) Tenun Ikat Ganda Gringsing - Wastra Tenun Langka Pewarna Alami Tolak Bala
+  [REP_BALI_05] (baju) Busana Adat Payas Agung - Mahkota Emas Kencana & Kain Songket Prada
+  [REP_BALI_06] (senjata) Keris Bali Berhulu Batara Bayu - Bilah Pamor Lar Gangsir Hulu Gading Bertatah Permata
+
+=== Bangka Belitung (5 items) ===
+  [REP-BABEL-BAJU] (baju) Kain Cual Sutra Bangka - Wastra Tenun Songket Sulam Pesisir
+  [REP-BABEL-HEWAN] (hewan) Mentilin / Tarsius Bancanus - Primata Mata Bulat Nokturnal Endemik
+  [REP-BABEL-MUSIK] (alat_musik) Dambus Melayu Kepala Rusa - Alat Petik Dawai Hulu Hewan
+  [REP-BABEL-SENJATA] (senjata) Siwar Panjang Belitung - Senjata Tikam Pusaka Pesisir Timah
+  [REP-BABEL-TEMPAT] (tempat) Batu Granit Tanjung Tinggi - Gugusan Granit Purba Negeri Laskar Pelangi
+
+=== Banten (14 items) ===
+  [REP-BANTEN-BAJU] (baju) Busana Adat Baduy Dalam - Kain Tenun Putih Kemurnian Alam
+  [REP-BANTEN-HEWAN] (hewan) Badak Jawa Cula Satu - Satwa Purba Terlangka di Dunia
+  [REP-BANTEN-MUSIK] (alat_musik) Dogdog Lojor Baduy - Tabuhan Ritual Seren Taun Padi
+  [REP-BANTEN-SENJATA] (senjata) Golok Ciomas Jawara - Pusaka Baja Jawara Banten
+  [REP-BANTEN-TEMPAT] (tempat) Keraton Surosowan & Masjid Agung - Kejayaan Maritim Kesultanan Banten
+  [REP_BANTEN_01] (kuliner) Sate Bandeng Tanpa Duri - Kuliner Ikan Bandeng Duri Halus Cabut Kesultanan
+  [REP_BANTEN_02] (seni_pertunjukan) Debus & Rampak Bedug Banten - Atraksi Seni Kanuragan & Tabuhan Bedug Kolosal
+  [REP_BANTEN_03] (senjata) Golok Ciomas Pusaka - Senjata Tempa Sakral Bertuah Warisan Jawara
+  [REP_BANTEN_04] (wastra) Batik Banten Motif Mandalikan - Wastra Batik Filosofi Artefak Keraton Kaibon
+  [REP_BANTEN_05] (arsitektur) Rumah Sulah Nyanda Baduy - Arsitektur Ramah Lingkungan Pasak Kayu Alam
+  [REP_BANTEN_06] (kuliner) Rabeg Kambing Bumbu Rempah - Gulai Kambing Harum Kayu Manis Peninggalan Sultan
+  [REP_BTN_01] (gaya_hidup) Kearifan Pikukuh Adat Baduy Kanekes - Harmoni Menjaga Alam Tanpa Merusak Bumi
+  [REP_BTN_02] (senjata) Golok Ciomas & Debus Banten - Bilah Tempaan Besi Sakral & Seni Ketangkasan
+  [REP_BTN_03] (kuliner) Sate Bandeng Tanpa Duri Serang - Kuliner Istana Sultan Berdaging Lembut
+
+=== Bengkulu (14 items) ===
+  [REP-BKL-BAJU] (baju) Kain Besurek Kaligrafi - Batik Kaligrafi Arab & Bunga Rafflesia
+  [REP-BKL-HEWAN] (hewan) Bunga Rafflesia Arnoldii - Puspa Langka Raksasa Terbesar Dunia
+  [REP-BKL-MUSIK] (alat_musik) Musik Dol Bengkulu - Gendang Raksasa Ritual Tabot
+  [REP-BKL-SENJATA] (senjata) Keris Rambai Ayam - Pusaka Lengkung Ekor Ayam
+  [REP-BKL-TEMPAT] (tempat) Benteng Fort Marlborough - Benteng Kolonial Inggris Terkokoh di Asia
+  [REP_BENGKULU_01] (kuliner) Pendap Ikan Daun Talas - Ikan Laut Bungkus Daun Talas Rebus 8 Jam
+  [REP_BENGKULU_02] (wastra) Kain Wastra Besurek Kaligrafi - Batik Perpaduan Kaligrafi Arab & Bunga Rafflesia
+  [REP_BENGKULU_03] (alat_musik) Alat Musik Dol Tabut Bengkulu - Perkusi Bedug Batang Kelapa Suara Menggelegar
+  [REP_BENGKULU_04] (seni_pertunjukan) Tari Andun Bimbang Gedang - Tarian Pergaulan Sakral Pesta Pernikahan Adat
+  [REP_BENGKULU_05] (arsitektur) Rumah Bubungan Lima - Rumah Panggung Kayu Medang Bertanduk Lima
+  [REP_BENGKULU_06] (senjata) Keris Bengkulu Luk Tiga - Bilah Pamor Wos Wutah Sarung Kayu Gaharu
+  [REP_BKL_01] (hewan) Bunga Raksasa Rafflesia arnoldii - Puspa Langka Raksasa Endemik Hutan Hujan
+  [REP_BKL_02] (seni_pertunjukan) Ritual Adat Festival Tabot - Prosesi Budaya Menara Keramat 10 Muharram
+  [REP_BKL_03] (baju) Batik Besurek Kaligrafi Arab - Kain Batik Bertuliskan Huruf Kaligrafi Gundul
+
+=== DI Yogyakarta (11 items) ===
+  [REP-DIY-BAJU] (baju) Batik Parang Barong - Motif Sakral Larangan Para Raja
+  [REP-DIY-HEWAN] (hewan) Burung Perkutut Jawa - Klangenan Para Sultan & Ningrat
+  [REP-DIY-MUSIK] (alat_musik) Gamelan Sekaten Guntur Madu - Tetabuhan Pusaka Maulid Nabi
+  [REP-DIY-SENJATA] (senjata) Tombak Kyai Pleret - Pusaka Sakral Kemenangan Mataram
+  [REP-DIY-TEMPAT] (tempat) Keraton Yogyakarta & Wayang - Episentrum Peradaban Mataram & Wayang Kulit
+  [REP_DIY_01] (arsitektur) Sumbu Filosofi Yogyakarta UNESCO - Garis Kosmologis Suci Panggung Krapyak Keraton Tugu
+  [REP_DIY_02] (kuliner) Gudeg Manggar & Nangka Yu Djum - Kuliner Ikonik Masak 24 Jam Kuali Tanah Liat
+  [REP_DIY_03] (baju) Busana Pengantin Paes Ageng - Riasan Dahi Prada Emas & Kain Dodot Kampuh
+  [REP_DIY_04] (seni_pertunjukan) Wayang Kulit Gagrak Ngayogyakarta - Teater Bayang Kulit Kerbau Tatah Sungging Dalang
+  [REP_DIY_05] (senjata) Keris Kyai Joko Piturun - Pusaka Mahkota Lambang Kedaulatan Sultan
+  [REP_DIY_06] (wastra) Batik Motif Parang Rusak Barong - Wastra Motif Larangan Kasultanan Jogja
+
+=== DKI Jakarta (11 items) ===
+  [REP-DKI-BAJU] (baju) Kebaya Encim & Baju Sadariah - Busana Anggun Peranakan Pesisir
+  [REP-DKI-HEWAN] (hewan) Burung Elang Bondol - Panglima Sayap Kepulauan Seribu
+  [REP-DKI-MUSIK] (alat_musik) Gambang Kromong Betawi - Orkestra Harmoni Akulturasi Tionghoa-Betawi
+  [REP-DKI-SENJATA] (senjata) Golok Betawi Ujung Turun - Senjata Sabet Pendekar Si Pitung
+  [REP-DKI-TEMPAT] (tempat) Monas & Ondel-Ondel - Ikon Megapolitan & Boneka Sakral Betawi
+  [REP_JKT_01] (kuliner) Kerak Telor Bang Udin - Kudapan Beras Ketan & Serundeng Tanpa Minyak
+  [REP_JKT_02] (seni_pertunjukan) Ondel-Ondel Raksasa Betawi - Boneka Anyaman Penjaga Tolak Bala
+  [REP_JKT_03] (arsitektur) Rumah Kebaya Bapang Betawi - Rumah Beranda Luas Berpagar Ornamen Gigi Balang
+  [REP_JKT_04] (senjata) Golok Gobang & Baju Sadariah - Senjata Pendekar Silat Beksi Betawi
+  [REP_JKT_05] (upacara_adat) Tradisi Palang Pintu & Roti Buaya - Adu Silat Berbalas Pantun Pintu Pengantin
+  [REP_JKT_06] (alat_musik) Orkes Gambang Kromong & Tanjidor - Ansambel Gesek Tionghoa & Tiup Kuningan Belanda
+
+=== Gorontalo (14 items) ===
+  [REP-GORONTALO-BAJU] (baju) Sulam Karawo Gorontalo - Karya Agung Sulam Cabut Benang Tangan
+  [REP-GORONTALO-HEWAN] (hewan) Hiu Paus Botubarani - Raksasa Laut Jinak Teluk Tomini
+  [REP-GORONTALO-MUSIK] (alat_musik) Polopalo Bambu Ketuk - Alat Musik Getar Rongga Bambu
+  [REP-GORONTALO-SENJATA] (senjata) Wamilo & Bitu\ - Golok Bersarung Kayu Kuning Tradisi
+  [REP-GORONTALO-TEMPAT] (tempat) Benteng Otanaha Limboto - Benteng Batu Perekat Putih Telur Burung
+  [REP_GORONTALO_01] (wastra) Kain Sulam Tangan Karawo - Wastra Sulam Cabut Benang Halus Pusaka Gorontalo
+  [REP_GORONTALO_02] (kuliner) Binte Biluhuta Jagung Manis - Sup Jagung Manis Cakalang Udang Kuah Limau
+  [REP_GORONTALO_03] (arsitektur) Rumah Adat Dulohupa - Balai Panggung Musyawarah 32 Tiang Pilar Adat
+  [REP_GORONTALO_04] (seni_pertunjukan) Tari Selendang Saronde - Tarian Pria Mengibaskan Selendang Meminang Gadis
+  [REP_GORONTALO_05] (alat_musik) Alat Musik Bambu Polopalo - Instrumen Musik Pukul Garpu Tala Berongga Suara
+  [REP_GORONTALO_06] (baju) Busana Pengantin Bili'u Emas - Mahkota Adat Sembilan Tingkat Ratu Gorontalo
+  [REP_GTO_01] (baju) Sulaman Kerawang Karawo Gorontalo - Seni Cabut Benang Halus Berketelitian Tinggi
+  [REP_GTO_02] (kuliner) Binte Biluhuta (Milu Siram Jagung) - Sup Jagung Manis Udang Ikan Cakalang Asam
+  [REP_GTO_03] (seni_pertunjukan) Tari Dana-Dana Pergaulan Remaja - Gerak Lincah Rebana Bernafaskan Syiar Islam
+
+=== Jambi (11 items) ===
+  [REP-JAMBI-BAJU] (baju) Batik Jambi Kapal Sanggat - Wastra Pewarna Alami Getah Kayu
+  [REP-JAMBI-HEWAN] (hewan) Harimau Sumatera Rimba - Raja Rimba Taman Nasional Kerinci
+  [REP-JAMBI-MUSIK] (alat_musik) Kelintang Perunggu - Gong Kecil Logam Melayu Kuno
+  [REP-JAMBI-SENJATA] (senjata) Keris Siginjai Jambi - Pusaka Kedaulatan Kesultanan Jambi
+  [REP-JAMBI-TEMPAT] (tempat) Candi Muaro Jambi - Percandian Bata Merah Terluas Asia
+  [REP_JAMBI_01] (kuliner) Tempoyak Ikan Patin Batanghari - Kuliner Fermentasi Durian Rempah Ikan Sungai
+  [REP_JAMBI_02] (seni_pertunjukan) Tari Sekapur Sirih - Tarian Sakral Penyambutan Tamu Kehormatan
+  [REP_JAMBI_03] (senjata) Keris Siginjai Pusaka Kerajaan - Bilah Luk Lima Bertakhta Intan Berlian
+  [REP_JAMBI_04] (arsitektur) Rumah Panggung Kajang Lako - Rumah Tradisional Atap Perahu Lipat Delapan Ruang
+  [REP_JAMBI_05] (wastra) Batik Jambi Motif Angso Duo - Wastra Pewarna Alami Lambang Asal Mula Negeri
+  [REP_JAMBI_06] (upacara_adat) Tari Selampit Delapan Perkawinan - Ritus Anyaman Selendang Penyatuan Dua Klan
+
+=== Jawa Barat (14 items) ===
+  [REP-JABAR-BAJU] (baju) Batik Mega Mendung Cirebon - Gumpalan Awan Kasepuhan Cirebon
+  [REP-JABAR-HEWAN] (hewan) Macan Tutul Jawa - Kucing Besar Penjaga Rimba Pasundan
+  [REP-JABAR-MUSIK] (alat_musik) Angklung Bambu Sunda - Harmoni Gotong Royong Pasundan
+  [REP-JABAR-SENJATA] (senjata) Kujang Pajajaran - Pusaka Sakral Prabu Siliwangi
+  [REP-JABAR-TEMPAT] (tempat) Gedung Sate & Kawah Putih - Ikon Art Deco & Kaldera Belerang Purba
+  [REP_JABAR_01] (alat_musik) Angklung Bambu Udjo - Instrumen Musik Bambu Getar Warisan Dunia
+  [REP_JABAR_02] (seni_pertunjukan) Wayang Golek & Jaipongan - Teater Boneka Kayu Karakter Jenaka Si Cepot
+  [REP_JABAR_03] (senjata) Kujang Pusaka Pajajaran - Bilah Melengkung Sakral Lambang Tanah Pasundan
+  [REP_JABAR_04] (wastra) Batik Mega Mendung Cirebon - Wastra Awan Biru Berlapis Simbol Kelapangan Jiwa
+  [REP_JABAR_05] (kuliner) Nasi Timbel Komplit Hayam Bakakak - Beras Bungkus Daun Pisang Sambal Terasi Dadak
+  [REP_JABAR_06] (arsitektur) Rumah Julang Ngapak Pasundan - Arsitektur Atap Sayap Burung Mengepak Pasak Umpak
+  [REP_JBR_01] (alat_musik) Angklung Bambu Saung Udjo - Harmoni Getaran Tabung Bambu Nusantara
+  [REP_JBR_02] (senjata) Kujang Pusaka Ciung Wanara Pajajaran - Bilah Keramat Lambang Keberanian Prabu Siliwangi
+  [REP_JBR_03] (seni_pertunjukan) Wayang Golek Cepot Purwa - Teater Boneka Kayu Jenaka Sarat Nasihat
+
+=== Jawa Tengah (14 items) ===
+  [REP-JATENG-BAJU] (baju) Batik Solo Sidomukti - Doa Kemuliaan & Kesejahteraan Hidup
+  [REP-JATENG-HEWAN] (hewan) Burung Kepodang Emas - Bulu Kuning Kemilau Keselarasan Jiwa
+  [REP-JATENG-MUSIK] (alat_musik) Gamelan Jawa Pelog Slendro - Orkestra Gong Perunggu Adiluhung
+  [REP-JATENG-SENJATA] (senjata) Keris Luk 7 Empu Keraton - Tempaan Meteorit Empu Keraton
+  [REP-JATENG-TEMPAT] (tempat) Candi Agung Borobudur - Monumen Buddha Terbesar di Dunia
+  [REP_JATENG_01] (arsitektur) Candi Borobudur Mahakarya Dunia - Monumen Buddha Monolit Terbesar di Dunia
+  [REP_JATENG_02] (alat_musik) Gamelan Jawa Laras Pelog Slendro - Orkestrasi Musik Adiluhung Warisan Dunia UNESCO
+  [REP_JATENG_03] (arsitektur) Rumah Joglo Kudus Gebyok Jati - Mahakarya Seni Ukir Tembus Kayu Jati Tumpangsari
+  [REP_JATENG_04] (kuliner) Lumpia Semarang Rebung Ebi - Kulit Renyah Isi Rebung Gurih Saus Bawang
+  [REP_JATENG_05] (senjata) Keris Jawa Luk Sembilan Pamor Meteorit - Senjata Pusaka Spiritual Tempaan Empu Keraton
+  [REP_JATENG_06] (wastra) Batik Tulis Canting Sidomukti - Wastra Malam Canting Motif Pengantin Kebahagiaan
+  [REP_JTG_01] (tempat) Mahakarya Candi Borobudur - Monumen Stupa Buddha Terbesar di Dunia
+  [REP_JTG_02] (senjata) Keris Jawa Luk 7 Nagasasra - Bilah Tempaan Pamor Meteorit Para Empu
+  [REP_JTG_03] (gaya_hidup) Jamu Tradisional Gendong - Kearifan Ramuan Herbal Alami Nusantara
+
+=== Jawa Timur (14 items) ===
+  [REP-JATIM-BAJU] (baju) Busana Gandrung & Pesa\ - Busana Emas Penari Blambangan
+  [REP-JATIM-HEWAN] (hewan) Ayam Bekisar Madura - Kokok Melengking Satwa Endemik Madura
+  [REP-JATIM-MUSIK] (alat_musik) Terompet Reog Selompret - Tiupan Bernada Tinggi Pengobar Reog
+  [REP-JATIM-SENJATA] (senjata) Celurit Sakera Madura - Senjata Lengkung Ksatria Madura
+  [REP-JATIM-TEMPAT] (tempat) Topeng Reog Ponorogo - Dadak Merak 50 Kg Kekuatan Gigi Warok
+  [REP_JATIM_01] (seni_pertunjukan) Reog Ponorogo Singo Barong - Tarian Singa Bermahkota Bulu Merak 50 Kg
+  [REP_JATIM_02] (kuliner) Rawon Daging Sapi Kluwek - Sup Daging Kuah Hitam Rempah Tertua di Dunia
+  [REP_JATIM_03] (seni_pertunjukan) Tari Gandrung Banyuwangi - Tarian Anggun Persembahan Dewi Kemakmuran Padi
+  [REP_JATIM_04] (senjata) Celurit Sakral Madura - Bilah Melengkung Bulan Sabit Pembela Martabat
+  [REP_JATIM_05] (arsitektur) Gapura Bajang Ratu Majapahit - Pintu Gerbang Paduraksa Bata Merah Trowulan
+  [REP_JATIM_06] (wastra) Batik Tulis Gentongan Madura - Wastra Warna Menyala Rendaman Gentong Alami
+  [REP_JTM_01] (seni_pertunjukan) Reog Ponorogo Singo Barong - Topeng Kepala Singa Raksasa Bulu Merak 50 Kg
+  [REP_JTM_02] (kuliner) Rawon Daging Hitam Keluak Jawa Timur - Sup Daging Sapi Kuah Hitam Rempah Eksotis
+  [REP_JTM_03] (senjata) Keris Surya Majapahit & Celurit Madura - Bilah Surya Kencana & Senjata Lengkung Pendekar
+
+=== Kalimantan Barat (11 items) ===
+  [REP-KALBAR-BAJU] (baju) King Baba & Manik Dayak - Busana Kulit Kayu Kapuo Alami
+  [REP-KALBAR-HEWAN] (hewan) Burung Enggang Gading - Panglima Sayap Rimba Borneo
+  [REP-KALBAR-MUSIK] (alat_musik) Tuma Gendang Dayak - Tabuhan Kulit Labi-Labi Panjang
+  [REP-KALBAR-SENJATA] (senjata) Mandau Terbang Dayak - Bilah Baja Bertatah Kuningan
+  [REP-KALBAR-TEMPAT] (tempat) Rumah Radakng Panggung - Rumah Panjang Terpanjang Nusantara
+  [REP_KALBAR_01] (senjata) Mandau Pusaka Dayak Kalimantan - Senjata Pusaka Bertatah Tembaga Hulu Tanduk Rusa
+  [REP_KALBAR_02] (arsitektur) Rumah Radakng Betang Panjang - Rumah Panggung Kayu Belian Terpanjang di Indonesia
+  [REP_KALBAR_03] (kuliner) Bubur Pedas Sambas Daun Kesum - Bubur Beras Sangrai Tumbuk 30 Daun Hutan Tropis
+  [REP_KALBAR_04] (alat_musik) Sape Dayak Petik Kayu Adau - Alat Musik Petik Akustik Ukir Melodi Magis Hutan
+  [REP_KALBAR_05] (wastra) Tenun Songket Sambas Cual - Wastra Tenun Sutra Benang Emas Kesultanan Sambas
+  [REP_KALBAR_06] (upacara_adat) Ritual Syukur Panen Naik Dango - Ritus Persembahan Padi Huma Kepada Nek Jubata
+
+=== Kalimantan Selatan (11 items) ===
+  [REP-KALSEL-BAJU] (baju) Kain Sasirangan Jelujur - Wastra Celup Pengusir Bala Putri Junjung Buih
+  [REP-KALSEL-HEWAN] (hewan) Bekantan Hidung Panjang - Monyet Belanda Rawa Barito
+  [REP-KALSEL-MUSIK] (alat_musik) Musik Panting Banjar - Petikan Ceria Dawai Suku Banjar
+  [REP-KALSEL-SENJATA] (senjata) Keris Sampana Carita Banjar - Pusaka Pasak Bumi Kesultanan Banjar
+  [REP-KALSEL-TEMPAT] (tempat) Pasar Terapung Lok Baintan - Perniagaan Perahu Jukung Sungai Martapura
+  [REP_KALSEL_01] (kuliner) Soto Banjar Ayam Kampung Asli - Sup Ayam Berkuah Rempah Kapulaga & Susu
+  [REP_KALSEL_02] (wastra) Kain Wastra Sasirangan - Kain Rintang Jelujur Berajah Pengobatan Adat
+  [REP_KALSEL_03] (seni_pertunjukan) Tari Keraton Baksa Kembang - Tarian Menyambut Tamu Rangkaian Melati Bogam
+  [REP_KALSEL_04] (alat_musik) Musik Panting Akustik Banjar - Instrumen Petik Berdawai Labu Kayu Berukir
+  [REP_KALSEL_05] (arsitektur) Rumah Bubungan Tinggi Baanjung - Istana Kayu Ulin Atap Terjal Kesultanan Banjar
+  [REP_KALSEL_06] (upacara_adat) Pasar Terapung Lok Baintan - Pusat Niaga Perahu Jukung Sungai Martapura
+
+=== Kalimantan Tengah (11 items) ===
+  [REP-KALTENG-BAJU] (baju) Benang Bintik Batang Garing - Batik Pohon Kehidupan Suku Dayak
+  [REP-KALTENG-HEWAN] (hewan) Orangutan Tanjung Puting - Kera Besar Penjaga Hutan Gambut
+  [REP-KALTENG-MUSIK] (alat_musik) Garantung Gong Dayak Ngaju - Gong Perunggu Suara Alam Semesta
+  [REP-KALTENG-SENJATA] (senjata) Sumpit Damek Belanga - Senjata Tiup Anak Panah Beracun Ipoh
+  [REP-KALTENG-TEMPAT] (tempat) Rumah Betang Kahayan - Arsitektur Kayu Ulin Penuh Filosofi
+  [REP_KALTENG_01] (upacara_adat) Upacara Sakral Tiwah Dayak - Ritus Pemindahan Tulang Leluhur ke Sandung Suci
+  [REP_KALTENG_02] (kuliner) Juhu Singkah Umbut Rotan - Kuliner Pucuk Rotan Muda Berkuah Ikan Baung
+  [REP_KALTENG_03] (arsitektur) Rumah Betang Tumbang Malahoi - Rumah Panggung Ulin Berhalaman Sandung Sapundu
+  [REP_KALTENG_04] (senjata) Sipet Sumpit Berburu & Mandau - Senjata Tiup Pemburu Damak Beracun Hutan Gambut
+  [REP_KALTENG_05] (wastra) Batik Benang Bintik Batang Garing - Wastra Simbol Pohon Hayat Kosmologis Kaharingan
+  [REP_KALTENG_06] (seni_pertunjukan) Tari Perang Ksatria Mandau - Tarian Ketangkasan Memutar Mandau & Tameng Talawang
+
+=== Kalimantan Timur (11 items) ===
+  [REP-KALTIM-BAJU] (baju) Tenun Ulap Doyo Benuaq - Wastra Serat Daun Alami Suku Dayak
+  [REP-KALTIM-HEWAN] (hewan) Pesut Mahakam - Lumba-lumba Air Tawar Sungai Mahakam
+  [REP-KALTIM-MUSIK] (alat_musik) Kecapi Sampe Dayak - Dawai Jiwa Rimba Belantara
+  [REP-KALTIM-SENJATA] (senjata) Mandau Dayak Kenyah - Pusaka Baja Pamor Berhulu Tanduk Rusa
+  [REP-KALTIM-TEMPAT] (tempat) Karst Sangkulirang Mangkalihat - Gua Gambar Cadas Prasejarah Tertua Dunia
+  [REP_KALTIM_01] (seni_pertunjukan) Tari Ritual Topeng Hudoq Dayak - Tarian Sakral Penolak Hama Padi Burung Enggang
+  [REP_KALTIM_02] (wastra) Tenun Serat Daun Ulap Doyo - Wastra Alami Tenunan Pintalan Serat Daun Doyo
+  [REP_KALTIM_03] (arsitektur) Rumah Lamin Adat Dayak Kenyah - Rumah Panggung Kolosal Kayu Ulin Naga Aso
+  [REP_KALTIM_04] (kuliner) Nasi Bekepor Daging Bumi Hangus - Nasi Kuali Perunggu Ikan Asin Daging Rempah Kutai
+  [REP_KALTIM_05] (alat_musik) Sape Dayak Kenyah Mahakam - Instrumen Petik Kayu Adau Nada Surgawi Hutan
+  [REP_KALTIM_06] (upacara_adat) Festival Adat Erau Kesultanan Kutai - Ritus Sakral Pembersihan Diri Belimbur Air Mahakam
+
+=== Kalimantan Utara (11 items) ===
+  [REP-KALTARA-BAJU] (baju) Busana Ta\ - Rompi Kulit & Sulaman Manik Perak Ksatria
+  [REP-KALTARA-HEWAN] (hewan) Beruang Madu Rimba Kayan - Mamalia Cakar Kuat Hutan Primer
+  [REP-KALTARA-MUSIK] (alat_musik) Babun Tabuh Bulat - Gendang Irama Pesta Panen Krayan
+  [REP-KALTARA-SENJATA] (senjata) Mandau Dayak Lundayeh - Baja Pusaka Ksatria Dataran Tinggi Krayan
+  [REP-KALTARA-TEMPAT] (tempat) TN Kayan Mentarang - Benteng Rimba Primer Jantung Borneo
+  [REP_KALTARA_01] (seni_pertunjukan) Tari Ketangkasan Bambu Lalatip - Tarian Akrobatik Melompat di Sela Jepitan Bambu
+  [REP_KALTARA_02] (kuliner) Kepiting Soka Saus Tarakan - Kepiting Cangkang Lunak Goreng Krispi Renyah
+  [REP_KALTARA_03] (arsitektur) Rumah Baloy Mayo Tidung - Rumah Panggung Kayu Ulin Empat Balai Persidangan
+  [REP_KALTARA_04] (upacara_adat) Pesta Bahari Iraw Tengkayu - Pelarungan Perahu Padaw Tuju Dulung Pesisir
+  [REP_KALTARA_05] (baju) Pakaian Pengantin Sina Beranti - Busana Beludru Kuning Emas Mahkota Jamang
+  [REP_KALTARA_06] (senjata) Mandau Pusaka Dayak Tahol - Senjata Baja Tempa Berhulu Tulang Tanduk Rusa
+
+=== Kepulauan Bangka Belitung (6 items) ===
+  [REP_BABEL_01] (kuliner) Lempah Kuning Ikan Nanas - Sup Ikan Kuah Kuning Nanas Segar Terasi Tobelo
+  [REP_BABEL_02] (wastra) Kain Tenun Cual Bangka - Tenun Ikat Songket Sutra Benang Emas Muntok
+  [REP_BABEL_03] (alat_musik) Musik Dambus Kepala Kijang - Instrumen Petik Berukir Kepala Rusa Akustik
+  [REP_BABEL_04] (seni_pertunjukan) Tari Campak Belitung - Tarian Pergaulan Lincah Berbalas Pantun
+  [REP_BABEL_05] (upacara_adat) Tradisi Nganggung Sepintu Sedulang - Kenduri Gotong Royong Dulang Tudung Saji
+  [REP_BABEL_06] (baju) Busana Pengantin Paksian Emas - Mahkota Burung Hong Akulturasi Melayu Tionghoa
+
+=== Kepulauan Riau (11 items) ===
+  [REP-KEPRI-BAJU] (baju) Baju Kurung Teluk Belanga - Kain Sutra Pesisir Segantang Lada
+  [REP-KEPRI-HEWAN] (hewan) Ikan Kakap Merah Natuna - Raja Perairan Laut Natuna Utara
+  [REP-KEPRI-MUSIK] (alat_musik) Gendang Nobat Diraja - Musik Orkes Sakral Kesultanan Lingga
+  [REP-KEPRI-SENJATA] (senjata) Badik Tumbuk Lada - Senjata Tikam Pendekar Bahari
+  [REP-KEPRI-TEMPAT] (tempat) Pulau Penyengat Gurindam - Pusat Bahasa Indonesia & Sastra Melayu
+  [REP_KEPRI_01] (upacara_adat) Upacara Tepuk Tepung Tawar - Ritus Renjis Daun Setawar Sedingin
+  [REP_KEPRI_02] (kuliner) Otak-Otak Tenggiri Panggang - Ikan Tenggiri Rempah Balut Daun Kelapa
+  [REP_KEPRI_03] (arsitektur) Rumah Belah Bubung Kelong - Arsitektur Panggung Kayu Pesisir Samudera
+  [REP_KEPRI_04] (seni_pertunjukan) Gurindam Dua Belas Raja Ali Haji - Mahakarya Sastra Adat Nilai Budi Pekerti
+  [REP_KEPRI_05] (alat_musik) Kompang Tabuh Rebana Melayu - Perkusi Kulit Kambing Ritmis Maritim
+  [REP_KEPRI_06] (senjata) Keris Warisan Kesultanan Riau-Lingga - Pusaka Bilah Pamor Emas Permaisuri
+
+=== Lampung (14 items) ===
+  [REP-LPG-BAJU] (baju) Siger Emas & Kain Tapis - Mahkota Sembilan Lekuk & Tenun Benang Emas
+  [REP-LPG-HEWAN] (hewan) Gajah Sumatera Way Kambas - Suaka Konservasi Satwa Raksasa
+  [REP-LPG-MUSIK] (alat_musik) Gamolan Pekhing Bambu - Gamelan Purba Bambu Tertua
+  [REP-LPG-SENJATA] (senjata) Badik Terapang Pusaka - Senjata Bangsawan Saibatin & Pepadun
+  [REP-LPG-TEMPAT] (tempat) Menara Siger Bakauheni - Gerbang Mahkota Emas Pulau Sumatera
+  [REP_LAMPUNG_01] (baju) Kain Tapis Sulam Benang Emas - Wastra Tenun Tradisional Sulam Emas Adiluhung
+  [REP_LAMPUNG_02] (upacara_adat) Mahkota Siger Emas Lampung - Mahkota Keagungan Adat Lambang Kehormatan Wanita
+  [REP_LAMPUNG_03] (kuliner) Seruit Sambal Tempoyak Kweni - Ikan Sungai Bakar Santap Bersama Tempoyak
+  [REP_LAMPUNG_04] (seni_pertunjukan) Tari Cangget Gawi Adat - Tarian Sakral Sidang Penobatan Gelar Bujang Gadis
+  [REP_LAMPUNG_05] (alat_musik) Gamolan Pekhing Bambu Purba - Instrumen Musik Bambu 8 Tangga Nada Nusantara
+  [REP_LAMPUNG_06] (arsitektur) Rumah Nuwo Sesat Lamban - Balai Adat Panggung Kolosal Persidangan Pepadun
+  [REP_LPG_01] (baju) Kain Tapis Inuh Bersulam Benang Emas - Wastra Tenun Tangan Berlambang Pohon Hayat
+  [REP_LPG_02] (baju) Mahkota Siger Emas Saibatin & Pepadun - Lambang Kehormatan & Derajat Tertinggi Wanita
+  [REP_LPG_03] (kuliner) Seruit Ikan Baung Tempoyak - Makan Bersama Ikan Bakar Sambal Durian
+
+=== Maluku (11 items) ===
+  [REP-MALUKU-BAJU] (baju) Kain Tenun Ikat Tanimbar - Wastra Garis Alam Motif Perahu Ulerati
+  [REP-MALUKU-HEWAN] (hewan) Burung Nuri Merah Maluku - Burung Berbulu Merah Terang Kepulauan Rempah
+  [REP-MALUKU-MUSIK] (alat_musik) Tifa Totobuang Siwalima - Tetabuhan Irama Ambon Kota Musik Dunia
+  [REP-MALUKU-SENJATA] (senjata) Parang & Salawaku Pattimura - Perisai Bertatahkan Kulit Kerang Mutiara
+  [REP-MALUKU-TEMPAT] (tempat) Benteng Belgica Banda Neira - Episentrum Jalur Rempah Pala Dunia
+  [REP_MALUKU_01] (seni_pertunjukan) Tari Perang Ksatria Cakalele - Tarian Ksatria Parang Salawaku Kobaran Pattimura
+  [REP_MALUKU_02] (kuliner) Papeda Kuah Kuning Pala Banda - Pati Sagu Kenyal Kuah Ikan Rempah Biji Pala Asli
+  [REP_MALUKU_03] (arsitektur) Rumah Adat Baileo Siwa Lima - Balai Panggung Kayu Terbuka Sembilan Tiang Penyangga
+  [REP_MALUKU_04] (senjata) Parang Salawaku Kulit Kerang - Pedang Baja & Perisai Kayu Ramping Bertatah Mutiara
+  [REP_MALUKU_05] (wastra) Tenun Ikat Pusaka Tanimbar - Kain Tenun Tradisional Motif Tais Matan Rajawali
+  [REP_MALUKU_06] (alat_musik) Ansambel Tifa Totobuang - Gong Perunggu Diatonis & Perkusi Tabuh Kayu
+
+=== Maluku Utara (11 items) ===
+  [REP-MALUT-BAJU] (baju) Baju Manteren Lamo Sultan - Jubah Beludru Merah Sulaman Emas Ternate
+  [REP-MALUT-HEWAN] (hewan) Burung Bidadari Halmahera - Burung Surga Wallacea Berpita Putih
+  [REP-MALUT-MUSIK] (alat_musik) Cikir Tabuh Batok Tidore - Ritme Maritim Kesultanan Tidore
+  [REP-MALUT-SENJATA] (senjata) Parang Kalawai Morotai - Tombak Trisula Pelaut Pasifik
+  [REP-MALUT-TEMPAT] (tempat) Benteng Tolukko & Cengkeh Afo - Benteng Batu Karang & Pohon Cengkeh Tertua
+  [REP_MALUT_01] (seni_pertunjukan) Tari Perang Heroik Soya-Soya - Tarian Kemenangan Sultan Baabullah Mengusir Penjajah
+  [REP_MALUT_02] (kuliner) Gohu Ikan Tuna Mentah Ternate - Sashimi Tuna Segar Minyak Kelapa Panas Kenari
+  [REP_MALUT_03] (arsitektur) Rumah Adat Sasadu Suku Sahu - Balai Panggung Enam Pintu Masuk Perahu Kagunga
+  [REP_MALUT_04] (senjata) Parang Salawaku Halmahera - Bilah Baja Pedang & Perisai Bertatah Cangkang Mutiara
+  [REP_MALUT_05] (wastra) Tenun Pualam Cengkeh Ternate - Wastra Tenun Sutra Motif Bunga Cengkeh Pala Alami
+  [REP_MALUT_06] (baju) Busana Pengantin Manjojo Kesultanan - Mahkota Bidadari Boki Beludru Ungu Sulam Emas
+
+=== Nusa Tenggara Barat (11 items) ===
+  [REP-NTB-BAJU] (baju) Tenun Songket Sukarara - Wastra Subahnale Buatan Tangan Gadis Sasak
+  [REP-NTB-HEWAN] (hewan) Kuda Liar Sumbawa - Satwa Tangguh Sabana Tambora
+  [REP-NTB-MUSIK] (alat_musik) Gendang Beleq Sasak - Gendang Raksasa Semangat Ksatria Perang
+  [REP-NTB-SENJATA] (senjata) Tulup Suku Sasak - Senjata Sumpit Tiup Berburu Sasak
+  [REP-NTB-TEMPAT] (tempat) Desa Sade & Gunung Rinjani - Perkampungan Tradisi Jerami & Kaldera Suci
+  [REP_NTB_01] (seni_pertunjukan) Tarung Tradisional Peresean - Laga Ketangkasan Ksatria Rotan & Perisai Kulit
+  [REP_NTB_02] (kuliner) Ayam Taliwang Bakar Pedas - Ayam Kampung Muda Sambal Terasi Lengkare
+  [REP_NTB_03] (alat_musik) Gendang Beleq Kolosal Sasak - Perkusi Tabuh Panjang Raksasa Musik Prajurit
+  [REP_NTB_04] (wastra) Tenun Songket Sukarara Subahnale - Tenun Benang Emas Zikir Takjub Tradisional
+  [REP_NTB_05] (arsitektur) Rumah Bale Tani Desa Sade - Arsitektur Lantai Tanah Padat Atap Membungkuk
+  [REP_NTB_06] (senjata) Keris Sampari Pusaka Kesultanan Bima - Bilah Baja Lurus Bertakhta Warangka Perak
+
+=== Nusa Tenggara Timur (11 items) ===
+  [REP-NTT-BAJU] (baju) Tenun Ikat Kuda Sumba - Wastra Pewarna Akar Mengkudu Alami
+  [REP-NTT-HEWAN] (hewan) Komodo Sang Naga Purba - Kadal Terbesar Warisan Zaman Dinosaurus
+  [REP-NTT-MUSIK] (alat_musik) Alat Musik Sasando - Dawai Merdu Daun Lontar Rote
+  [REP-NTT-SENJATA] (senjata) Parang Kabeala Sumba - Bilah Baja Tanduk Kerbau Penjaga Marwah
+  [REP-NTT-TEMPAT] (tempat) Danau Triwarna Kelimutu - Tiga Kawah Berubah Warna Magis
+  [REP_NTT_01] (alat_musik) Sasando Daun Lontar Rote - Instrumen Musik Petik Dawai Akustik Eksotis
+  [REP_NTT_02] (arsitektur) Rumah Kerucut Mbaru Niang Wae Rebo - Arsitektur Rumah Adat Kerucut Lima Tingkat
+  [REP_NTT_03] (kuliner) Daging Asap Se'i Kayu Kosambi - Daging Asap Tradisional Beraroma Daun Kosambi
+  [REP_NTT_04] (seni_pertunjukan) Tari Perang Caci Manggarai - Atraksi Beladiri Cambuk Kulit Kerbau & Perisai
+  [REP_NTT_05] (wastra) Tenun Ikat Pusaka Sumba - Wastra Pewarna Akar Mengkudu Motif Kuda Marapu
+  [REP_NTT_06] (senjata) Parang Katana Ksatria Sumba - Senjata Baja Tempa Ksatria Berkuda Marapu
+
+=== Papua (11 items) ===
+  [REP-PAPUA-BAJU] (baju) Tas Noken Rajut Anggrek - Anyaman Serat Kulit Kayu Warisan Dunia
+  [REP-PAPUA-HEWAN] (hewan) Burung Cendrawasih Surga - Pesona Kuning Emas Bird of Paradise
+  [REP-PAPUA-MUSIK] (alat_musik) Tifa Sakral Asmat - Gendang Membran Kulit Biawak & Darah
+  [REP-PAPUA-SENJATA] (senjata) Tombak Kayu Besi Asmat - Ukiran Magis Kepala Tulang Kasuari
+  [REP-PAPUA-TEMPAT] (tempat) Rumah Tradisional Honai - Kearifan Jerami Lembah Baliem
+  [REP_PAPUA_01] (alat_musik) Alat Musik Tifa Kulit Biawak - Perkusi Tabung Kayu Membran Kulit Kadal Alami
+  [REP_PAPUA_02] (kuliner) Papeda Kuah Kuning Ikan Gabus Sentani - Pati Sagu Kenyal Kuah Kuning Rempah Danau
+  [REP_PAPUA_03] (seni_pertunjukan) Tari Pergaulan Yospan Pancar - Tarian Dinamis Melompat Akrobatik Persaudaraan
+  [REP_PAPUA_04] (arsitektur) Rumah Adat Kariwari Sentani - Pusat Inisiasi Pemuda Kerucut Segi Delapan 30 Meter
+  [REP_PAPUA_05] (wastra) Lukisan Kulit Kayu Khombow - Seni Lukis Tradisional Lembaran Kulit Pohon Sentani
+  [REP_PAPUA_06] (senjata) Belati Tulang Burung Kasuari - Senjata Pusaka Pahat Tulang Kasuari Bertatah Bulu
+
+=== Papua Barat (11 items) ===
+  [REP-PAPBAR-BAJU] (baju) Kain Rumput Seram & Mahkota Bulu - Anyaman Serat Alam & Mahkota Kasuari
+  [REP-PAPBAR-HEWAN] (hewan) Burung Kasuari Gelambir Ganda - Burung Purba Raksasa Bermahkota Tanduk
+  [REP-PAPBAR-MUSIK] (alat_musik) Krombi Bambu Dawai Tehit - Alat Musik Petik Serat Bambu Alami
+  [REP-PAPBAR-SENJATA] (senjata) Busur Bambu & Panah Kalawai - Senjata Tulang Kasuari Pemburu Rimba
+  [REP-PAPBAR-TEMPAT] (tempat) Kepulauan Karst Raja Ampat - Ibu Kota Terumbu Karang Dunia Terindah
+  [REP_PABAR_01] (wastra) Noken Rajut Kulit Kayu Anggrek - Tas Jaring Anyaman Tradisional Dahi Kepala UNESCO
+  [REP_PABAR_02] (arsitektur) Rumah Kaki Seribu Mod Aki Aksa - Rumah Panggung Bertiang Ribuan Pilar Kayu Arfak
+  [REP_PABAR_03] (kuliner) Ikan Bakar Batu Saus Cabai Tumbuk - Ikan Laut Panggang Hamparan Batu Kali Cabai Pedas
+  [REP_PABAR_04] (seni_pertunjukan) Tari Persaudaraan Magasa Arfak - Tarian Massal Bergandengan Tangan Melompat Ritmis
+  [REP_PABAR_05] (wastra) Kain Timur Pusaka Suku Arfak - Wastra Tenun Pusaka Berharga Jalur Sutra Kuno
+  [REP_PABAR_06] (senjata) Busur Panah Bambu Berburu Arfak - Senjata Panah Tali Serat Rotan Pemburu Pegunungan
+
+=== Papua Barat Daya (9 items) ===
+  [REP_PABADA_01] (tempat) Gugusan Karang Geopark Global Raja Ampat - Pusat Keanekaragaman Hayati Laut Terkaya di Planet Bumi
+  [REP_PABADA_02] (seni_pertunjukan) Tari Mansorandak Injak Piring Biak-Raja Ampat - Upacara Penyambutan Saudara yang Pulang Merantau
+  [REP_PABADA_03] (baju) Kain Tenun Timur Kain Timor Maybrat - Kain Tenun Pertukaran Adat & Maskawin Bersejarah
+  [REP_PABARDA_01] (seni_pertunjukan) Orkes Musik Tari Suling Tambur - Tarian Kolosal Tiup Suling Bambu & Genderang Tambur
+  [REP_PABARDA_02] (kuliner) Ikan Kuah Kuning Kelapa Muda Raja Ampat - Ikan Kakap Laut Karang Kuah Kunyit Air Kelapa
+  [REP_PABARDA_03] (wastra) Kain Timur Pusaka Maybrat - Wastra Tenun Sakral Mahar Kehormatan Perkawinan
+  [REP_PABARDA_04] (arsitektur) Rumah Kaki Seribu Suku Moi Pesisir - Rumah Kayu Pesisir Bertiang Pancang Laut Dangkal
+  [REP_PABARDA_05] (upacara_adat) Tradisi Konservasi Sasi Laut - Hukum Adat Larangan Panen Demi Kelestarian Biota Laut
+  [REP_PABARDA_06] (senjata) Tombak Kalawai Cabang Lima - Senjata Tradisional Pemburu Ikan Karang Bahari
+
+=== Papua Pegunungan (9 items) ===
+  [REP_PALPEG_01] (arsitektur) Rumah Adat Honai Lembah Baliem - Rumah Bundar Kubah Jerami Alang-Alang Tebal Penahan Dingin
+  [REP_PALPEG_02] (alat_musik) Alat Musik Tiup Getar Pikon Bambu - Instrumen Musik Rongga Mulut Tradisional Suku Dani
+  [REP_PALPEG_03] (seni_pertunjukan) Festival Budaya Lembah Baliem - Atraksi Kolosal Simulasi Perang Ksatria Lembah
+  [REP_PALPEG_04] (kuliner) Ubi Hipere Bakar Batu Barapen - Ubi Jalar Manis Alami Panggang Lubang Batu Panas
+  [REP_PALPEG_05] (wastra) Noken Serat Kayu Lembah Baliem - Tas Anyaman Tradisional Dahi Kepala Warisan Dunia
+  [REP_PALPEG_06] (senjata) Tombak Sege Kayu Besi Wamena - Senjata Tombak Ksatria Lembah Baliem Pembela Suku
+  [REP_PAPEG_01] (arsitektur) Rumah Honai Bundar Beratap Jerami - Rumah Kayu Panggung Tanpa Jendela Penahan Hawa Dingin
+  [REP_PAPEG_02] (tempat) Mumi Leluhur Jiwika Suku Dani (Mumi Wimontok Mabel) - Pengawetan Alami Asap Ratusan Tahun Sang Panglima
+  [REP_PAPEG_03] (kuliner) Udang Selingkuh Danau Habema - Udang Air Tawar Bertubuh Lobster Bercapit Kepiting
+
+=== Papua Selatan (9 items) ===
+  [REP_PALSEL_01] (seni_pertunjukan) Seni Ukir Pahat Kayu Asmat UNESCO - Mahakarya Seni Pahat Patung Roh Leluhur Mbis
+  [REP_PALSEL_02] (arsitektur) Rumah Tinggi Pohon Korowai - Rumah Panggung di Atas Tajuk Pohon 50 Meter
+  [REP_PALSEL_03] (kuliner) Sagu Sep Panggang Daging Rusa - Adonan Sagu Bakar Batu Isi Daging Rusa Gurih
+  [REP_PALSEL_04] (alat_musik) Tifa Asmat Berukir Kepala Burung - Perkusi Silinder Kayu Pegangan Ukir Kulit Biawak
+  [REP_PALSEL_05] (senjata) Perisai Perang Jamas Asmat - Tameng Ukir Kayu Belian Pewarna Alami Darah Kapur
+  [REP_PALSEL_06] (arsitektur) Rumah Bujang Adat Jew Asmat - Balai Panggung Kolosal 50 Meter Sanggar Pahat
+  [REP_PASEL_01] (seni_pertunjukan) Seni Ukir Kayu Tiang Mbis Suku Asmat - Mahakarya Seni Pahat Penghormatan Arwah Leluhur
+  [REP_PASEL_02] (arsitektur) Rumah Bujang Adat Jew Asmat - Rumah Panjang Musyawarah Kaum Pria Adat
+  [REP_PASEL_03] (kuliner) Sagu Sep Bakar Daging Rusa Merauke - Kudapan Sagu Daun Pisang Isi Daging Padang Savana
+
+=== Papua Tengah (9 items) ===
+  [REP_PALTENG_01] (upacara_adat) Upacara Bakar Batu Barapen Damai - Ritus Masak Lubang Batu Panas Pemersatu Persaudaraan
+  [REP_PALTENG_02] (wastra) Noken Rajut Serat Anggrek Emas - Tas Tradisional Rajutan Serat Batang Anggrek Kuning
+  [REP_PALTENG_03] (arsitektur) Rumah Emawa Suku Mee - Rumah Kayu Atap Jerami Alang-Alang Penahan Dingin
+  [REP_PALTENG_04] (kuliner) Ayam Bakar Batu Ubi Manis Paniai - Ayam Panggang Alami Lubang Batu Panas Daun Hutan
+  [REP_PALTENG_05] (seni_pertunjukan) Tari Perang Perdamaian Yuwi - Tarian Vokal Heroik Menghentakkan Busur Panah Suku
+  [REP_PALTENG_06] (senjata) Busur Panah Wani Ksatria Mee - Senjata Panah Tali Serat Rotan Bermata Kayu Besi
+  [REP_PATENG_01] (gaya_hidup) Pesta Tradisi Bakar Batu (Barapen) - Ritus Memasak Komunal & Perdamaian Antarsuku
+  [REP_PATENG_02] (baju) Noken Serat Anggrek Emas Nabire - Anyaman Mewah Serat Batang Anggrek Hutan
+  [REP_PATENG_03] (hewan) Hiu Paus Teluk Cenderawasih (Rhincodon typus) - Raksasa Jinak Laut Samudra Pasifik
+
+=== Riau (11 items) ===
+  [REP-RIAU-BAJU] (baju) Tanjak & Tenun Siak - Mahkota Kain Lipat Ksatria Melayu
+  [REP-RIAU-HEWAN] (hewan) Burung Serindit Melayu - Burung Paruh Bengkok Maskot Riau
+  [REP-RIAU-MUSIK] (alat_musik) Gambus Selodang - Alat Musik Petik Dawai Melayu
+  [REP-RIAU-SENJATA] (senjata) Pedang Jenawi Melayu - Bilah Baja Lurus Panglima Siak
+  [REP-RIAU-TEMPAT] (tempat) Istana Asserayah Hasyimiah - Istana Matahari Timur Kesultanan Siak
+  [REP_RIAU_01] (seni_pertunjukan) Tari Zapin Siak Riau - Tarian Langkah Santun Akulturasi Melayu Arab
+  [REP_RIAU_02] (arsitektur) Rumah Selaso Jatuh Kembar - Balai Panggung Bertakhta Selembayung
+  [REP_RIAU_03] (wastra) Tenun Siak Songket Emas - Wastra Sutra Bertekat Benang Emas Kerajaan
+  [REP_RIAU_04] (kuliner) Gulai Belacan Udang Sungai - Gulai Santan Pedas Gurih Terasi Belacan Bakar
+  [REP_RIAU_05] (senjata) Pedang Jenawi Panglima Melayu - Pedang Lurus Perang Bermata Satu
+  [REP_RIAU_06] (upacara_adat) Perkawinan Adat Berinai Lebat - Ritus Daun Inai & Balas Pantun Pintu
+
+=== Sulawesi Barat (11 items) ===
+  [REP-SULBAR-BAJU] (baju) Tenun Sa\ - Sarung Sutra Kemilau Kebanggaan Suku Mandar
+  [REP-SULBAR-HEWAN] (hewan) Burung Rangkong Mandar - Burung Berparuh Besar Penunggu Pesisir
+  [REP-SULBAR-MUSIK] (alat_musik) Calong Bambu Mandar - Perkusi Bambu Tabung Berdawai
+  [REP-SULBAR-SENJATA] (senjata) Badik Gayatri Mandar - Senjata Pamor Daun Sukun Pelindung Diri
+  [REP-SULBAR-TEMPAT] (tempat) Rumah Adat Boyang Mamuju - Rumah Panggung Beratap Bertingkat Mandar
+  [REP_SULBAR_01] (upacara_adat) Tradisi Kuda Menari Sayyang Pattu'du - Arak-arakan Pengantin Berkuda Menari Ritmis
+  [REP_SULBAR_02] (kuliner) Jepa Sagu Bakar & Bau Peapi - Lempengan Sagu Bakar Kuali Ikan Kuah Kuning
+  [REP_SULBAR_03] (wastra) Tenun Sutra Sa'be Mandar - Sarung Sutra Berkilau Motif Kotak Sure Salaka
+  [REP_SULBAR_04] (arsitektur) Perahu Layar Sandeq Mandar - Perahu Layar Bercadik Tertipis Tercepat di Dunia
+  [REP_SULBAR_05] (senjata) Badik Gayang Pusaka Mandar - Bilah Baja Pamor Kurissi Hulu Ukir Kayu Kemuning
+  [REP_SULBAR_06] (arsitektur) Rumah Panggung Boyang Mandar - Rumah Kayu Pesisir Bertiang 30 Pilar Atap Tombong
+
+=== Sulawesi Selatan (11 items) ===
+  [REP-SULSEL-BAJU] (baju) Baju Bodo Sutra Sengkang - Busana Tertua Segi Empat Transparan
+  [REP-SULSEL-HEWAN] (hewan) Kupu-Kupu Kerajaan Bantimurung - The Kingdom of Butterflies Alfred Wallace
+  [REP-SULSEL-MUSIK] (alat_musik) Gesok-Gesok Keso - Rebab Pembawa Epos I La Galigo
+  [REP-SULSEL-SENJATA] (senjata) Badik Gecong Luwu - Pusaka Bertuah Pamor Kurissi Bugis
+  [REP-SULSEL-TEMPAT] (tempat) Perahu Layar Phinisi & Tongkonan - Mahakarya Pelaut Bugis & Atap Perahu Toraja
+  [REP_SULSEL_01] (arsitektur) Kapal Layar Pinisi Bulukumba - Mahakarya Perahu Kayu Layar Pelaut Ulung Dunia
+  [REP_SULSEL_02] (kuliner) Coto Makassar Kuah Kacang 40 Bumbu - Sup Daging Sapi Rempah Kental Mangkuk Tanah Liat
+  [REP_SULSEL_03] (arsitektur) Rumah Tongkonan Toraja - Arsitektur Panggung Kayu Atap Perahu Menjulang
+  [REP_SULSEL_04] (baju) Baju Bodo & Sarung Sutra Sabbe - Busana Tradisional Tertua di Dunia Khas Bugis
+  [REP_SULSEL_05] (seni_pertunjukan) Tari Kipas Pakarena Gowa - Tarian Kipas Anggun Irama Genderang Gandrang Cepat
+  [REP_SULSEL_06] (senjata) Badik Gecong Pamor Kurissi - Senjata Pusaka Pembela Kehormatan Diri Siri'
+
+=== Sulawesi Tengah (11 items) ===
+  [REP-SULTENG-BAJU] (baju) Kain Kulit Kayu Fuya - Tekstil Tertua Ketukan Pohon Beringin
+  [REP-SULTENG-HEWAN] (hewan) Babirusa & Burung Maleo - Satwa Bertaring Melengkung & Telur Pasir Panas
+  [REP-SULTENG-MUSIK] (alat_musik) Geso-Geso Tempurung Kelapa - Rebab Dawai Tunggal Penggesek Jiwa
+  [REP-SULTENG-SENJATA] (senjata) Pasatimpo Pusaka Kaili - Senjata Tajam Bergagang Bengkok Magis
+  [REP-SULTENG-TEMPAT] (tempat) Megalitikum Lembah Bada - Misteri Patung Kuno Tertua Nusantara
+  [REP_SULTENG_01] (wastra) Pakaian Kulit Kayu Fuya Purba - Wastra Serat Kulit Pohon Warisan Neolitikum UNESCO
+  [REP_SULTENG_02] (kuliner) Kaledo Kaki Lembu Donggala - Sup Sumsum Tulang Sapi Kuah Asam Jawa Pedas
+  [REP_SULTENG_03] (seni_pertunjukan) Tari Dero Lingkaran Persaudaraan - Tarian Massal Bergandengan Tangan Semalam Suntuk
+  [REP_SULTENG_04] (arsitektur) Rumah Tambi Piramida Kerucut - Rumah Panggung Atap Ijuk Terjal Tanduk Kerbau
+  [REP_SULTENG_05] (wastra) Tenun Sutra Donggala Buya Bomba - Wastra Tenun Sutra Halus Motif Bunga Tradisional
+  [REP_SULTENG_06] (alat_musik) Ansambel Kakula Gong Perunggu - Deretan Gong Kecil Berlaras Nada Pentatonis
+
+=== Sulawesi Tenggara (11 items) ===
+  [REP-SULTRA-BAJU] (baju) Tenun Tolaki & Buton - Wastra Corak Leko Motif Daun Pakis
+  [REP-SULTRA-HEWAN] (hewan) Anoa Dataran Rendah - Sapi Kerdil Endemik Hutan Buton
+  [REP-SULTRA-MUSIK] (alat_musik) Baasa Gong Muna - Tabuhan Gong Pengiring Tarian Lariangi
+  [REP-SULTRA-SENJATA] (senjata) Keris Meeto Buton - Pusaka Bertatahkan Perak Kesultanan Buton
+  [REP-SULTRA-TEMPAT] (tempat) Benteng Keraton Wolio Buton - Benteng Keraton Terluas di Dunia
+  [REP_SULTRA_01] (arsitektur) Benteng Keraton Wolio Buton - Benteng Batu Kapur Karang Terluas di Dunia
+  [REP_SULTRA_02] (seni_pertunjukan) Tari Persaudaraan Molulo - Tarian Massal Bergandengan Tangan Lingkaran Rukun
+  [REP_SULTRA_03] (kuliner) Sinonggi Sagu Kuah Palumara - Pati Sagu Kenyal Gurih Ikan Kuah Kuning Belimbing
+  [REP_SULTRA_04] (wastra) Tenun Tradisional Masalili Muna - Wastra Tenun Gedogan Pewarna Alami Daun Mangga
+  [REP_SULTRA_05] (upacara_adat) Ritus Hukum Adat Kalo Sara - Lingkaran Rotan Suci Pemersatu Hukum Perdamaian
+  [REP_SULTRA_06] (senjata) Keris Pusaka Kesultanan Buton - Bilah Luk Lima Bertatahkan Emas Sultan Murhum
+
+=== Sulawesi Utara (11 items) ===
+  [REP-SULUT-BAJU] (baju) Kain Tenun Bentenan Purba - Wastra Tenun Serat Nanas & Bambu
+  [REP-SULUT-HEWAN] (hewan) Tarsius Spectrum Siau - Primata Mungil Malam Mata Bola
+  [REP-SULUT-MUSIK] (alat_musik) Kolintang Kayu Minahasa - Gamelan Harmoni Kayu Cempaka
+  [REP-SULUT-SENJATA] (senjata) Pedang Santi Bara Kabasaran - Pedang Baja Ksatria Tarian Perang
+  [REP-SULUT-TEMPAT] (tempat) Taman Laut Bunaken - Dinding Karang Bawah Laut Kelas Dunia
+  [REP_SULUT_01] (alat_musik) Musik Kolintang Kayu Minahasa - Instrumen Perkusi Bilah Kayu Cempaka Warisan Dunia
+  [REP_SULUT_02] (kuliner) Tinutuan Bubur Manado Asli - Bubur Labu Kuning Sehat Daun Gedi & Dabu-Dabu
+  [REP_SULUT_03] (seni_pertunjukan) Tari Perang Kabasaran - Tarian Ksatria Merah Menyala Pedang Santi
+  [REP_SULUT_04] (arsitektur) Rumah Panggung Kayu Woloan - Rumah Kayu Bongkar Pasang Anti-Gempa Bumi
+  [REP_SULUT_05] (wastra) Kain Tenun Sutra Bentenan - Wastra Tenun Ikat Lungsi Langka Pewarna Alami
+  [REP_SULUT_06] (senjata) Pedang Santi Pusaka Ksatria - Bilah Baja Lurus Tajam Hulu Ukir Kepala Burung
+
+=== Sumatera Barat (11 items) ===
+  [REP-SUMBAR-BAJU] (baju) Songket Pandai Sikek - Kemilau Wastra Limpapeh Rumah Nan Gadang
+  [REP-SUMBAR-HEWAN] (hewan) Burung Kuau Raja - Seratus Mata Rimba Bukit Barisan
+  [REP-SUMBAR-MUSIK] (alat_musik) Saluang Tradisi Minang - Tiupan Syahdu Bambu Talang
+  [REP-SUMBAR-SENJATA] (senjata) Karih Minangkabau - Belati Saluak Pusaka Ninik Mamak
+  [REP-SUMBAR-TEMPAT] (tempat) Rumah Gadang Gonjong - Arsitektur Adat Tahan Gempa
+  [REP_SUMBAR_01] (kuliner) Rendang Daging Minangkabau - Mahakarya Kuliner Terlezat Dunia Warisan Leluhur
+  [REP_SUMBAR_02] (arsitektur) Rumah Gadang Bagonjong - Arsitektur Tahan Gempa Simbol Kemenangan Adat
+  [REP_SUMBAR_03] (seni_pertunjukan) Tari Piring & Randai - Atraksi Menginjak Pecahan Piring Beling Kaca
+  [REP_SUMBAR_04] (baju) Songket Pandai Sikek & Suntiang - Tenun Emas Makao & Mahkota Pengantin 5 Kg
+  [REP_SUMBAR_05] (senjata) Kurambiak Cakar Harimau - Bilah Melengkung Silat Tradisional Harimau
+  [REP_SUMBAR_06] (alat_musik) Saluang & Talempong Pacik - Tiup Bambu Melankolis & Gong Logam Ritmis
+
+=== Sumatera Selatan (11 items) ===
+  [REP-SUMSEL-BAJU] (baju) Songket Lepus Emas - Kemilau Emas Kemaharajaan Sriwijaya
+  [REP-SUMSEL-HEWAN] (hewan) Ikan Belida Sungai Musi - Ikan Purba Maskot Wong Kito
+  [REP-SUMSEL-MUSIK] (alat_musik) Genggong Besemah - Alat Musik Getar Resonansi Mulut
+  [REP-SUMSEL-SENJATA] (senjata) Trisula Pusaka Palembang - Tombak Mata Tiga Pengawal Mahkota
+  [REP-SUMSEL-TEMPAT] (tempat) Jembatan Ampera & Benteng Kuto Besak - Ikon Megah Tepian Sungai Musi
+  [REP_SUMSEL_01] (kuliner) Pempek Palembang Cuko Asli - Ikon Kuliner Ikan Tenggiri Saus Gula Batok Hitam
+  [REP_SUMSEL_02] (wastra) Songket Lepus Emas Palembang - Mahakarya Tenun Emas Bernilai Seni Tertinggi
+  [REP_SUMSEL_03] (seni_pertunjukan) Tari Gending Sriwijaya - Tarian Sakral Sambutan Tamu Agung Tepak Emas
+  [REP_SUMSEL_04] (arsitektur) Rumah Limas Kekijing - Arsitektur Panggung Lima Tingkat Kehormatan
+  [REP_SUMSEL_05] (baju) Busana Pengantin Aesan Gede - Pakaian Kebesaran Adat Bertatah Mahkota Emas
+  [REP_SUMSEL_06] (senjata) Tombak Trisula & Keris Palembang - Pusaka Sakral Tiga Mata Senjata Maritim
+
+=== Sumatera Utara (11 items) ===
+  [REP-SUMUT-BAJU] (baju) Kain Ulos Batak - Wastra Sakral Danau Toba
+  [REP-SUMUT-HEWAN] (hewan) Burung Beo Nias - Magihr Endemik Berparas Elok
+  [REP-SUMUT-MUSIK] (alat_musik) Gordang Sambilan - Sembilan Gendang Sakral Mandailing
+  [REP-SUMUT-SENJATA] (senjata) Piso Gaja Dompak - Pusaka Sakral Raja Sisingamangaraja
+  [REP-SUMUT-TEMPAT] (tempat) Istana Maimun Kesultanan Deli - Kemegahan Arsitektur Melayu Mogul
+  [REP_SUMUT_01] (baju) Tenun Ulos Ragidup Batak - Wastra Suci Tenun Pengikat Jiwa & Restu
+  [REP_SUMUT_02] (seni_pertunjukan) Tari Tor-Tor & Sigale-Gale - Gerak Ritmis Persembahan Roh Leluhur
+  [REP_SUMUT_03] (arsitektur) Rumah Bolon Batak - Lengkung Atap Pelana Pelindung Kaum
+  [REP_SUMUT_04] (kuliner) Arsik Ikan Mas Andaliman - Olahan Ikan Berbumbu 'Merica Batak'
+  [REP_SUMUT_05] (alat_musik) Gordang Sambilan Mandailing - Sembilan Genderang Dinamis Musik Kerajaan
+  [REP_SUMUT_06] (upacara_adat) Lompat Batu Fahombo Nias - Uji Nyali Monolit Kedewasaan Ksatria

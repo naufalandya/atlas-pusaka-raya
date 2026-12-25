@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>PROPOSAL RESMI BUDAYA GO! 2026 — ATLAS PUSAKA NUSANTARA</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Overpass+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --obs:#12100E; --esp:#1F1A16; --paper:#F5F0E6; --ivory:#FAF7F0; --white:#FFFFFF;
+  --ink:#1C1917; --stone:#57534E; --muted:#78716C; --line:#D6CEC0;
+  --gold:#D9A760; --gold-l:#E8C284; --terra:#A63D26; --em:#0F766E; --indigo:#1E3A5F;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#262320;font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:A4 portrait;margin:0}
+
+.page{
+  position:relative;width:210mm;height:297mm;margin:14px auto;background:var(--ivory);
+  overflow:hidden;page-break-after:always;break-after:page;
+  box-shadow:0 18px 50px rgba(0,0,0,.45);
+}
+.page:last-child{page-break-after:auto;break-after:auto}
+@media print{
+  html,body{background:none}
+  .page{margin:0;box-shadow:none}
+}
+
+.mono{font-family:'Overpass Mono',monospace;text-transform:uppercase;letter-spacing:.16em;font-weight:700}
+.serif{font-family:'Fraunces',serif}
+
+/* Running Editorial Header & Footer on Content Pages */
+.p-hdr{
+  position:absolute;left:16mm;right:16mm;top:11mm;height:8mm;
+  display:flex;justify-content:space-between;align-items:center;
+  border-bottom:1px solid var(--line);font-family:'Overpass Mono',monospace;font-size:7.5pt;
+  letter-spacing:.14em;color:var(--muted);text-transform:uppercase;
+}
+.p-hdr b{color:var(--terra)}
+.p-ftr{
+  position:absolute;left:16mm;right:16mm;bottom:10mm;height:7mm;
+  display:flex;justify-content:space-between;align-items:center;
+  border-top:1px solid var(--line);font-family:'Overpass Mono',monospace;font-size:7.5pt;
+  letter-spacing:.12em;color:var(--muted);
+}
+.p-ftr .pg{color:var(--ink);font-weight:700}
+.p-body{position:absolute;left:16mm;right:16mm;top:22.5mm;bottom:20mm}
+
+/* Typography */
+.sec-kicker{font-size:8pt;color:var(--terra);margin-bottom:3px}
+.sec-h1{font-family:'Fraunces',serif;font-weight:800;font-size:20pt;line-height:1.12;color:var(--ink);margin-bottom:8px}
+.sec-h1 em{font-style:italic;color:var(--terra)}
+.sec-rule{width:42mm;height:2px;background:var(--ink);margin-bottom:11px}
+.sub-h{font-family:'Fraunces',serif;font-weight:800;font-size:12pt;color:var(--ink);margin:10px 0 5px}
+.sub-h span{font-family:'Overpass Mono',monospace;font-size:8pt;color:var(--terra);margin-right:6px}
+p{font-size:9.1pt;line-height:1.54;color:#2E2A27;margin-bottom:7px;text-align:justify}
+ul{margin-left:15px;margin-bottom:7px}
+li{font-size:8.9pt;line-height:1.48;color:#2E2A27;margin-bottom:3.5px;text-align:justify}
+li b{color:var(--ink)}
+
+/* Editorial Tables */
+table{width:100%;border-collapse:collapse;margin:7px 0 9px;font-size:8.2pt}
+th{background:var(--obs);color:#FAF4E8;font-family:'Overpass Mono',monospace;font-size:7.2pt;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:6px 8px;border:1px solid var(--obs)}
+td{padding:6px 8px;border:1px solid var(--line);vertical-align:top;line-height:1.42;color:#292524;background:var(--white)}
+tr:nth-child(even) td{background:#FAF7F1}
+td b{color:var(--ink)}
+
+/* Accent Editorial Blocks */
+.quote-bar{
+  background:var(--paper);border-left:3.5px solid var(--terra);padding:9px 13px;margin:8px 0 10px;
+  font-family:'Fraunces',serif;font-size:10.5pt;line-height:1.42;color:var(--ink);font-style:italic;
+}
+.callout-em{
+  background:#EFF7F6;border-left:3.5px solid var(--em);padding:8px 12px;margin:8px 0;font-size:8.6pt;line-height:1.48;color:#163B38;
+}
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0 10px}
+.kpi{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--terra);padding:9px 10px}
+.kpi.em{border-top-color:var(--em)}.kpi.ind{border-top-color:var(--indigo)}.kpi.gd{border-top-color:var(--gold)}
+.kpi .kn{font-family:'Fraunces',serif;font-weight:800;font-size:18pt;line-height:1;color:var(--ink)}
+.kpi .kl{font-family:'Overpass Mono',monospace;font-size:6.8pt;letter-spacing:.1em;color:var(--terra);margin-top:4px;text-transform:uppercase}
+.kpi.em .kl{color:var(--em)}.kpi.ind .kl{color:var(--indigo)}.kpi.gd .kl{color:#9A6B22}
+.kpi .kd{font-size:7.6pt;line-height:1.34;color:var(--stone);margin-top:3px}
+
+/* Archival Print Image Frames */
+.fig-box{background:var(--white);border:1px solid var(--line);padding:6px 6px 8px;box-shadow:0 4px 14px rgba(28,25,23,.06)}
+.fig-box img{width:100%;display:block;object-fit:cover}
+.fig-cap{display:flex;justify-content:space-between;align-items:center;margin-top:5px;padding:0 2px;font-family:'Overpass Mono',monospace;font-size:6.8pt;color:var(--stone);letter-spacing:.08em}
+.fig-cap b{color:var(--terra)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+
+/* ==================== PAGE 1: MUSEUM CINEMA COVER ==================== */
+.cover{background:var(--obs);color:#FAF4E8}
+.cover-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34;filter:contrast(1.06) saturate(1.05)}
+.cover-grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,16,14,.84) 0%,rgba(18,16,14,.42) 38%,rgba(18,16,14,.76) 72%,rgba(18,16,14,.96) 100%)}
+.cover-frame{position:absolute;inset:11mm;border:1px solid rgba(217,167,96,.45);pointer-events:none}
+.cover-frame-in{position:absolute;inset:13mm;border:0.5px solid rgba(217,167,96,.2);pointer-events:none}
+.c-top{position:absolute;left:20mm;right:20mm;top:21mm;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(217,167,96,.35);padding-bottom:10px}
+.c-top .org{font-family:'Overpass Mono',monospace;font-size:8.2pt;letter-spacing:.18em;color:var(--gold-l)}
+.c-top .tag{background:rgba(217,167,96,.14);border:1px solid rgba(217,167,96,.5);color:var(--gold-l);font-family:'Overpass Mono',monospace;font-size:7.5pt;padding:4px 10px;letter-spacing:.16em}
+
+.c-hero{position:absolute;left:20mm;right:20mm;top:46mm}
+.c-kicker{font-size:9pt;color:var(--gold-l);margin-bottom:10px}
+.c-title{font-family:'Fraunces',serif;font-weight:800;font-size:42pt;line-height:1.02;color:#FAF4E8;letter-spacing:.01em;margin-bottom:12px}
+.c-title em{font-style:italic;color:var(--gold-l);display:block;font-size:21pt;font-weight:600;margin-top:8px;line-height:1.22}
+.c-rule{width:54mm;height:2.5px;background:var(--gold);margin:14px 0}
+.c-lead{font-size:10.5pt;line-height:1.6;color:rgba(250,244,232,.86);max-width:155mm;text-align:left}
+
+/* Cover Showcase Strip of 3D Video Frames */
+.c-strip{position:absolute;left:20mm;right:20mm;top:148mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.c-card{background:rgba(250,244,232,.06);border:1px solid rgba(217,167,96,.35);padding:5px}
+.c-card img{width:100%;height:34mm;object-fit:cover;display:block}
+.c-card span{display:block;margin-top:5px;font-family:'Overpass Mono',monospace;font-size:6.6pt;color:var(--gold-l);letter-spacing:.12em;text-align:center}
+
+/* Cover Bottom Metadata */
+.c-meta{position:absolute;left:20mm;right:20mm;bottom:20mm;border-top:1px solid rgba(217,167,96,.35);padding-top:14px}
+.c-team{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:14px}
+.c-mem small{display:block;font-family:'Overpass Mono',monospace;font-size:6.8pt;letter-spacing:.14em;color:var(--gold-l);margin-bottom:3px}
+.c-mem strong{display:block;font-family:'Fraunces',serif;font-size:12.5pt;color:#FAF4E8}
+.c-mem span{display:block;font-size:7.6pt;color:rgba(250,244,232,.72);margin-top:2px}
+.c-foot{display:flex;justify-content:space-between;font-family:'Overpass Mono',monospace;font-size:7.5pt;color:rgba(250,244,232,.68);letter-spacing:.12em;border-top:1px solid rgba(255,255,255,.12);padding-top:10px}
+</style>
+</head>
+<body>
+
+<!-- ======================== PAGE 1: COVER ======================== -->
+<section class="page cover">
+  <img class="cover-bg" src="deck_v2_assets/hero_stupa_3d.jpg">
+  <div class="cover-grad"></div>
+  <div class="cover-frame"></div>
+  <div class="cover-frame-in"></div>
+
+  <div class="c-top">
+    <div class="org">KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA · BUDAYA GO! 2026</div>
+    <div class="tag">PROPOSAL INOVASI DIGITAL</div>
+  </div>
+
+  <div class="c-hero">
+    <div class="c-kicker mono">TEMA: INDONESIA CULTURAL POWER · SUBTEMA: CULTURE EDUTECH &amp; PRESERVASI AKTIF</div>
+    <div class="c-title">
+      ATLAS PUSAKA<br>NUSANTARA
+      <em>Melestarikan Kebudayaan Indonesia 38 Provinsi Lewat Edukasi Digital 3D, WebXR AR &amp; PusakaAI</em>
+    </div>
+    <div class="c-rule"></div>
+    <div class="c-lead">
+      Platform edukasi digital dan pelestarian aktif berbasis Data Pokok Kebudayaan (DAPOBUD) yang mengubah 1.940+ warisan budaya dari tabel arsip pasif menjadi peta relief 3D interaktif, bedah sains arsitektur leluhur, museum AR tanpa aplikasi, permainan budaya, serta asisten guru Kurikulum Merdeka.
+    </div>
+  </div>
+
+  <div class="c-strip">
+    <div class="c-card"><img src="deck_v2_assets/peta_relief_3d.jpg"><span>PETA RELIEF 3D · 38 PROVINSI</span></div>
+    <div class="c-card"><img src="deck_v2_assets/joglo_angin_3d.jpg"><span>BEDAH SAINS 3D · RUMAH JOGLO</span></div>
+    <div class="c-card"><img src="deck_v2_assets/borobudur_3tier_3d.jpg"><span>MUSEUM 3D · BOROBUDUR &amp; AR</span></div>
+  </div>
+
+  <div class="c-meta">
+    <div class="c-team">
+      <div class="c-mem"><small>KETUA TIM · PENGEMBANGAN PRODUK</small><strong>Naufal Andya Faiz</strong><span>Arsitektur 3D WebGL, WebXR AR &amp; FastAPI</span></div>
+      <div class="c-mem"><small>ANGGOTA 1 · KEBUDAYAAN</small><strong>Azka Andya Safira</strong><span>Etnografi 38 Provinsi, 10 OPK &amp; Etika Adat</span></div>
+      <div class="c-mem"><small>ANGGOTA 2 · EKONOMI &amp; EKOSISTEM</small><strong>Suyatna</strong><span>Keberlanjutan Program, Tata Kelola &amp; Mitra</span></div>
+    </div>
+    <div class="c-foot">
+      <span>LIVE APP: <a href="https://atlaspusakaraya.my.id" style="color:#E8C284;text-decoration:none">https://atlaspusakaraya.my.id</a></span>
+      <span>VIDEO: <a href="https://youtu.be/xq4ho9yZE8s" style="color:#E8C284;text-decoration:none">https://youtu.be/xq4ho9yZE8s</a> &middot; TRL 7</span>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== PAGE 2: IDENTITAS & RINGKASAN EKSEKUTIF ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>BAB I–II</b> · IDENTITAS TIM &amp; RINGKASAN EKSEKUTIF</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">BAGIAN 01 · IDENTITAS KELOMPOK RESMI BUDAYA GO! 2026</div>
+    <div class="sec-h1" style="font-size:18.5pt;margin-bottom:5px">Susunan Tim &amp; <em>Ringkasan Eksekutif</em></div>
+    <div class="sec-rule" style="margin-bottom:7px"></div>
+
+    <table style="margin:4px 0 6px;font-size:7.6pt">
+      <thead>
+        <tr>
+          <th style="width:21%;padding:4.5px 6px">Posisi &amp; Kompetensi</th>
+          <th style="width:23%;padding:4.5px 6px">Nama Lengkap &amp; NIK</th>
+          <th style="width:14%;padding:4.5px 6px">Data Personal</th>
+          <th style="width:20%;padding:4.5px 6px">Kontak Terverifikasi</th>
+          <th style="width:22%;padding:4.5px 6px">Tanggung Jawab Inti</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:4.5px 6px"><b>Ketua Tim / Akun Utama</b><br>Pengembangan Produk</td>
+          <td style="padding:4.5px 6px"><b>Naufal Andya Faiz</b><br><span class="mono" style="font-size:6.4pt;letter-spacing:.03em">NIK: 3275083112020021</span></td>
+          <td style="padding:4.5px 6px">Laki-laki<br>31 / 12 / 2002</td>
+          <td style="padding:4.5px 6px">WA: 089653406790<br>andyakuliah@gmail.com</td>
+          <td style="padding:4.5px 6px">Arsitektur sistem Zero-CDN, Three.js 3D, WebXR AR, FastAPI, SQLite &amp; CMS Admin.</td>
+        </tr>
+        <tr>
+          <td style="padding:4.5px 6px"><b>Anggota 1</b><br>Kebudayaan</td>
+          <td style="padding:4.5px 6px"><b>Azka Andya Safira</b><br><span class="mono" style="font-size:6.4pt;letter-spacing:.03em">NIK: 3275084306980031</span></td>
+          <td style="padding:4.5px 6px">Perempuan<br>03 / 06 / 1998</td>
+          <td style="padding:4.5px 6px">WA: 0895333888311<br>azkaandyaaa@gmail.com</td>
+          <td style="padding:4.5px 6px">Riset etnografi 38 provinsi, taksonomi 10 OPK UU 5/2017, aksara &amp; etika WIPO TK/TCE.</td>
+        </tr>
+        <tr>
+          <td style="padding:4.5px 6px"><b>Anggota 2</b><br>Ekonomi</td>
+          <td style="padding:4.5px 6px"><b>Suyatna</b><br><span class="mono" style="font-size:6.4pt;letter-spacing:.03em">NIK: 3216072209970006</span></td>
+          <td style="padding:4.5px 6px">Laki-laki<br>09 / 09 / 1997</td>
+          <td style="padding:4.5px 6px">WA: 087829400822<br>zuyatna@gmail.com</td>
+          <td style="padding:4.5px 6px">Keberlanjutan ekosistem B2G/B2B, proyeksi dampak, tata kelola &amp; kemitraan daerah.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p style="font-size:7.8pt;color:var(--stone);margin-bottom:5px;line-height:1.4">
+      <b>Subtema:</b> Culture Edutech &amp; Preservasi Aktif &nbsp;·&nbsp; <b>Aplikasi Live:</b> <a href="https://atlaspusakaraya.my.id" style="color:var(--em);font-weight:700;text-decoration:none">https://atlaspusakaraya.my.id</a> &nbsp;·&nbsp; <b>Video YouTube:</b> <a href="https://youtu.be/xq4ho9yZE8s" style="color:var(--terra);font-weight:700;text-decoration:none">https://youtu.be/xq4ho9yZE8s</a>
+    </p>
+
+    <div class="sub-h" style="margin:6px 0 3px;font-size:11.2pt"><span>02</span> Ringkasan Eksekutif</div>
+    <p style="font-size:8.5pt;line-height:1.45;margin-bottom:4.5px">
+      Indonesia mewarisi lebih dari <b>1.940 karya Warisan Budaya Takbenda (WBTb)</b> yang ditetapkan negara serta <b>718 bahasa daerah</b> yang tersebar di <b>38 provinsi</b>. Namun di ruang belajar hari ini, kita menghadapi paradoks serius: pencatatan administratif terus bertambah, tetapi keterhubungan generasi muda dengan budayanya justru kian merenggang. Akar masalahnya bukan ketidakpedulian anak muda, melainkan cara belajar budaya yang masih terjebak dalam buku hafalan yang kaku dan keterbatasan akses pelajar pelosok terhadap museum fisik.
+    </p>
+    <p style="font-size:8.5pt;line-height:1.45;margin-bottom:5px">
+      <b>Atlas Pusaka Nusantara</b> hadir sebagai ekosistem <b>edukasi digital dan pelestarian kebudayaan aktif</b> yang membawa warisan 38 provinsi langsung ke ruang kelas dan genggaman pelajar. Berlandaskan <b>10 Objek Pemajuan Kebudayaan (OPK) UU No. 5 Tahun 2017</b>, platform ini menghadirkan 6 pilar terpadu yang telah berjalan fungsional (<b>TRL 7</b>): (1) Peta Budaya 38 Provinsi, Miniatur TMII &amp; Paspor Kelana; (2) Bedah Sains 3D Arsitektur Tradisional (seperti sirkulasi termal alami dan sistem tahan gempa Rumah Joglo); (3) Museum Digital 3D &amp; WebXR AR tanpa install aplikasi; (4) Dunia Sejarah 3D, Portal Proklamasi 1945 &amp; 7 Mini-Game Daerah; (5) <b>PusakaAI</b> penyusun Modul Ajar Kurikulum Merdeka dalam 3 detik; serta (6) <b>Gotong Royong Arsip Warga</b> berbasis etika adat.
+    </p>
+
+    <div class="quote-bar" style="padding:6px 11px;margin:5px 0 7px;font-size:9.6pt;line-height:1.36">
+      “Budaya tidak punah karena usia. Budaya punah ketika berhenti diceritakan dengan bahasa zamannya.”
+    </div>
+
+    <div class="sub-h" style="margin:6px 0 3px;font-size:11.2pt"><span>03</span> Matriks Keselarasan Terhadap Kriteria Penilaian Resmi BUDAYA GO! 2026</div>
+    <table style="margin:3px 0 0;font-size:7.6pt">
+      <thead>
+        <tr>
+          <th style="width:27%;padding:4.5px 6px">Kriteria Penilaian Juri</th>
+          <th style="width:8%;padding:4.5px 6px">Bobot</th>
+          <th style="width:65%;padding:4.5px 6px">Bukti Nyata &amp; Keunggulan Atlas Pusaka Nusantara</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:4.5px 6px"><b>Relevansi &amp; Nilai Budaya</b></td>
+          <td style="padding:4.5px 6px"><b>25%</b></td>
+          <td style="padding:4.5px 6px">Riset etnografi 38 provinsi (431 karya budaya), kepatuhan penuh 10 OPK UU No. 5/2017, aksara daerah, audio asli Proklamasi 1945, &amp; rambu kesakralan adat WIPO TK/TCE.</td>
+        </tr>
+        <tr>
+          <td style="padding:4.5px 6px"><b>Inovasi Teknologi &amp; Diferensiasi</b></td>
+          <td style="padding:4.5px 6px"><b>25%</b></td>
+          <td style="padding:4.5px 6px">WebXR AR langsung di browser via scan QR (tanpa unduh aplikasi), bedah 3D sains arsitektur &amp; candi, PusakaAI Kurikulum Merdeka 3 detik, dan arsitektur lokal <i>Zero-CDN</i>.</td>
+        </tr>
+        <tr>
+          <td style="padding:4.5px 6px"><b>Dampak Sosial &amp; Kelestarian</b></td>
+          <td style="padding:4.5px 6px"><b>20%</b></td>
+          <td style="padding:4.5px 6px">Memeratakan akses museum bagi sekolah 3T, membantu ribuan guru menyusun bahan ajar P5, serta membuka kanal Gotong Royong Arsip Warga agar tradisi langka tak punah.</td>
+        </tr>
+        <tr>
+          <td style="padding:4.5px 6px"><b>Kelayakan Teknis &amp; Kesiapan</b></td>
+          <td style="padding:4.5px 6px"><b>15%</b></td>
+          <td style="padding:4.5px 6px">Berstatus <b>TRL 7</b>: frontend React 18 + Three.js (60 FPS), backend FastAPI + SQLite mandiri, CMS Admin CRUD (Port 5178), kompilasi nol-error, siap demo langsung.</td>
+        </tr>
+        <tr>
+          <td style="padding:4.5px 6px"><b>Keberlanjutan &amp; Eksekusi</b></td>
+          <td style="padding:4.5px 6px"><b>15%</b></td>
+          <td style="padding:4.5px 6px">Biaya operasional ultra-rendah (<i>Zero-CDN</i>), kemitraan B2G Dinas Kebudayaan &amp; B2B sekolah, didukung peta jalan terukur 2026–2030 dan kemitraan sanggar daerah berkeadilan.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 02 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 3: LATAR BELAKANG & PARADOKS ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>BAB III</b> · LATAR BELAKANG &amp; ANALISIS MASALAH</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">BAGIAN 02 · URGENSI PELESTARIAN &amp; EDUKASI DIGITAL</div>
+    <div class="sec-h1">Paradoks Dua Angka: <em>Mencatat Bukanlah Mewariskan</em></div>
+    <div class="sec-rule"></div>
+
+    <div class="kpi-row">
+      <div class="kpi"><div class="kn">1.940+</div><div class="kl">WBTb Nasional</div><div class="kd">Karya budaya ditetapkan resmi di DAPOBUD namun dominan statis.</div></div>
+      <div class="kpi ind"><div class="kn">718</div><div class="kl">Bahasa Daerah</div><div class="kd">Kekayaan tutur bangsa yang kian jarang dipakai generasi muda.</div></div>
+      <div class="kpi em"><div class="kn">10 OPK</div><div class="kl">UU No. 5 / 2017</div><div class="kd">Objek Pemajuan Kebudayaan wajib dilestarikan lintas sektor.</div></div>
+      <div class="kpi gd"><div class="kn">38</div><div class="kl">Provinsi RI</div><div class="kd">Membutuhkan pemerataan akses museum &amp; bahan ajar digital.</div></div>
+    </div>
+
+    <div class="sub-h"><span>3.1</span> Realitas di Ruang Belajar Generasi Z &amp; Alpha</div>
+    <p>
+      Selama puluhan tahun, pengenalan kebudayaan Indonesia di sekolah didominasi pendekatan tekstual satu arah: siswa diminta menghafal nama rumah adat, senjata tradisional, atau tarian daerah dari tabel buku cetak demi ujian. Di saat bersamaan, perhatian generasi muda sepenuhnya hidup di ekosistem visual 3D, video singkat, dan gim interaktif yang mayoritas diisi oleh narasi budaya asing.
+    </p>
+    <p>
+      Dampaknya jelas: angka penetapan Warisan Budaya Takbenda (WBTb) oleh negara terus naik menembus <b>1.940+ karya</b>, namun pemahaman mendalam siswa terhadap makna filosofi, sains leluhur, aksara daerah, serta kelangsungan penutur bahasa daerah justru menyusut. <b>Mencatat di atas lembaran arsip birokrasi tidak otomatis mewariskan nilai kepada generasi penerus.</b>
+    </p>
+
+    <div class="sub-h"><span>3.2</span> Empat Kesenjangan Kritis di Lapangan</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:24%">Kesenjangan Nyata</th>
+          <th style="width:38%">Kondisi Saat Ini di Lapangan</th>
+          <th style="width:38%">Dampak Terhadap Pelestarian Budaya</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>1. Format Arsip Terlalu Kaku</b></td>
+          <td>Data kebudayaan publik tersaji dalam tabel birokratis dan berkas PDF tebal yang tidak komunikatif bagi pelajar.</td>
+          <td>Siswa menganggap budaya daerah membosankan, kuno, dan tidak relevan dengan keseharian mereka.</td>
+        </tr>
+        <tr>
+          <td><b>2. Kesenjangan Akses Museum (3T)</b></td>
+          <td>Sebagian besar museum besar terpusat di kota besar; aplikasi museum 3D konvensional berat (ratusan MB) dan wajib instal.</td>
+          <td>Pelajar di pelosok tidak pernah merasakan pengalaman mengamati artefak bangsa secara dekat dan utuh.</td>
+        </tr>
+        <tr>
+          <td><b>3. Beban Guru Kurikulum Merdeka</b></td>
+          <td>Guru ingin mengajarkan Projek Penguatan Profil Pelajar Pancasila (P5) berbasis kearifan lokal, namun kesulitan mencari materi terkurasi.</td>
+          <td>Pembelajaran muatan lokal berhenti di hafalan dangkal tanpa penggalian sains, sejarah, maupun nilai karakter.</td>
+        </tr>
+        <tr>
+          <td><b>4. Minimnya Partisipasi Warga</b></td>
+          <td>Dokumentasi tradisi lokal masih berjalan satu arah dari pusat; cerita rakyat &amp; bahasa di desa terancam hilang saat penuturnya menua.</td>
+          <td>Hilangnya ingatan kolektif lokal sebelum sempat direkam, diverifikasi, dan diwariskan lintas generasi.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-h"><span>3.3</span> Landasan Hukum &amp; Kerangka Etika Internasional</div>
+    <div class="grid2">
+      <div class="callout-em" style="margin:0">
+        <b>Kerangka Regulasi Nasional:</b><br>
+        • <b>UU No. 5 Tahun 2017</b> tentang Pemajuan Kebudayaan (4 langkah strategis: Pelindungan, Pengembangan, Pemanfaatan, &amp; Pembinaan atas 10 OPK).<br>
+        • <b>PP No. 87 Tahun 2021</b> tentang Peraturan Pelaksanaan UU Pemajuan Kebudayaan &amp; integrasi <b>DAPOBUD</b>.<br>
+        • <b>Kurikulum Merdeka (P5)</b> — Tema <i>Kearifan Lokal</i> &amp; <i>Bhinneka Tunggal Ika</i>.
+      </div>
+      <div class="callout-em" style="margin:0;background:#FBF5EC;border-left-color:var(--gold);color:#3B2914">
+        <b>Standar Etika &amp; Kedaulatan Data Global:</b><br>
+        • <b>Konvensi UNESCO 2003</b> tentang Pelindungan Warisan Budaya Takbenda (5 domain warisan dunia).<br>
+        • <b>WIPO TK/TCE Guidelines</b>: Pengakuan eksplisit atas komunitas pemilik tradisi &amp; rambu kesakralan adat agar pusaka suci tidak dikomodifikasi sembarangan.<br>
+        • <b>Kedaulatan Narasi Digital</b>: Arsip 3D Indonesia dikelola oleh bangsa sendiri.
+      </div>
+    </div>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 03 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 4: AKAR BUDAYA & KURIKULUM MERDEKA ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>BAB IV</b> · AKAR BUDAYA, ETNOGRAFI 38 PROVINSI &amp; KURIKULUM MERDEKA</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">BAGIAN 03 · KEDALAMAN SUBSTANSI BUDAYA &amp; PENDIDIKAN</div>
+    <div class="sec-h1">Riset Etnografi 38 Provinsi &amp; <em>Integrasi 10 OPK</em></div>
+    <div class="sec-rule"></div>
+
+    <p>
+      Seluruh konten edukasi dalam Atlas Pusaka Nusantara dibangun dari riset etnografi terstruktur atas <b>38 provinsi di Indonesia</b> (terdokumentasi dalam 38 berkas riset provinsi dengan total <b>431 representasi karya budaya terverifikasi</b>). Setiap provinsi dikurasi melalui <b>6 Pilar Kebudayaan Otentik</b> agar pelajar memahami konteks utuh, bukan sekadar potongan fakta:
+    </p>
+
+    <div class="grid2" style="margin-bottom:8px">
+      <ul>
+        <li><b>1. Falsafah &amp; Kosmologi Hidup:</b> Penggalian nilai luhur seperti <i>Tri Hita Karana</i> (Bali), <i>Hamemayu Hayuning Bawana</i> (Jawa), <i>Siri' Na Pacce</i> (Sulawesi Selatan), dan <i>Isen Mulang</i> (Kalimantan).</li>
+        <li><b>2. Sains &amp; Arsitektur Vernakular:</b> Membedah rekayasa tahan gempa &amp; termal alami pada <i>Rumah Joglo</i>, <i>Rumah Gadang</i>, <i>Tongkonan</i>, <i>Omo Sebua</i>, dan <i>Honai</i> Papua.</li>
+        <li><b>3. Aksara Nusantara &amp; Folklor:</b> Pelestarian <i>Hanacaraka</i>, <i>Lontara</i>, <i>Aksara Batak</i>, <i>Kaganga</i>, hingga <i>Prasasti Yupa Kutai</i> beserta nilai budi pekerti cerita rakyat.</li>
+      </ul>
+      <ul>
+        <li><b>4. Seni Pertunjukan &amp; Akustik Etnik:</b> Rekaman &amp; konteks <i>Gamelan</i> (laras slendro–pelog), <i>Wayang Kulit</i>, <i>Tari Kecak</i>, <i>Sasando Rote</i>, dan ritme <i>Tifa Papua</i>.</li>
+        <li><b>5. Kriya, Wastra &amp; Metalurgi Pusaka:</b> Mempelajari teknik tempa pamor meteorit <i>Keris Luk 7</i>, tenun ikat pewarna alam, serta ukiran kayu <i>Asmat</i>.</li>
+        <li><b>6. Gastronomi &amp; Ritus Adat:</b> Menelusuri filosofi rempah purba Nusantara (seperti teknik <i>marandang</i> &amp; <i>Kerak Telor</i>) serta tata krama ritus adat setempat.</li>
+      </ul>
+    </div>
+
+    <div class="sub-h"><span>4.1</span> Jembatan Langsung ke Kurikulum Merdeka (P5) &amp; 10 OPK</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:26%">Kelompok 10 OPK (UU 5/2017)</th>
+          <th style="width:37%">Representasi Digital di Atlas Pusaka</th>
+          <th style="width:37%">Integrasi Pembelajaran &amp; P5 Sekolah</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Teknologi &amp; Pengetahuan Tradisional</b></td>
+          <td>Bedah 3D Isometrik Rumah Joglo (ventilasi termal &amp; pasak tahan gempa), metalurgi Keris, &amp; arsitektur Borobudur.</td>
+          <td>Lintas disiplin <b>IPA/Fisika &amp; IPS</b>: siswa menganalisis prinsip fisika dan ekologi dalam kearifan leluhur.</td>
+        </tr>
+        <tr>
+          <td><b>Bahasa, Manuskrip &amp; Tradisi Lisan</b></td>
+          <td>Prasasti Yupa Kutai (Pallawa), modul Aksara Daerah, audio asli Proklamasi 1945, &amp; folklor bermoral luhur.</td>
+          <td>Mata pelajaran <b>Bahasa &amp; Sejarah</b>: literasi budaya, membaca transkripsi aksara, &amp; refleksi karakter bangsa.</td>
+        </tr>
+        <tr>
+          <td><b>Seni, Adat Istiadat, Ritus &amp; Permainan</b></td>
+          <td>7 Mini-Game Budaya (Kecak, Rendang, Kerak Telor, Sasando, Tifa, Monas 3D) &amp; Paspor Kelana 38 Provinsi.</td>
+          <td><b>Seni Budaya &amp; Projek P5</b>: belajar lewat praktik interaktif, diskusi keberagaman, &amp; proyek dokumentasi lokal.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-h"><span>4.2</span> Bank Dokumentasi Visual Otentik Nusantara (Non-Generik)</div>
+    <div class="grid3">
+      <div class="fig-box"><img src="deck_v2_assets/dio_sumatera_01.jpg" style="height:28mm"><div class="fig-cap"><span>RUMAH GADANG</span><b>SUMBAR</b></div></div>
+      <div class="fig-box"><img src="deck_v2_assets/dio_jawa_02.jpg" style="height:28mm"><div class="fig-cap"><span>GAMELAN &amp; WAYANG</span><b>JAWA</b></div></div>
+      <div class="fig-box"><img src="deck_v2_assets/dio_kalimantan_02.jpg" style="height:28mm"><div class="fig-cap"><span>PRASASTI YUPA D.175</span><b>KALTIM</b></div></div>
+      <div class="fig-box"><img src="deck_v2_assets/dio_sulawesi_01.jpg" style="height:28mm"><div class="fig-cap"><span>TONGKONAN TORAJA</span><b>SULSEL</b></div></div>
+      <div class="fig-box"><img src="deck_v2_assets/dio_bali_nusa_02.jpg" style="height:28mm"><div class="fig-cap"><span>SASANDO ROTE</span><b>NTT</b></div></div>
+      <div class="fig-box"><img src="deck_v2_assets/dio_papua_02.jpg" style="height:28mm"><div class="fig-cap"><span>UKIR ASMAT &amp; TIFA</span><b>PAPUA</b></div></div>
+    </div>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 04 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 5: SOLUSI PRODUK (BAGIAN 1) ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>BAB V</b> · SOLUSI &amp; PENGALAMAN EDUKASI DIGITAL (BAGIAN 1)</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">BAGIAN 04 · INOVASI PENGALAMAN BELAJAR 3D INTERAKTIF</div>
+    <div class="sec-h1">Enam Pilar Solusi <em>Pelestarian Budaya Digital</em></div>
+    <div class="sec-rule"></div>
+
+    <div class="sub-h"><span>PILAR 01</span> Peta Budaya Dwi-Mode 38 Provinsi, Miniatur TMII &amp; Paspor Kelana</div>
+    <div class="grid2" style="align-items:center;margin-bottom:8px">
+      <div>
+        <p>
+          Menggantikan tabel data pasif dengan <b>Peta Geospasial 38 Provinsi</b> yang responsif dan <b>Mode Miniatur Anjungan TMII</b>. Pelajar dapat menyaring 431 karya budaya berdasarkan 10 kategori OPK, melihat keterkaitan antara kondisi geografis kepulauan dengan lahirnya tradisi, serta menyalakan <b>Stempel Paspor Kelana Budaya</b> di setiap provinsi yang berhasil dipelajari dari Sabang sampai Merauke.
+        </p>
+        <ul>
+          <li><b>9 Filter Cepat OPK &amp; Wilayah:</b> Memudahkan guru dan siswa menemukan tradisi lokal dalam hitungan detik.</li>
+          <li><b>Paspor Kelana Gamifikasi:</b> Mengubah eksplorasi 38 provinsi menjadi perjalanan koleksi stempel bertingkat (Pelajar → Penjaga Pusaka).</li>
+        </ul>
+      </div>
+      <div class="fig-box"><img src="deck_v2_assets/peta_relief_3d.jpg" style="height:49mm"><div class="fig-cap"><span>PETA RELIEF 3D NUSANTARA &amp; KARTU POS BUDAYA</span><b>38 PROVINSI</b></div></div>
+    </div>
+
+    <div class="sub-h"><span>PILAR 02</span> Bedah Sains &amp; Rekayasa 3D Arsitektur Leluhur (Isometrik Dibelah)</div>
+    <p>
+      Pelajar tidak lagi berhenti pada hafalan bentuk luar rumah adat. Melalui <b>simulasi penampang 3D isometrik</b>, struktur bangunan seperti <b>Rumah Joglo Jawa</b> dibongkar atapnya dan dibelah secara virtual untuk membuktikan kecerdasan sains leluhur Indonesia secara ilmiah:
+    </p>
+    <div class="grid2" style="margin-bottom:8px">
+      <div class="fig-box">
+        <img src="deck_v2_assets/joglo_angin_3d.jpg" style="height:46mm">
+        <div class="fig-cap"><span>SIMULASI SIRKULASI TERMAL ALAMI (-5,4°C)</span><b>ATAP BRUNJUNG</b></div>
+      </div>
+      <div class="fig-box">
+        <img src="deck_v2_assets/joglo_gempa_3d.jpg" style="height:46mm">
+        <div class="fig-cap"><span>SENDI PASAK TAHAN GEMPA (0 PAKU)</span><b>SOKO GURU &amp; UMPAK</b></div>
+      </div>
+    </div>
+    <ul>
+      <li><b>Fisika Ventilasi Termal Tropis:</b> Rongga tinggi <i>Atap Brunjung</i> dan susunan balok <i>Tumpangsari</i> menarik hawa panas naik ke puncak atap, menciptakan aliran udara sejuk alami yang menurunkan suhu ruang hingga ±5°C tanpa pendingin listrik.</li>
+      <li><b>Rekayasa Tahan Gempa Tanpa Paku:</b> Empat tiang jati utama <i>Soko Guru</i> terhubung dengan sambungan pasak kayu (<i>purus</i>) dan bertumpu fleksibel di atas <i>Umpak Batu Kali</i>, meredam energi getaran gempa bumi tanpa mematahkan struktur utama.</li>
+    </ul>
+
+    <div class="callout-em">
+      <b>Nilai Tambah Pedagogis:</b> Pendekatan <i>Culture-to-STEM</i> ini menumbuhkan kebanggaan ilmiah generasi muda bahwa teknologi tradisional Nusantara sejajar dengan prinsip arsitektur berkelanjutan modern.
+    </div>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 05 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 6: SOLUSI PRODUK (BAGIAN 2) ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>BAB V</b> · SOLUSI &amp; PENGALAMAN EDUKASI DIGITAL (BAGIAN 2)</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sub-h" style="margin-top:0"><span>PILAR 03</span> Museum Digital 3D &amp; WebXR AR Tanpa Aplikasi (Keris Sinar-X &amp; 3 Lapis Borobudur)</div>
+    <p>
+      Untuk memutus kesenjangan akses museum pelajar di daerah 3T, seluruh artefak dapat dihadirkan langsung ke atas meja belajar melalui <b>standar WebXR Device API</b>: siswa cukup memindai <b>kode QR</b> dari buku pelajaran atau layar proyektor kelas menggunakan kamera ponsel biasa—<b>tanpa mengunduh aplikasi tambahan</b>.
+    </p>
+    <div class="grid2" style="margin-bottom:8px">
+      <div class="fig-box">
+        <img src="deck_v2_assets/keris_xray_3d.jpg" style="height:44mm">
+        <div class="fig-cap"><span>MODE KONSERVASI SINAR-X 360° · KERIS LUK 7</span><b>WEBXR AR 1:1</b></div>
+      </div>
+      <div class="fig-box">
+        <img src="deck_v2_assets/borobudur_3tier_3d.jpg" style="height:44mm">
+        <div class="fig-cap"><span>BEDAH 3 LAPIS FILOSOFI CANDI BOROBUDUR</span><b>KAMADHATU–ARUPADHATU</b></div>
+      </div>
+    </div>
+    <ul>
+      <li><b>Bedah Anatomi Artefak 360°:</b> Mode Sinar-X memvisualisasikan pola pamor meteorit beras wutah, <i>ganja</i>, <i>mendak</i> kuningan, serta menautkan langsung aksara daerah &amp; catatan kuratorial resmi.</li>
+      <li><b>Anatomi Vertikal Candi Borobudur:</b> Memisahkan 3 tingkat kosmologi—<b>Kamadhatu</b> (dasar/alam hasrat), <b>Rupadhatu</b> (4 teras relief kehidupan), dan <b>Arupadhatu</b> (stupa puncak)—agar siswa memahami makna arsitektur sakral secara spasial.</li>
+    </ul>
+
+    <div class="sub-h"><span>PILAR 04 &amp; 05</span> Dunia Sejarah 3D, 7 Mini-Game Budaya &amp; PusakaAI Kurikulum Merdeka</div>
+    <div class="grid2" style="margin-bottom:8px">
+      <div class="fig-box">
+        <img src="deck_v2_assets/popup_book_3d.jpg" style="height:44mm">
+        <div class="fig-cap"><span>BUKU HAFALAN → POP-UP 3D &amp; PORTAL 1945</span><b>7 MINI-GAME DAERAH</b></div>
+      </div>
+      <div class="fig-box">
+        <img src="deck_v2_assets/pusaka_ai_studio.jpg" style="height:44mm">
+        <div class="fig-cap"><span>PUSAKAAI · MODUL KURIKULUM MERDEKA 3 DETIK</span><b>ASISTEN GURU</b></div>
+      </div>
+    </div>
+    <div class="grid2">
+      <ul>
+        <li><b>7 Wahana Permainan Edukatif:</b> Menjelajah Monas &amp; <b>Portal Waktu Proklamasi 17 Agustus 1945</b> (dilengkapi rekaman suara asli Bung Karno), mengemudi Bajaj 3D Jakarta, memasak Kerak Telor &amp; Rendang, ritme Tari Kecak Bali, Sasando NTT, hingga Tifa Papua.</li>
+      </ul>
+      <ul>
+        <li><b>PusakaAI Pendamping Guru (3 Detik):</b> Membantu guru menyusun Rencana Modul Ajar Kurikulum Merdeka berbasis 10 OPK, rangkuman kisah budi pekerti sesuai jenjang usia, serta kuis kelas terhubung QR AR.</li>
+      </ul>
+    </div>
+
+    <div class="sub-h"><span>PILAR 06</span> Gotong Royong Dokumentasi Arsip Warga (<i>Crowdsourced Preservation</i>)</div>
+    <div class="callout-em" style="margin-top:4px">
+      Pelestarian tidak boleh hanya berjalan satu arah dari pusat. Melalui modul <b>Gerakan Jaga Budaya</b>, guru, pelajar, dan komunitas adat di 38 provinsi dapat mengirimkan dokumentasi foto, cerita rakyat, bahasa daerah, atau tradisi langka yang belum tercatat. Setiap kiriman melewati verifikasi kuratorial &amp; rambu kesakralan adat (WIPO TK/TCE) sebelum memperkaya atlas nasional.
+    </div>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 06 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 7: ARSITEKTUR TEKNOLOGI & TRL 7 ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>BAB VI</b> · ARSITEKTUR TEKNOLOGI MANDIRI &amp; VALIDASI TRL 7</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">BAGIAN 05 · KELAYAKAN TEKNIS &amp; KESIAPAN PRODUK</div>
+    <div class="sec-h1">Arsitektur <em>Zero-CDN Local-First</em> &amp; Validasi TRL 7</div>
+    <div class="sec-rule"></div>
+
+    <p>
+      Banyak platform edutech budaya gagal bertahan setelah lomba karena bergantung pada biaya server cloud yang mahal dan boros kuota internet. Atlas Pusaka Nusantara dirancang dengan prinsip <b>Ringan, Mandiri, dan Ramah Sekolah Pelosok (3T)</b>:
+    </p>
+
+    <!-- Clean Architectural Stack Grid -->
+    <div class="grid3" style="margin:8px 0 10px">
+      <div class="kpi" style="border-top-color:var(--indigo)">
+        <div class="kl" style="margin-top:0">LAPISAN ANTARMUKA KLIEN</div>
+        <div class="kn" style="font-size:12pt;margin:4px 0">React 18 + Three.js</div>
+        <div class="kd">Rendering WebGL 60 FPS stabil di laptop/HP standar sekolah + WebXR Device API AR via QR tanpa install aplikasi.</div>
+      </div>
+      <div class="kpi" style="border-top-color:var(--em)">
+        <div class="kl" style="margin-top:0">MESIN DATA &amp; PUSAKAAI</div>
+        <div class="kn" style="font-size:12pt;margin:4px 0">FastAPI + SQLite 3</div>
+        <div class="kd">Microservice Python berkecepatan tinggi, basis data lokal mandiri <code>nusantara_pulse.db</code> (431 entri 38 provinsi) + OpenAPI <code>/docs</code>.</div>
+      </div>
+      <div class="kpi" style="border-top-color:var(--terra)">
+        <div class="kl" style="margin-top:0">KONTROL &amp; PENYIMPANAN</div>
+        <div class="kn" style="font-size:12pt;margin:4px 0">CMS Admin + Zero-CDN</div>
+        <div class="kd">Portal Pengelola Full CRUD (Port 5178) &amp; penyimpanan lokal aset diorama, audio Proklamasi 1945, serta model 3D.</div>
+      </div>
+    </div>
+
+    <div class="sub-h"><span>6.1</span> Keunggulan Diferensiasi Dibanding Pendekatan Konvensional</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:22%">Aspek Evaluasi</th>
+          <th style="width:36%">Portal / Aplikasi Konvensional</th>
+          <th style="width:42%">Inovasi Atlas Pusaka Nusantara</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Penyajian Data Budaya</b></td>
+          <td>Tabel birokratis &amp; berkas PDF statis satu arah.</td>
+          <td><b>Peta Dwi-Mode (38 Provinsi &amp; TMII)</b> + Kartu Dossier interaktif &amp; Paspor Kelana.</td>
+        </tr>
+        <tr>
+          <td><b>Akses 3D &amp; AR</b></td>
+          <td>Wajib unduh aplikasi 150–400 MB di Play Store / App Store.</td>
+          <td><b>WebXR AR Instan via Scan QR Browser</b> (~1,1 detik muncul, nol instalasi).</td>
+        </tr>
+        <tr>
+          <td><b>Kedalaman Edukasi</b></td>
+          <td>Sekadar menghafal nama &amp; foto 2D statis.</td>
+          <td><b>Bedah Sains 3D</b> (Joglo &amp; Borobudur), <b>7 Mini-Game</b>, &amp; <b>PusakaAI Modul Guru 3 Detik</b>.</td>
+        </tr>
+        <tr>
+          <td><b>Biaya &amp; Akses 3T</b></td>
+          <td>Bergantung CDN &amp; cloud mahal; lambat di jaringan lemah.</td>
+          <td><b>Arsitektur Zero-CDN Lokal</b>: hemat kuota, dapat berjalan di server intranet sekolah.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-h"><span>6.2</span> Bukti Kesiapan Produk &amp; Pengujian Fungsional (TRL 7)</div>
+    <p>
+      Atlas Pusaka Nusantara berstatus <b>TRL 7 (Purwarupa Sistem Teruji di Lingkungan Operasional)</b> dan seluruh modul dapat didemonstrasikan langsung di hadapan dewan juri:
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:28%">Komponen / Skenario Uji</th>
+          <th style="width:22%">Status &amp; Hasil</th>
+          <th style="width:50%">Detail Teknis &amp; Lingkungan Verifikasi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Kompilasi &amp; Stabilitas Kode</b></td>
+          <td><b style="color:var(--em)">LULUS · 0 ERROR</b></td>
+          <td>Build produksi Vite/TypeScript selesai dalam <b>3,49 detik</b>; layanan Web Publik (Port 5177), CMS Admin (Port 5178), &amp; FastAPI (Port 8077) aktif <code>HTTP 200</code>.</td>
+        </tr>
+        <tr>
+          <td><b>Kelengkapan Basis Data 38 Provinsi</b></td>
+          <td><b style="color:var(--em)">431 KARYA TERISI</b></td>
+          <td>Seluruh 38 provinsi di <code>nusantara_pulse.db</code> lengkap dengan koordinat geospasial, klasifikasi 10 OPK, aksara, folklor, &amp; diorama terverifikasi.</td>
+        </tr>
+        <tr>
+          <td><b>Uji WebXR AR Kamera Ponsel</b></td>
+          <td><b style="color:var(--em)">RATA-RATA 1,1 DETIK</b></td>
+          <td>Pengujian pindai QR di peramban Android &amp; iOS menampilkan Keris Luk 7 &amp; artefak 3D stabil pada permukaan meja belajar.</td>
+        </tr>
+        <tr>
+          <td><b>Integrasi Audio &amp; Rencana Produksi</b></td>
+          <td><b style="color:var(--em)">SIAP DEPLOY CLOUD</b></td>
+          <td>Audio asli Proklamasi 1945 terpasang; pasca-seleksi langsung di-deploy ke domain publik HTTPS + paket <i>offline-box</i> Raspberry Pi/server lokal untuk sekolah 3T.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 07 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 8: TARGET PENGGUNA, DAMPAK & RISIKO ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>BAB VII</b> · PENERIMA MANFAAT, DAMPAK &amp; MITIGASI RISIKO</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">BAGIAN 06 · DAMPAK SOSIAL-BUDAYA &amp; TATA KELOLA RISIKO</div>
+    <div class="sec-h1">Penerima Manfaat &amp; <em>Analisis Risiko–Mitigasi</em></div>
+    <div class="sec-rule"></div>
+
+    <div class="sub-h" style="margin-top:0"><span>7.1</span> Segmentasi Penerima Manfaat Utama</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:23%">Kelompok Pengguna</th>
+          <th style="width:36%">Kebutuhan Nyata yang Dijawab</th>
+          <th style="width:41%">Manfaat Langsung &amp; Perubahan Perilaku</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Pelajar &amp; Generasi Muda</b><br>(SD, SMP, SMA, Mahasiswa)</td>
+          <td>Cara belajar sejarah &amp; kebudayaan yang visual, menyenangkan, dan dapat diakses dari ponsel sederhana.</td>
+          <td>Menjelajah 38 provinsi 3D, membedah sains rumah adat/candi, mencoba AR di meja belajar, dan mengoleksi stempel Paspor Kelana.</td>
+        </tr>
+        <tr>
+          <td><b>Guru &amp; Satuan Pendidikan</b><br>(Kurikulum Merdeka / P5)</td>
+          <td>Perangkat ajar muatan lokal &amp; karakter budi pekerti yang akurat secara budaya namun praktis disiapkan.</td>
+          <td>PusakaAI menyusun modul ajar, cerita rakyat, &amp; kuis AR dalam 3 detik—menghemat jam persiapan dan memperkaya diskusi kelas.</td>
+        </tr>
+        <tr>
+          <td><b>Dinas Kebudayaan &amp; BPK</b><br>(514 Kab/Kota &amp; Museum)</td>
+          <td>Visualisasi data 10 OPK daerah, deteksi tradisi terancam punah, serta modernisasi pameran museum tanpa biaya besar.</td>
+          <td>Dashboard analitik sebaran budaya, QR AR murah untuk ruang pamer museum, dan kanal usulan arsip partisipatif warga.</td>
+        </tr>
+        <tr>
+          <td><b>Komunitas Adat &amp; Sanggar</b><br>(Pelestari &amp; Maestro Lokal)</td>
+          <td>Panggung dokumentasi yang menghormati hak adat serta keberlanjutan regenerasi murid dan dukungan ekosistem.</td>
+          <td>Karya &amp; tradisi lokal tercatat atas nama komunitas pemiliknya, terhubung dengan kunjungan edukasi sekolah &amp; wisata budaya.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-h"><span>7.2</span> Indikator Dampak Sosial &amp; Pelestarian Terukur (2026–2028)</div>
+    <div class="kpi-row">
+      <div class="kpi em"><div class="kn">50.000+</div><div class="kl">Pelajar Aktif</div><div class="kd">Target penjelajah Paspor Kelana pada 12 bulan pertama.</div></div>
+      <div class="kpi ind"><div class="kn">500+</div><div class="kl">Sekolah &amp; Guru</div><div class="kd">Pengguna modul ajar P5 &amp; stiker QR AR ruang kelas.</div></div>
+      <div class="kpi"><div class="kn">1.000+</div><div class="kl">Arsip Warga Baru</div><div class="kd">Tradisi lisan &amp; bahasa lokal terdokumentasi partisipatif.</div></div>
+      <div class="kpi gd"><div class="kn">50</div><div class="kl">Tradisi Langka</div><div class="kd">Target penyelamatan prioritas berstatus kritis (2026–2030).</div></div>
+    </div>
+
+    <div class="sub-h"><span>7.3</span> Analisis Risiko Strategis &amp; Protokol Mitigasi</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:23%">Potensi Risiko</th>
+          <th style="width:12%">Tingkat</th>
+          <th style="width:65%">Langkah Mitigasi Konkret yang Sudah &amp; Akan Diterapkan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Keterbatasan Internet Sekolah 3T</b></td>
+          <td><b>Tinggi</b></td>
+          <td>Arsitektur <i>Zero-CDN Local-First</i> memungkinkan seluruh aplikasi &amp; aset 3D dipasang pada server lokal/intranet sekolah tanpa kuota internet besar.</td>
+        </tr>
+        <tr>
+          <td><b>Kesalahan Konteks / Sensitivitas Adat</b></td>
+          <td><b>Tinggi</b></td>
+          <td>Penerapan <b>Dewan Kurasi &amp; Etika Adat (WIPO TK/TCE)</b>: setiap konten sakral ditandai batas kesakralannya dan wajib terverifikasi sebelum tayang.</td>
+        </tr>
+        <tr>
+          <td><b>Ketimpangan Spesifikasi HP Siswa</b></td>
+          <td><b>Sedang</b></td>
+          <td>Mode adaptif otomatis: perangkat mendukung WebXR langsung masuk AR 1:1, sedangkan perangkat lawas otomatis masuk <b>Studio 3D Interaktif 60 FPS</b> ringan.</td>
+        </tr>
+        <tr>
+          <td><b>Adopsi Guru &amp; Keberlanjutan Konten</b></td>
+          <td><b>Sedang</b></td>
+          <td>Kemitraan pelatihan bersama Asosiasi Guru Sejarah Indonesia (AGSI), Dinas Pendidikan/Kebudayaan daerah, dan panduan 1 halaman siap pakai di kelas.</td>
+        </tr>
+        <tr>
+          <td><b>Kedaulatan &amp; Keamanan Data</b></td>
+          <td><b>Sedang</b></td>
+          <td>Basis data mandiri berada di bawah kendali infrastruktur nasional, mendukung sinkronisasi API terenkripsi ke portal resmi <b>DAPOBUD Kemenbud RI</b>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 08 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 9: KEBERLANJUTAN, ANGGARAN & ROADMAP ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>BAB VIII</b> · KEBERLANJUTAN EKOSISTEM, ALOKASI DANA &amp; PETA JALAN</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">BAGIAN 07 · MODEL KEBERLANJUTAN &amp; EKSEKUSI 2026–2030</div>
+    <div class="sec-h1">Keberlanjutan Program &amp; <em>Peta Jalan Cultural Power</em></div>
+    <div class="sec-rule"></div>
+
+    <p>
+      Agar Atlas Pusaka Nusantara tetap <b>gratis diakses oleh pelajar dan sekolah negeri</b> namun mandiri secara operasional pasca-kompetisi, kami merancang <b>Model Keberlanjutan Hibrida Berorientasi Misi Edukasi</b>:
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width:26%">Pilar Keberlanjutan</th>
+          <th style="width:30%">Mitra / Segmen</th>
+          <th style="width:44%">Mekanisme &amp; Nilai Manfaat Bersama</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>1. Akses Publik &amp; Sekolah 3T (Gratis)</b></td>
+          <td>Pelajar Nusantara, Sekolah Negeri, &amp; Komunitas Adat</td>
+          <td>Peta 38 provinsi, artefak 3D/AR dasar, 7 mini-game budaya, Paspor Kelana, &amp; fitur Gotong Royong Arsip Warga <b>100% gratis</b>.</td>
+        </tr>
+        <tr>
+          <td><b>2. Kemitraan B2G &amp; Museum</b></td>
+          <td>Dinas Kebudayaan Pemda (514 Kab/Kota), BPK, &amp; Museum</td>
+          <td>Langganan <b>Dashboard Analitik 10 OPK &amp; Paket Stiker QR AR Pameran Museum</b> (Rp 25–50 Juta/instansi/tahun) untuk pemetaan tradisi daerah.</td>
+        </tr>
+        <tr>
+          <td><b>3. Lisensi Institusi &amp; CSR Pendidikan</b></td>
+          <td>Sekolah Swasta/Internasional, BUMN Pariwisata, &amp; CSR</td>
+          <td>Lisensi paket <b>PusakaAI Sekolah &amp; Modul P5 Premium</b> serta program adopsi desa budaya berbasis CSR untuk sekolah pelosok.</td>
+        </tr>
+        <tr>
+          <td><b>4. Ekosistem Eduwisata Sanggar</b></td>
+          <td>Sanggar Tari, Museum Lokal, &amp; Wisata Edukasi</td>
+          <td>Penghubung kunjungan studi tur &amp; lokakarya tatap muka dengan skema <b>berkeadilan (88% hak penuh sanggar : 12% pemeliharaan sistem)</b>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-h"><span>8.1</span> Rencana Alokasi Dana Apresiasi &amp; Inkubasi (Proyeksi 12 Bulan Pertama)</div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:32%">Pos Pengembangan Prioritas</th>
+          <th style="width:12%">Porsi</th>
+          <th style="width:56%">Keluaran Terukur (Deliverables)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Digitalisasi Aset 3D &amp; Kurasi Etnografi</b></td>
+          <td><b>35%</b></td>
+          <td>Pemindaian fotogrametri 50+ artefak &amp; arsitektur adat baru lintas 38 provinsi + verifikasi bersama budayawan &amp; BPK.</td>
+        </tr>
+        <tr>
+          <td><b>Deployment Produksi &amp; Paket Offline 3T</b></td>
+          <td><b>25%</b></td>
+          <td>Peluncuran server produksi HTTPS publik, integrasi API DAPOBUD, &amp; produksi 20 paket server intranet lokal untuk sekolah 3T.</td>
+        </tr>
+        <tr>
+          <td><b>Pilot Sekolah, Pelatihan Guru &amp; QR Museum</b></td>
+          <td><b>25%</b></td>
+          <td>Pemasangan 500 plakat QR WebXR AR di museum/sekolah percontohan + lokakarya PusakaAI bersama 500 guru di 5 kawasan budaya.</td>
+        </tr>
+        <tr>
+          <td><b>Tata Kelola Etika Adat &amp; Operasional</b></td>
+          <td><b>15%</b></td>
+          <td>Dewan peninjau etika adat WIPO TK/TCE, pengujian keamanan siber, publikasi edukasi, &amp; pemeliharaan sistem.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-h"><span>8.2</span> Peta Jalan Pengembangan 2026–2030: Menuju <i>Indonesia Cultural Power</i></div>
+    <div class="grid3">
+      <div class="kpi em">
+        <div class="kl" style="margin-top:0">FASE 1 · 2026–2027</div>
+        <div class="kn" style="font-size:12pt;margin:4px 0">Validasi &amp; Pilot 5 Kawasan</div>
+        <div class="kd">Integrasi DAPOBUD Kemenbud, pilot di Solo–Yogya, Bali, Padang, Jakarta &amp; Danau Toba, 500 QR AR museum, 50.000 pelajar aktif.</div>
+      </div>
+      <div class="kpi ind">
+        <div class="kl" style="margin-top:0">FASE 2 · 2027–2028</div>
+        <div class="kn" style="font-size:12pt;margin:4px 0">Skalasi Nasional Sekolah</div>
+        <div class="kd">Kemitraan 50 Dinas Kebudayaan Pemda, adopsi di 500+ sekolah Kurikulum Merdeka, 250 sanggar mitra, kemandirian operasional.</div>
+      </div>
+      <div class="kpi gd">
+        <div class="kl" style="margin-top:0">FASE 3 · 2029–2030</div>
+        <div class="kn" style="font-size:12pt;margin:4px 0">Diplomasi Budaya Global</div>
+        <div class="kd">Jangkauan 514 kab/kota, pameran virtual 3D di 20 KBRI dunia, dukungan dwibahasa internasional &amp; penyelamatan 50 tradisi langka.</div>
+      </div>
+    </div>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 09 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 10: LAMPIRAN A — BUKTI APLIKASI NYATA ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>LAMPIRAN A</b> · BUKTI PURWARUPA APLIKASI NYATA (TRL 7)</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">DOKUMENTASI TANGKAPAN LAYAR SISTEM AKTIF</div>
+    <div class="sec-h1">Bukti Fungsionalitas <em>Purwarupa Siap Demo</em></div>
+    <div class="sec-rule"></div>
+
+    <p style="margin-bottom:8px">
+      Seluruh tangkapan layar di bawah ini diambil langsung dari purwarupa aktif <b>Atlas Pusaka Nusantara</b> yang telah daring di <a href="https://atlaspusakaraya.my.id" style="color:var(--em);font-weight:700;text-decoration:none"><b>https://atlaspusakaraya.my.id</b></a> (didukung Web Publik, CMS Pengelola, dan Mesin Data FastAPI + SQLite mandiri):
+    </p>
+
+    <div class="grid2" style="margin-bottom:9px">
+      <div class="fig-box">
+        <img src="optimized_assets/map_opt.jpg" style="height:52mm">
+        <div class="fig-cap"><span>GAMBAR A.1 · PETA GEOSPASIAL 38 PROVINSI &amp; FILTER 10 OPK</span><b>LIVE APP</b></div>
+      </div>
+      <div class="fig-box">
+        <img src="optimized_assets/keris_ar_display.png" style="height:52mm">
+        <div class="fig-cap"><span>GAMBAR A.2 · WEBXR AUGMENTED REALITY KERIS LUK 7 JAWA</span><b>NO-INSTALL AR</b></div>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-bottom:9px">
+      <div class="fig-box">
+        <img src="optimized_assets/dossier_opt.jpg" style="height:52mm">
+        <div class="fig-cap"><span>GAMBAR A.3 · DOSSIER ETNOGRAFI, AKSARA &amp; STUDIO 3D</span><b>431 KARYA</b></div>
+      </div>
+      <div class="fig-box">
+        <img src="optimized_assets/paspor_opt.jpg" style="height:52mm">
+        <div class="fig-cap"><span>GAMBAR A.4 · PASPOR KELANA BUDAYA &amp; KOLEKSI STEMPEL</span><b>GAMIFIKASI</b></div>
+      </div>
+    </div>
+
+    <div class="grid2" style="align-items:center">
+      <div class="fig-box">
+        <img src="optimized_assets/uluwatu_opt.jpg" style="height:48mm">
+        <div class="fig-cap"><span>GAMBAR A.5 · WAHANA GAME BUDAYA (TARI KECAK BALI)</span><b>7 MINI-GAME</b></div>
+      </div>
+      <div class="callout-em" style="margin:0;height:100%;display:flex;flex-direction:column;justify-content:center">
+        <b style="font-size:9.5pt;margin-bottom:5px">Verifikasi Layanan Teknis Aktif (TRL 7):</b>
+        • <b>URL Aplikasi Live:</b> <a href="https://atlaspusakaraya.my.id" style="color:#0F766E;font-weight:700;text-decoration:none">https://atlaspusakaraya.my.id</a><br>
+        • <b>Web Publik:</b> React 18 + Three.js WebGL 60 FPS + WebXR.<br>
+        • <b>Portal Pengelola (CMS Admin):</b> Kelola data 38 provinsi, unggah foto diorama, &amp; verifikasi arsip warga.<br>
+        • <b>API &amp; Basis Data:</b> FastAPI Python 3.13 + SQLite mandiri (<code>nusantara_pulse.db</code>) tanpa ketergantungan cloud mahal.<br>
+        • <b>Audio Sejarah Asli:</b> Rekaman proklamasi 17 Agustus 1945 terpasang lokal.
+      </div>
+    </div>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 10 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 11: LAMPIRAN B — VIDEO SHOWCASE 5 MENIT FINAL ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>LAMPIRAN B</b> · STRUKTUR VIDEO SHOWCASE 5 MENIT FINAL</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">SINKRONISASI PENUH DENGAN BERKAS VIDEO PRESENTASI FINAL</div>
+    <div class="sec-h1">Video Showcase 5 Menit: <em>6 Babak 3D &amp; 3 Suara Narator</em></div>
+    <div class="sec-rule"></div>
+
+    <p style="margin-bottom:5px">
+      Proposal ini diselaraskan penuh dengan video presentasi resmi berdurasi <b>04:59.92 (Full HD 1920×1080, 24 fps)</b> berjudul <b>Atlas Pusaka Nusantara — Melestarikan Kebudayaan Indonesia Lewat Edukasi Digital</b>, dilengkapi 3 narator Bahasa Indonesia, subtitle kinetik sinkron per kata, 5 babak penjelasan 3D, 12 foto dokumenter asli Indonesia, dan musik orkestra gamelan Nusantara.
+    </p>
+    <div style="background:var(--obs);color:#FAF4E8;padding:7px 12px;margin:5px 0 8px;display:flex;justify-content:space-between;align-items:center;border-left:3.5px solid var(--gold);font-size:8.2pt">
+      <span><b style="color:var(--gold-l)">VIDEO YOUTUBE RESMI:</b> <a href="https://youtu.be/xq4ho9yZE8s" style="color:#FAF4E8;font-weight:700;text-decoration:underline">https://youtu.be/xq4ho9yZE8s</a></span>
+      <span><b style="color:#5EEAD4">APLIKASI LIVE:</b> <a href="https://atlaspusakaraya.my.id" style="color:#FAF4E8;font-weight:700;text-decoration:underline">https://atlaspusakaraya.my.id</a></span>
+    </div>
+
+    <div class="grid2" style="margin:5px 0 7px">
+      <div class="fig-box"><img src="deck_v2_assets/hero_stupa_3d.jpg" style="height:31mm"><div class="fig-cap"><span>BABAK 1 · 3D STUPA BOROBUDUR &amp; 38 PROVINSI</span><b>00:00–00:47</b></div></div>
+      <div class="fig-box"><img src="deck_v2_assets/lanterns_finale_3d.jpg" style="height:31mm"><div class="fig-cap"><span>BABAK 6 · 85 LENTERA 3D &amp; PENUTUP BUDAYA GO!</span><b>04:15–05:00</b></div></div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width:15%">Rentang Waktu</th>
+          <th style="width:24%">Babak &amp; Gaya Visual</th>
+          <th style="width:61%">Inti Narasi &amp; Demonstrasi Visual Edukasi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>00:00 – 00:47</b><br>(46,65 dtk)</td>
+          <td><b>Babak 1: Api Peradaban</b><br>3D Stupa + Film Dokumenter</td>
+          <td>Hook 1.940+ WBTb &amp; 718 bahasa daerah, kontras buku hafalan kaku vs dunia visual generasi muda, dan perkenalan Atlas Pusaka Nusantara.</td>
+        </tr>
+        <tr>
+          <td><b>00:47 – 01:34</b><br>(47,05 dtk)</td>
+          <td><b>Babak 2: Peta Relief 3D</b><br>Three.js Globe + Relief</td>
+          <td>Menyelam dari angkasa ke relief pegunungan 3D Nusantara, kartu pos foto asli 5 wilayah besar, kepatuhan 10 OPK, &amp; stempel Paspor Kelana.</td>
+        </tr>
+        <tr>
+          <td><b>01:34 – 02:29</b><br>(54,84 dtk)</td>
+          <td><b>Babak 3: Sains Rumah Joglo</b><br>3D Isometrik Dibelah</td>
+          <td>Diorama 5 lapisan tanah → zoom studio → atap terangkat &amp; dibelah penampang 3D memperlihatkan sirkulasi udara -5,4°C &amp; sendi gempa 0 paku.</td>
+        </tr>
+        <tr>
+          <td><b>02:29 – 03:26</b><br>(56,99 dtk)</td>
+          <td><b>Babak 4: Museum 3D &amp; AR</b><br>Keris Sinar-X + 3 Lapis Candi</td>
+          <td>Pindai QR AR Keris Luk 7 skala 1:1 tanpa aplikasi + Mode Sinar-X 360°, dilanjut bedah 3 lapis Borobudur (Kamadhatu–Arupadhatu) &amp; koleksi Museum Nasional.</td>
+        </tr>
+        <tr>
+          <td><b>03:26 – 04:15</b><br>(49,11 dtk)</td>
+          <td><b>Babak 5: Dunia Belajar &amp; AI</b><br>3D Pop-Up Book + PusakaAI</td>
+          <td>Suara pelajar (Nadia) &amp; guru (Pak Budi): buku meletup jadi diorama 3D Borobudur, Phinisi &amp; Portal 1945, mini-game Paspor Kelana, &amp; PusakaAI Modul Kurikulum Merdeka 3 detik.</td>
+        </tr>
+        <tr>
+          <td><b>04:15 – 05:00</b><br>(45,20 dtk)</td>
+          <td><b>Babak 6: Gotong Royong</b><br>Arsip Warga + 85 Lentera 3D</td>
+          <td>Filmstrip arsip partisipatif warga 38 provinsi, kutipan penutup di atas Borobudur fajar, kredit resmi tim pengusul, &amp; lockup BUDAYA GO! 2026.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 11 / 12</span></div>
+</section>
+
+<!-- ======================== PAGE 12: REFERENSI & LEMBAR PENGESAHAN ======================== -->
+<section class="page">
+  <div class="p-hdr"><span><b>LAMPIRAN C</b> · DAFTAR RUJUKAN &amp; LEMBAR PENGESAHAN TIM</span><span>ATLAS PUSAKA NUSANTARA</span></div>
+  <div class="p-body">
+    <div class="sec-kicker mono">REFERENSI HUKUM, AKADEMIK &amp; PENGESAHAN RESMI</div>
+    <div class="sec-h1">Daftar Pustaka &amp; <em>Pernyataan Komitmen Tim</em></div>
+    <div class="sec-rule"></div>
+
+    <div class="sub-h" style="margin-top:0"><span>C.1</span> Dasar Hukum &amp; Rujukan Resmi</div>
+    <ul>
+      <li><b>Republik Indonesia.</b> (2017). <i>Undang-Undang Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan</i>. Jakarta: Lembaran Negara Republik Indonesia.</li>
+      <li><b>Republik Indonesia.</b> (2021). <i>Peraturan Pemerintah Nomor 87 Tahun 2021 tentang Peraturan Pelaksanaan UU Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan</i>.</li>
+      <li><b>Kementerian Kebudayaan Republik Indonesia.</b> (2026). <i>Portal Data Pokok Kebudayaan Nasional (DAPOBUD) &amp; Pedoman Resmi Kompetisi Inovasi Budaya Indonesia BUDAYA GO! 2026</i>. Diakses dari <code>dapobud.kemenbud.go.id</code> dan <code>budayago.id</code>.</li>
+      <li><b>Badan Pengembangan dan Pembinaan Bahasa.</b> <i>Peta Bahasa Daerah Indonesia (718 Bahasa Daerah Teridentifikasi)</i>. Jakarta: Kemendikbudristek.</li>
+      <li><b>UNESCO.</b> (2003). <i>Convention for the Safeguarding of the Intangible Cultural Heritage</i>. Paris: United Nations Educational, Scientific and Cultural Organization.</li>
+      <li><b>WIPO.</b> <i>Intellectual Property and Genetic Resources, Traditional Knowledge and Traditional Cultural Expressions (TK/TCE)</i>. Geneva: World Intellectual Property Organization.</li>
+      <li><b>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi.</b> <i>Panduan Pengembangan Projek Penguatan Profil Pelajar Pancasila (P5) — Kurikulum Merdeka</i>.</li>
+    </ul>
+
+    <div class="sub-h" style="margin-top:14px"><span>C.2</span> Lembar Pernyataan Orisinalitas &amp; Pengesahan Kelompok</div>
+    <div class="quote-bar" style="font-style:normal;font-family:'Plus Jakarta Sans',sans-serif;font-size:8.9pt;line-height:1.58">
+      Kami yang bertanda tangan di bawah ini menyatakan bahwa proposal inovasi digital <b>Atlas Pusaka Nusantara</b> beserta purwarupa sistem dan video presentasi pendamping adalah karya asli tim kami, disusun secara jujur dengan menghormati hak budaya masyarakat adat Indonesia, serta siap dikembangkan dan dipertanggungjawabkan dalam seluruh tahapan <b>BUDAYA GO! 2026 — Kementerian Kebudayaan Republik Indonesia</b>.
+    </div>
+
+    <p style="text-align:right;margin-top:16px;font-size:9pt;color:var(--stone)">Disahkan pada: <b>November 2026</b></p>
+
+    <div class="grid3" style="margin-top:14px;text-align:center">
+      <div style="background:var(--white);border:1px solid var(--line);padding:14px 10px">
+        <div class="mono" style="font-size:7pt;color:var(--terra);margin-bottom:24mm">KETUA TIM · PENGEMBANGAN PRODUK</div>
+        <div style="border-top:1px solid var(--ink);padding-top:6px">
+          <strong style="font-family:'Fraunces',serif;font-size:11pt;display:block">Naufal Andya Faiz</strong>
+          <span class="mono" style="font-size:6.5pt;color:var(--stone);letter-spacing:.05em">NIK. 3275083112020021</span>
+        </div>
+      </div>
+      <div style="background:var(--white);border:1px solid var(--line);padding:14px 10px">
+        <div class="mono" style="font-size:7pt;color:var(--terra);margin-bottom:24mm">ANGGOTA 1 · KEBUDAYAAN</div>
+        <div style="border-top:1px solid var(--ink);padding-top:6px">
+          <strong style="font-family:'Fraunces',serif;font-size:11pt;display:block">Azka Andya Safira</strong>
+          <span class="mono" style="font-size:6.5pt;color:var(--stone);letter-spacing:.05em">NIK. 3275084306980031</span>
+        </div>
+      </div>
+      <div style="background:var(--white);border:1px solid var(--line);padding:14px 10px">
+        <div class="mono" style="font-size:7pt;color:var(--terra);margin-bottom:24mm">ANGGOTA 2 · EKONOMI</div>
+        <div style="border-top:1px solid var(--ink);padding-top:6px">
+          <strong style="font-family:'Fraunces',serif;font-size:11pt;display:block">Suyatna</strong>
+          <span class="mono" style="font-size:6.5pt;color:var(--stone);letter-spacing:.05em">NIK. 3216072209970006</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="position:absolute;left:0;right:0;bottom:4mm;background:var(--obs);color:#FAF4E8;padding:12px 16px;display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <div class="mono" style="font-size:7pt;color:var(--gold-l)">ATLAS PUSAKA NUSANTARA · BUDAYA GO! 2026</div>
+        <div style="font-family:'Fraunces',serif;font-size:11pt;margin-top:2px"><i>Inventing the Future from Indonesian Culture</i></div>
+      </div>
+      <div class="mono" style="font-size:6.8pt;color:rgba(250,244,232,.85);text-align:right;line-height:1.55">
+        <a href="https://atlaspusakaraya.my.id" style="color:var(--gold-l);text-decoration:none">https://atlaspusakaraya.my.id</a> &middot; <a href="https://youtu.be/xq4ho9yZE8s" style="color:var(--gold-l);text-decoration:none">https://youtu.be/xq4ho9yZE8s</a><br>
+        andyakuliah@gmail.com &middot; 0896-5340-6790
+      </div>
+    </div>
+  </div>
+  <div class="p-ftr"><span>BUDAYA GO! 2026 · KEMENTERIAN KEBUDAYAAN REPUBLIK INDONESIA</span><span class="pg">HALAMAN 12 / 12</span></div>
+</section>
+
+</body>
+</html>
